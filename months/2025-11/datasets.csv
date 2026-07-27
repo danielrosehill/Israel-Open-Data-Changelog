@@ -1,2 +1,2 @@
-created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
-2025-11-26,asbestos-lab,מעבדות אסבסט,Asbestos Laboratories,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,XLSX,אחר (פתוח),https://data.gov.il/dataset/asbestos-lab
+created,slug,title_he,title_en,title_en_source,description_he,description_en,org_slug,org_title_he,num_resources,formats,license,url
+2025-11-26,asbestos-lab,מעבדות אסבסט,Asbestos Laboratories,google/gemini-2.0-flash-001,רשימת מעבדות שמטפלות באסבסט,List of laboratories that handle asbestos.,ministry_of_the_environment,המשרד להגנת הסביבה,1,XLSX,אחר (פתוח),https://data.gov.il/dataset/asbestos-lab

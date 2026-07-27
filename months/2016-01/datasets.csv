@@ -1,2 +1,2 @@
-created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
-2016-01-18,press,פרסומים בעיתונות - Official Press Publications,Official Press Publications,google/gemini-2.0-flash-001,ministry_of_tourism,משרד התיירות,3,DOCX;XLS,,https://data.gov.il/dataset/press
+created,slug,title_he,title_en,title_en_source,description_he,description_en,org_slug,org_title_he,num_resources,formats,license,url
+2016-01-18,press,פרסומים בעיתונות - Official Press Publications,Official Press Publications,google/gemini-2.0-flash-001,"הצגת פרסומי משרד ממבצעי אירוח שבוצעו לאורחים מחו""ל",Ministry publications presenting hospitality operations performed for guests from abroad.,ministry_of_tourism,משרד התיירות,3,DOCX;XLS,,https://data.gov.il/dataset/press

@@ -4,10 +4,10 @@
 
 Most active publisher: משרד התחבורה והבטיחות בדרכים (1).
 
-| Added | Dataset (Hebrew) | English title (hint) | Publisher | Res. | Formats |
+| Added | Dataset | Publisher | What it contains | Res. | Formats |
 | --- | --- | --- | --- | ---: | --- |
-| 2018-01-01 | [מרכזי שירות ומידע על-הקו](https://data.gov.il/dataset/alhakav) | On-the-Line Service and Information Centers | משרד התחבורה והבטיחות בדרכים | 1 | XLSX |
+| 2018-01-01 | **[On-the-Line Service and Information Centers](https://data.gov.il/dataset/alhakav)**<br>מרכזי שירות ומידע על-הקו | משרד התחבורה והבטיחות בדרכים | A list of service and information centers located throughout the country that provide public transportation passengers with a variety of Rav-Kav card services related to all means of public… | 1 | XLSX |
 
-English titles come from [Israel-Open-Data-Catalogue-Translations](https://github.com/danielrosehill/Israel-Open-Data-Catalogue-Translations) (LLM-translated, snapshot 2026-05-06). The Hebrew title is authoritative; datasets published after that snapshot show no English until it is refreshed. `datasets.csv` records which model produced each one.
+English titles and descriptions are machine translations (`gpt-4.1-mini` / `google/gemini-2.0-flash-001`) — data.gov.il publishes no English metadata. The Hebrew is the authoritative text; `datasets.csv` records which model produced each row.
 
 Machine-readable: [`datasets.csv`](./datasets.csv) · [full index](../../README.md)

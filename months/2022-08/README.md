@@ -4,20 +4,20 @@
 
 Most active publishers: משרד הרווחה והביטחון החברתי (3), משרד המשפטים (3), המשרד להגנת הסביבה (2).
 
-| Added | Dataset (Hebrew) | English title (hint) | Publisher | Res. | Formats |
+| Added | Dataset | Publisher | What it contains | Res. | Formats |
 | --- | --- | --- | --- | ---: | --- |
-| 2022-08-15 | [רשימת מומחים לבתי משפט قائمة خبراء محكمة شؤون الأسرة (العائلة)](https://data.gov.il/dataset/molsa-populations-divorce-expert-ar) | List of Experts for Courts | משרד הרווחה והביטחון החברתי | 2 | PDF;XLSX |
-| 2022-08-11 | [שכבות מידע גיאוגרפי (GIS) של משרד הבינוי והשיכון](https://data.gov.il/dataset/gis-_) | Geographic Information (GIS) Layers of the Ministry of Construction and Housing | משרד הבינוי והשיכון | 5 | DOCX;ZIP |
-| 2022-08-10 | [ימי סביבה עולמיים](https://data.gov.il/dataset/world-environmental-days) | World Environment Days | המשרד להגנת הסביבה | 1 | XLSX |
-| 2022-08-10 | [בתי חולים פסיכיאטריים ומחלקות פסיכיאטריות בבתי חולים כלליים](https://data.gov.il/dataset/hospitals_psyc) | Psychiatric Hospitals and Psychiatric Departments in General Hospitals | משרד הבריאות | 1 | XLSX |
-| 2022-08-08 | [התקשרות המדינה עם עורכי דין של הוועדה להעסקת עורכי דין חיצוניים](https://data.gov.il/dataset/stateengagementwithlawyers) | Government Engagement with Lawyers of the Committee for the Employment of External Lawyers | משרד המשפטים | 2 | CSV;PDF |
-| 2022-08-08 | [תיקי חוזי דיור של משרד המשפטים](https://data.gov.il/dataset/housingcontractfiles) | Housing Contract Files of the Ministry of Justice | משרד המשפטים | 2 | CSV;PDF |
-| 2022-08-08 | [תיקי נכסי דיור  של משרד המשפטים](https://data.gov.il/dataset/Housingpropertyportfolios) | Housing Property Portfolios of the Ministry of Justice | משרד המשפטים | 2 | CSV;PDF |
-| 2022-08-03 | [בתי כנסת בעיר באר-שבע](https://data.gov.il/dataset/synagogues-br7) | Synagogues in Be'er Sheva | עיריית באר שבע | 15 | CSV;GEOJSON;JSON;KML;XLSX;XML;ZIP |
-| 2022-08-03 | [שירות המבחן למבוגרים](https://data.gov.il/dataset/molsa-units-adult-probation-service) | Adult Probation Service | משרד הרווחה והביטחון החברתי | 13 | CSV;PDF |
-| 2022-08-03 | [יחידות הסיוע](https://data.gov.il/dataset/molsa-court-assiatance-units) | Assistance Units | משרד הרווחה והביטחון החברתי | 5 | CSV;PDF |
-| 2022-08-03 | [מיפוי אקולוגי להדברת יתושים](https://data.gov.il/dataset/ecological-mapping-for-mosquito-controle) | Ecological Mapping for Mosquito Control | המשרד להגנת הסביבה | 1 | ZIP |
+| 2022-08-15 | **[List of Experts for Courts](https://data.gov.il/dataset/molsa-populations-divorce-expert-ar)**<br>רשימת מומחים לבתי משפט قائمة خبراء محكمة شؤون الأسرة (العائلة) | משרד הרווחה והביטחון החברתי | List of experts for family courts. | 2 | PDF;XLSX |
+| 2022-08-11 | **[Geographic Information (GIS) Layers of the Ministry of Construction and Housing](https://data.gov.il/dataset/gis-_)**<br>שכבות מידע גיאוגרפי (GIS) של משרד הבינוי והשיכון | משרד הבינוי והשיכון | To view the layers and data, use GIS software. The database is updated monthly. | 5 | DOCX;ZIP |
+| 2022-08-10 | **[World Environment Days](https://data.gov.il/dataset/world-environmental-days)**<br>ימי סביבה עולמיים | המשרד להגנת הסביבה | World environment days by month. | 1 | XLSX |
+| 2022-08-10 | **[Psychiatric Hospitals and Psychiatric Departments in General Hospitals](https://data.gov.il/dataset/hospitals_psyc)**<br>בתי חולים פסיכיאטריים ומחלקות פסיכיאטריות בבתי חולים כלליים | משרד הבריאות | — | 1 | XLSX |
+| 2022-08-08 | **[Government Engagement with Lawyers of the Committee for the Employment of External Lawyers](https://data.gov.il/dataset/stateengagementwithlawyers)**<br>התקשרות המדינה עם עורכי דין של הוועדה להעסקת עורכי דין חיצוניים | משרד המשפטים | Database containing details of the state's engagement with lawyers of the Committee for the Employment of External Lawyers. | 2 | CSV;PDF |
+| 2022-08-08 | **[Housing Contract Files of the Ministry of Justice](https://data.gov.il/dataset/housingcontractfiles)**<br>תיקי חוזי דיור של משרד המשפטים | משרד המשפטים | Database containing details of housing contract files of the Ministry of Justice. | 2 | CSV;PDF |
+| 2022-08-08 | **[Housing Property Portfolios of the Ministry of Justice](https://data.gov.il/dataset/Housingpropertyportfolios)**<br>תיקי נכסי דיור של משרד המשפטים | משרד המשפטים | A database containing details of housing property portfolios of the Ministry of Justice. | 2 | CSV;PDF |
+| 2022-08-03 | **[Synagogues in Be'er Sheva](https://data.gov.il/dataset/synagogues-br7)**<br>בתי כנסת בעיר באר-שבע | עיריית באר שבע | Locations of synagogues in the city, including neighborhood, street, house number, and synagogue name. Some synagogues have an additional name. | 15 | CSV;GEOJSON;JSON;KML;XLSX;XML;ZIP |
+| 2022-08-03 | **[Adult Probation Service](https://data.gov.il/dataset/molsa-units-adult-probation-service)**<br>שירות המבחן למבוגרים | משרד הרווחה והביטחון החברתי | The Adult Probation Service is a state social service in the Ministry of Welfare and Social Security, anchored in criminal law and part of the law enforcement system. The service is responsible for… | 13 | CSV;PDF |
+| 2022-08-03 | **[Assistance Units](https://data.gov.il/dataset/molsa-court-assiatance-units)**<br>יחידות הסיוע | משרד הרווחה והביטחון החברתי | Assistance Units are a public, therapeutic, and innovative service within the Rehabilitation, Support, and Prevention Administration of the Ministry of Welfare and Social Security. They operate… | 5 | CSV;PDF |
+| 2022-08-03 | **[Ecological Mapping for Mosquito Control](https://data.gov.il/dataset/ecological-mapping-for-mosquito-controle)**<br>מיפוי אקולוגי להדברת יתושים | המשרד להגנת הסביבה | Ecological mapping for mosquito control – point This layer presents the ecological value of aquatic habitats from a point source (springs, winter ponds, reservoirs, wastewater treatment plants, etc.)… | 1 | ZIP |
 
-English titles come from [Israel-Open-Data-Catalogue-Translations](https://github.com/danielrosehill/Israel-Open-Data-Catalogue-Translations) (LLM-translated, snapshot 2026-05-06). The Hebrew title is authoritative; datasets published after that snapshot show no English until it is refreshed. `datasets.csv` records which model produced each one.
+English titles and descriptions are machine translations (`gpt-4.1-mini` / `google/gemini-2.0-flash-001`) — data.gov.il publishes no English metadata. The Hebrew is the authoritative text; `datasets.csv` records which model produced each row.
 
 Machine-readable: [`datasets.csv`](./datasets.csv) · [full index](../../README.md)

@@ -4,30 +4,30 @@
 
 Most active publishers: משרד המשפטים (6), הרשות הממשלתית למים ולביוב (4), המשרד להגנת הסביבה (3).
 
-| Added | Dataset (Hebrew) | English title (hint) | Publisher | Res. | Formats |
+| Added | Dataset | Publisher | What it contains | Res. | Formats |
 | --- | --- | --- | --- | ---: | --- |
-| 2019-12-27 | [תכשירי הדברה מורשים לשימוש](https://data.gov.il/dataset/domestic_pesticides) | Approved Pesticides for Domestic Use | המשרד להגנת הסביבה | 1 | CSV |
-| 2019-12-26 | [מאגר היתרי פליטה לאוויר](https://data.gov.il/dataset/permitemissionforzovar) | Air Emission Permits Database | המשרד להגנת הסביבה | 1 | CSV |
-| 2019-12-26 | [המועצה לביקורת סרטים - סיווג גיל לסרטי קולנוע](https://data.gov.il/dataset/650) | Film Review Board - Age Classification for Films | משרד התרבות והספורט | 1 | CSV |
-| 2019-12-25 | [כמות מוכרת לבעלי רישיון אספקה החל משנת 2018](https://data.gov.il/dataset/basic_domes) | Recognized Quantity for Supply License Holders Since 2018 | הרשות הממשלתית למים ולביוב | 1 | CSV |
-| 2019-12-24 | [כמות כלי רכב חדשים בעלי קוד דגם העולים על הכביש בכל חודש](https://data.gov.il/dataset/amount_monthly_closures_vehicles) | Number of New Vehicles with a Model Code Registered Each Month | משרד התחבורה והבטיחות בדרכים | 1 | CSV |
-| 2019-12-19 | [רשימת חברות ממשלתיות ודירקטורים מכהנים](https://data.gov.il/dataset/gsa) | List of Government Companies and Incumbent Directors | משרד האוצר | 2 | CSV |
-| 2019-12-18 | [רשימת תאי דיווח](https://data.gov.il/dataset/cell_subbasin) | List of Reporting Cells | הרשות הממשלתית למים ולביוב | 1 | CSV |
-| 2019-12-18 | [רשימת אקוויפרים](https://data.gov.il/dataset/acquifer) | List of Aquifers | הרשות הממשלתית למים ולביוב | 1 | CSV |
-| 2019-12-18 | [קידוחים מטוייבים](https://data.gov.il/dataset/6b1c032a-fdc1-4f92-bee1-14d6bf6af910) | Contaminated Drillings | הרשות הממשלתית למים ולביוב | 1 | CSV |
-| 2019-12-17 | [מאגר לאומי לנוכחות נגעים בישראל](https://data.gov.il/dataset/database-of-plant-pests-in-israel) | National Database of Pest Presence in Israel | משרד החקלאות וביטחון המזון | 1 | CSV |
-| 2019-12-16 | [צווי הרשאה להזרמה לנחלים](https://data.gov.il/dataset/river-permits) | Permits for Discharge into Streams | המשרד להגנת הסביבה | 1 | XLSX |
-| 2019-12-16 | [תוצרי פיילוט (מעבדה) קורפוס השפה העברית - תיוג מורפולוגי](https://data.gov.il/dataset/labcorpus) | Hebrew Language Corpus Pilot (Laboratory) Products - Morphological Tagging | מערך הדיגיטל הלאומי | 8 | DOCX;TXT;XLS |
-| 2019-12-15 | [בתי הדין השרעיים - תיקים וחוזי נישואין](https://data.gov.il/dataset/sharaim) | Sharia Courts - Cases and Marriage Contracts | משרד המשפטים | 3 | CSV;PDF |
-| 2019-12-15 | [בתי הדין השרעיים - קאדים](https://data.gov.il/dataset/sharaiim_kadim) | Sharia Courts - Qadis | משרד המשפטים | 2 | CSV;PDF |
-| 2019-12-15 | [מאגר החלטות בתי הדין למשמורת](https://data.gov.il/dataset/mishmoret) | Decisions of Custody Tribunals | משרד המשפטים | 2 | CSV;PDF |
-| 2019-12-15 | [בתי הדין הדרוזים - קאדים](https://data.gov.il/dataset/druzim_kadim) | Druze Courts - Qadis | משרד המשפטים | 2 | CSV;PDF |
-| 2019-12-15 | [בתי הדין הדרוזים - תיקים וחוזי נישואין](https://data.gov.il/dataset/druzim) | Druze Courts - Cases and Marriage Contracts | משרד המשפטים | 3 | CSV;PDF |
-| 2019-12-15 | [מאגר החלטות בית הדין לעררים](https://data.gov.il/dataset/ararim) | Decisions of the Appeals Tribunal | משרד המשפטים | 2 | CSV;PDF |
-| 2019-12-12 | [קווי שמירת הסביבה החופית](https://data.gov.il/dataset/kavi-hof) | Coastal Environment Preservation Lines | המרכז למיפוי ישראל | 1 | ZIP |
-| 2019-12-09 | [מספרי רישוי של כלי רכב דו גלגליים](https://data.gov.il/dataset/motorcycle) | License Plates of Two-Wheeled Vehicles | משרד התחבורה והבטיחות בדרכים | 1 | CSV |
-| 2019-12-01 | [ספירות תנועה 2018](https://data.gov.il/dataset/traffic-counts) | Traffic Counts 2018 | הלשכה המרכזית לסטטיסטיקה | 1 | ZIP |
+| 2019-12-27 | **[Approved Pesticides for Domestic Use](https://data.gov.il/dataset/domestic_pesticides)**<br>תכשירי הדברה מורשים לשימוש | המשרד להגנת הסביבה | This system contains up-to-date information on registered pesticides for domestic use in Israel. Search by product name, formulation, active ingredients, intended use, and authorized users. Always… | 1 | CSV |
+| 2019-12-26 | **[Air Emission Permits Database](https://data.gov.il/dataset/permitemissionforzovar)**<br>מאגר היתרי פליטה לאוויר | המשרד להגנת הסביבה | This database publishes documents relevant to air emission permits in various stages of processing: application for an emission permit, comments from city associations or environmental units, draft… | 1 | CSV |
+| 2019-12-26 | **[Film Review Board - Age Classification for Films](https://data.gov.il/dataset/650)**<br>המועצה לביקורת סרטים - סיווג גיל לסרטי קולנוע | משרד התרבות והספורט | Film Review Board - Age Classification for Films | 1 | CSV |
+| 2019-12-25 | **[Recognized Quantity for Supply License Holders Since 2018](https://data.gov.il/dataset/basic_domes)**<br>כמות מוכרת לבעלי רישיון אספקה החל משנת 2018 | הרשות הממשלתית למים ולביוב | The legally recognized quantity is 3.5 cubic meters per person per month. Supply licenses specify the amount of water the supplier must provide to consumers. This dataset refers to the recognized… | 1 | CSV |
+| 2019-12-24 | **[Number of New Vehicles with a Model Code Registered Each Month](https://data.gov.il/dataset/amount_monthly_closures_vehicles)**<br>כמות כלי רכב חדשים בעלי קוד דגם העולים על הכביש בכל חודש | משרד התחבורה והבטיחות בדרכים | This dataset contains details about the number of new vehicles with a model code registered each month from 2018 to the previous calendar month. The dataset is updated every month with the following… | 1 | CSV |
+| 2019-12-19 | **[List of Government Companies and Incumbent Directors](https://data.gov.il/dataset/gsa)**<br>רשימת חברות ממשלתיות ודירקטורים מכהנים | משרד האוצר | List of government companies and incumbent directors. | 2 | CSV |
+| 2019-12-18 | **[List of Reporting Cells](https://data.gov.il/dataset/cell_subbasin)**<br>רשימת תאי דיווח | הרשות הממשלתית למים ולביוב | List of reporting cells in a sub-basin and hydrological basin | 1 | CSV |
+| 2019-12-18 | **[List of Aquifers](https://data.gov.il/dataset/acquifer)**<br>רשימת אקוויפרים | הרשות הממשלתית למים ולביוב | List of aquifers | 1 | CSV |
+| 2019-12-18 | **[Contaminated Drillings](https://data.gov.il/dataset/6b1c032a-fdc1-4f92-bee1-14d6bf6af910)**<br>קידוחים מטוייבים | הרשות הממשלתית למים ולביוב | List of contaminated drillings. | 1 | CSV |
+| 2019-12-17 | **[National Database of Pest Presence in Israel](https://data.gov.il/dataset/database-of-plant-pests-in-israel)**<br>מאגר לאומי לנוכחות נגעים בישראל | משרד החקלאות וביטחון המזון | A national database of pest presence in Israel, managed by the Plant Protection and Inspection Services of the Ministry of Agriculture and Rural Development. The database contains data such as… | 1 | CSV |
+| 2019-12-16 | **[Permits for Discharge into Streams](https://data.gov.il/dataset/river-permits)**<br>צווי הרשאה להזרמה לנחלים | המשרד להגנת הסביבה | The database of permits for discharge into streams includes the permits granted by the Water Authority, through the advisory committee for granting permits for discharge into streams. The committee… | 1 | XLSX |
+| 2019-12-16 | **[Hebrew Language Corpus Pilot (Laboratory) Products - Morphological Tagging](https://data.gov.il/dataset/labcorpus)**<br>תוצרי פיילוט (מעבדה) קורפוס השפה העברית - תיוג מורפולוגי | מערך הדיגיטל הלאומי | A tagged language database, part of the National Digital System's Hebrew Language Corpus project. Tagging is done by the Academy of the Hebrew Language. This first product includes 600 tagged… | 8 | DOCX;TXT;XLS |
+| 2019-12-15 | **[Sharia Courts - Cases and Marriage Contracts](https://data.gov.il/dataset/sharaim)**<br>בתי הדין השרעיים - תיקים וחוזי נישואין | משרד המשפטים | Cases and marriage contracts opened and drawn up in the Sharia courts. | 3 | CSV;PDF |
+| 2019-12-15 | **[Sharia Courts - Qadis](https://data.gov.il/dataset/sharaiim_kadim)**<br>בתי הדין השרעיים - קאדים | משרד המשפטים | List of Qadis in the various instances of the Sharia courts. | 2 | CSV;PDF |
+| 2019-12-15 | **[Decisions of Custody Tribunals](https://data.gov.il/dataset/mishmoret)**<br>מאגר החלטות בתי הדין למשמורת | משרד המשפטים | The database contains decisions of the Custody Tribunals. | 2 | CSV;PDF |
+| 2019-12-15 | **[Druze Courts - Qadis](https://data.gov.il/dataset/druzim_kadim)**<br>בתי הדין הדרוזים - קאדים | משרד המשפטים | List of Qadis in the various instances of the Druze religious courts. | 2 | CSV;PDF |
+| 2019-12-15 | **[Druze Courts - Cases and Marriage Contracts](https://data.gov.il/dataset/druzim)**<br>בתי הדין הדרוזים - תיקים וחוזי נישואין | משרד המשפטים | Cases and marriage contracts opened and drawn up in the Druze courts. | 3 | CSV;PDF |
+| 2019-12-15 | **[Decisions of the Appeals Tribunal](https://data.gov.il/dataset/ararim)**<br>מאגר החלטות בית הדין לעררים | משרד המשפטים | The database contains decisions of the Appeals Tribunals. | 2 | CSV;PDF |
+| 2019-12-12 | **[Coastal Environment Preservation Lines](https://data.gov.il/dataset/kavi-hof)**<br>קווי שמירת הסביבה החופית | המרכז למיפוי ישראל | The dataset contains coastal line layers at distances of 75, 100, and 300 meters. | 1 | ZIP |
+| 2019-12-09 | **[License Plates of Two-Wheeled Vehicles](https://data.gov.il/dataset/motorcycle)**<br>מספרי רישוי של כלי רכב דו גלגליים | משרד התחבורה והבטיחות בדרכים | Technical details of active two-wheeled vehicles (motorcycles). | 1 | CSV |
+| 2019-12-01 | **[Traffic Counts 2018](https://data.gov.il/dataset/traffic-counts)**<br>ספירות תנועה 2018 | הלשכה המרכזית לסטטיסטיקה | A Public Use File (PUF) intended for public use, providing updated information on traffic counts conducted by the CBS. Includes a detailed data file of traffic counts from 2018 and a file describing… | 1 | ZIP |
 
-English titles come from [Israel-Open-Data-Catalogue-Translations](https://github.com/danielrosehill/Israel-Open-Data-Catalogue-Translations) (LLM-translated, snapshot 2026-05-06). The Hebrew title is authoritative; datasets published after that snapshot show no English until it is refreshed. `datasets.csv` records which model produced each one.
+English titles and descriptions are machine translations (`gpt-4.1-mini` / `google/gemini-2.0-flash-001`) — data.gov.il publishes no English metadata. The Hebrew is the authoritative text; `datasets.csv` records which model produced each row.
 
 Machine-readable: [`datasets.csv`](./datasets.csv) · [full index](../../README.md)

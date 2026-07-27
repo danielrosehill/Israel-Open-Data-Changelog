@@ -4,14 +4,14 @@
 
 Most active publishers: משרד הבריאות (3), עיריית מעלה אדומים (1), משרד המשפטים (1).
 
-| Added | Dataset (Hebrew) | English title (hint) | Publisher | Res. | Formats |
+| Added | Dataset | Publisher | What it contains | Res. | Formats |
 | --- | --- | --- | --- | ---: | --- |
-| 2021-02-18 | [בעלי רישיון עיסוק בקנביס](https://data.gov.il/dataset/cannabis_licensed_workers) | Cannabis Licensed Workers | משרד הבריאות | 1 | XLSX |
-| 2021-02-17 | [רופאים המוסמכים להנפיק רישיון לקנביס רפואי](https://data.gov.il/dataset/cannabis_certified_physicians) | Physicians Certified to Issue a License for Medical Cannabis | משרד הבריאות | 1 | XLSX |
-| 2021-02-16 | [בתי מרקחת](https://data.gov.il/dataset/pharmacy) | Pharmacies | עיריית מעלה אדומים | 1 | CSV |
-| 2021-02-10 | [בתי מרקחת המורשים למכור קנביס רפואי](https://data.gov.il/dataset/cannabis_pharmacies) | Pharmacies Authorized to Sell Medical Cannabis | משרד הבריאות | 1 | XLSX |
-| 2021-02-03 | [רשימת החברות בהן בוצע תיקון מחשובי לבעלי התפקידים בהם](https://data.gov.il/dataset/companiespersonscleansing20200) | List of Companies Where a Computerized Correction Was Made to the Office Holders | משרד המשפטים | 1 | CSV |
+| 2021-02-18 | **[Cannabis Licensed Workers](https://data.gov.il/dataset/cannabis_licensed_workers)**<br>בעלי רישיון עיסוק בקנביס | משרד הבריאות | Lists of entities licensed by the Medical Cannabis Unit (MCU) to engage in medical cannabis for medical use and research, by field and subject of activity. This list may be updated from time to time. | 1 | XLSX |
+| 2021-02-17 | **[Physicians Certified to Issue a License for Medical Cannabis](https://data.gov.il/dataset/cannabis_certified_physicians)**<br>רופאים המוסמכים להנפיק רישיון לקנביס רפואי | משרד הבריאות | List of specialist physicians who are certified to issue a license to possess and use medical cannabis. This list may be updated from time to time. | 1 | XLSX |
+| 2021-02-16 | **[Pharmacies](https://data.gov.il/dataset/pharmacy)**<br>בתי מרקחת | עיריית מעלה אדומים | List of pharmacies in Ma'ale Adumim. | 1 | CSV |
+| 2021-02-10 | **[Pharmacies Authorized to Sell Medical Cannabis](https://data.gov.il/dataset/cannabis_pharmacies)**<br>בתי מרקחת המורשים למכור קנביס רפואי | משרד הבריאות | Licensed patients can purchase medical cannabis products at pharmacies authorized to sell them. | 1 | XLSX |
+| 2021-02-03 | **[List of Companies Where a Computerized Correction Was Made to the Office Holders](https://data.gov.il/dataset/companiespersonscleansing20200)**<br>רשימת החברות בהן בוצע תיקון מחשובי לבעלי התפקידים בהם | משרד המשפטים | As part of the processes of improving the data of office holders, including shareholders and directors, who were entered into the system without checking against the Population Registry, corrections… | 1 | CSV |
 
-English titles come from [Israel-Open-Data-Catalogue-Translations](https://github.com/danielrosehill/Israel-Open-Data-Catalogue-Translations) (LLM-translated, snapshot 2026-05-06). The Hebrew title is authoritative; datasets published after that snapshot show no English until it is refreshed. `datasets.csv` records which model produced each one.
+English titles and descriptions are machine translations (`gpt-4.1-mini` / `google/gemini-2.0-flash-001`) — data.gov.il publishes no English metadata. The Hebrew is the authoritative text; `datasets.csv` records which model produced each row.
 
 Machine-readable: [`datasets.csv`](./datasets.csv) · [full index](../../README.md)

@@ -1,2 +1,2 @@
-created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
-2016-11-01,2017-2018,הצעת תקציב לשנים 2017-2018,Budget Proposal for 2017-2018,google/gemini-2.0-flash-001,mof,משרד האוצר,1,XLSX,,https://data.gov.il/dataset/2017-2018
+created,slug,title_he,title_en,title_en_source,description_he,description_en,org_slug,org_title_he,num_resources,formats,license,url
+2016-11-01,2017-2018,הצעת תקציב לשנים 2017-2018,Budget Proposal for 2017-2018,google/gemini-2.0-flash-001,הצעת תקציב לשנים 2017-2018,Budget proposal for 2017-2018.,mof,משרד האוצר,1,XLSX,,https://data.gov.il/dataset/2017-2018

@@ -4,27 +4,27 @@
 
 Most active publishers: המשרד להגנת הסביבה (16), בנק ישראל (2).
 
-| Added | Dataset (Hebrew) | English title (hint) | Publisher | Res. | Formats |
+| Added | Dataset | Publisher | What it contains | Res. | Formats |
 | --- | --- | --- | --- | ---: | --- |
-| 2016-03-28 | [סקר ראדון](https://data.gov.il/dataset/radon) | Radon Survey | המשרד להגנת הסביבה | 1 | XML |
-| 2016-03-28 | [חומר חלקקי PM2.5](https://data.gov.il/dataset/pm2-5) | PM2.5 Particulate Matter | המשרד להגנת הסביבה | 1 | XML |
-| 2016-03-28 | [חומר חלקקי PM10](https://data.gov.il/dataset/pm-10) | PM10 Particulate Matter | המשרד להגנת הסביבה | 1 | XML |
-| 2016-03-28 | [תרכובות אורגניות נדיפות](https://data.gov.il/dataset/nmvoc) | Non-Methane Volatile Organic Compounds | המשרד להגנת הסביבה | 1 | XML |
-| 2016-03-28 | [תוכניות ניטור ימיות](https://data.gov.il/dataset/nitur-yamit) | Marine Monitoring Programs | המשרד להגנת הסביבה | 2 | XLSX;XML |
-| 2016-03-28 | [תחמוצות חנקן](https://data.gov.il/dataset/nitrogen_oxides) | Nitrogen Oxides | המשרד להגנת הסביבה | 1 | XML |
-| 2016-03-28 | [פחמן חד חמצני](https://data.gov.il/dataset/carbon-monoxide) | Carbon Monoxide | המשרד להגנת הסביבה | 1 | XML |
-| 2016-03-28 | [סניפי בנקים פיזיים](https://data.gov.il/dataset/branches) | Bank Branches | בנק ישראל | 2 | CSV |
-| 2016-03-28 | [מכשירים אוטומטיים – ATMs](https://data.gov.il/dataset/automated-devices) | Automated Devices – ATMs | בנק ישראל | 1 | CSV |
-| 2016-03-27 | [יחידות סביבתיות ואיגודי ערים לאיכות הסביבה](https://data.gov.il/dataset/yehidot) | Environmental Units and Associations of Cities for Environmental Quality | המשרד להגנת הסביבה | 1 | XLSX |
-| 2016-03-27 | [מדד הניקיון בחופי ישראל](https://data.gov.il/dataset/hof-naki) | Clean Coast Index | המשרד להגנת הסביבה | 1 | XML |
-| 2016-03-27 | [הפרדת פסולת ברשויות המקומיות](https://data.gov.il/dataset/hafradat-psolet) | Waste Separation in Local Authorities | המשרד להגנת הסביבה | 1 | XML |
-| 2016-03-27 | [אתרים לאומיים](https://data.gov.il/dataset/atarim-leumim) | National Sites | המשרד להגנת הסביבה | 1 | XML |
-| 2016-03-27 | [אזורי סכנה למקורות מים מזיהום דלק](https://data.gov.il/dataset/aquifer-sensitivity) | Danger zones for water sources from fuel contamination | המשרד להגנת הסביבה | 1 | XML |
-| 2016-03-27 | [אנטנות סלולריות בהקמה](https://data.gov.il/dataset/antenna_hakama) | Cellular Antennas Under Construction | המשרד להגנת הסביבה | 1 | XLSX |
-| 2016-03-09 | [רגישות שטחים פתוחים](https://data.gov.il/dataset/open-area-sens) | Open Area Sensitivity | המשרד להגנת הסביבה | 1 | XML |
-| 2016-03-09 | [חטיבות נוף](https://data.gov.il/dataset/hativot-nof) | Landscape Units | המשרד להגנת הסביבה | 1 | ZIP |
-| 2016-03-09 | [מבנים ירוקים](https://data.gov.il/dataset/greenbuildings) | Green Buildings | המשרד להגנת הסביבה | 1 | CSV |
+| 2016-03-28 | **[Radon Survey](https://data.gov.il/dataset/radon)**<br>סקר ראדון | המשרד להגנת הסביבה | The radon gas survey layer presents the results of surveys conducted over the past ten years. The layer presents a general picture (geometric mean) in each locality and should not be relied upon to… | 1 | XML |
+| 2016-03-28 | **[PM2.5 Particulate Matter](https://data.gov.il/dataset/pm2-5)**<br>חומר חלקקי PM2.5 | המשרד להגנת הסביבה | The emissions and transfers inventory is a database that presents the quantities of pollutants or waste emitted or transferred to the environment from various sources, including: transportation… | 1 | XML |
+| 2016-03-28 | **[PM10 Particulate Matter](https://data.gov.il/dataset/pm-10)**<br>חומר חלקקי PM10 | המשרד להגנת הסביבה | The emissions and transfers inventory is a database that presents the quantities of polluting substances or waste emitted or transferred to the environment from various sources, including… | 1 | XML |
+| 2016-03-28 | **[Non-Methane Volatile Organic Compounds](https://data.gov.il/dataset/nmvoc)**<br>תרכובות אורגניות נדיפות | המשרד להגנת הסביבה | The emissions and transfers inventory is a database that presents the quantities of polluting materials or waste emitted or transferred to the environment from various sources, including… | 1 | XML |
+| 2016-03-28 | **[Marine Monitoring Programs](https://data.gov.il/dataset/nitur-yamit)**<br>תוכניות ניטור ימיות | המשרד להגנת הסביבה | The monitoring programs layer presents all the monitoring activities currently and previously carried out along the coasts of the State of Israel. As part of the permits for discharge into the sea… | 2 | XLSX;XML |
+| 2016-03-28 | **[Nitrogen Oxides](https://data.gov.il/dataset/nitrogen_oxides)**<br>תחמוצות חנקן | המשרד להגנת הסביבה | The Pollutant Release and Transfer Register is a database that presents the quantities of pollutants or waste released or transferred to the environment from various sources, including… | 1 | XML |
+| 2016-03-28 | **[Carbon Monoxide](https://data.gov.il/dataset/carbon-monoxide)**<br>פחמן חד חמצני | המשרד להגנת הסביבה | The inventory of emissions and transfers is a database that presents the quantities of pollutants or waste emitted or transferred to the environment from various sources, including: transportation… | 1 | XML |
+| 2016-03-28 | **[Physical Bank Branches](https://data.gov.il/dataset/branches)**<br>סניפי בנקים פיזיים | בנק ישראל | The dataset includes information about physical branches of banking corporations only. | 2 | CSV |
+| 2016-03-28 | **[Automated Devices – ATMs](https://data.gov.il/dataset/automated-devices)**<br>מכשירים אוטומטיים – ATMs | בנק ישראל | The information is presented as an aid to the public, and responsibility for its validity rests solely with the banking corporations. | 1 | CSV |
+| 2016-03-27 | **[Environmental Units and Associations of Cities for Environmental Quality](https://data.gov.il/dataset/yehidot)**<br>יחידות סביבתיות ואיגודי ערים לאיכות הסביבה | המשרד להגנת הסביבה | Contact information for environmental units and associations of cities in the local government system. Search by local authority name, environmental unit, or association of cities. These units… | 1 | XLSX |
+| 2016-03-27 | **[Clean Coast Index](https://data.gov.il/dataset/hof-naki)**<br>מדד הניקיון בחופי ישראל | המשרד להגנת הסביבה | Cleanliness level in 40 unofficial beach sections in Israel, on the Mediterranean Sea and the Gulf of Eilat. The cleanliness level is rated from very clean to very dirty. Data on each beach section… | 1 | XML |
+| 2016-03-27 | **[Waste Separation in Local Authorities](https://data.gov.il/dataset/hafradat-psolet)**<br>הפרדת פסולת ברשויות המקומיות | המשרד להגנת הסביבה | Local authorities that have started waste separation at source with the support of the Ministry of Environmental Protection or independently. Data on each authority: the amount of support from the… | 1 | XML |
+| 2016-03-27 | **[National Sites](https://data.gov.il/dataset/atarim-leumim)**<br>אתרים לאומיים | המשרד להגנת הסביבה | Sites that have been declared by the state as "sites of national historical importance for the development of settlement in the country." | 1 | XML |
+| 2016-03-27 | **[Danger zones for water sources from fuel contamination](https://data.gov.il/dataset/aquifer-sensitivity)**<br>אזורי סכנה למקורות מים מזיהום דלק | המשרד להגנת הסביבה | Danger zones for water sources from fuel contamination | 1 | XML |
+| 2016-03-27 | **[Cellular Antennas Under Construction](https://data.gov.il/dataset/antenna_hakama)**<br>אנטנות סלולריות בהקמה | המשרד להגנת הסביבה | Cellular transmission sites under construction by Cellcom, Pelephone, and PHI. For more information: https://www.gov.il/he/departments/guides/radio_frequency_radiation | 1 | XLSX |
+| 2016-03-09 | **[Open Area Sensitivity](https://data.gov.il/dataset/open-area-sens)**<br>רגישות שטחים פתוחים | המשרד להגנת הסביבה | The potential damage to land resources (vegetation, heritage, relief, agriculture, etc.) in a specific landscape unit due to development. Data on landscape units: physiography, lithology, flora and… | 1 | XML |
+| 2016-03-09 | **[Landscape Units](https://data.gov.il/dataset/hativot-nof)**<br>חטיבות נוף | המשרד להגנת הסביבה | Landscape units are part of a method to assess the sensitivity and importance of open spaces, based on their characteristics and potential. This requires defining primary mapping units with shared… | 1 | ZIP |
+| 2016-03-09 | **[Green Buildings](https://data.gov.il/dataset/greenbuildings)**<br>מבנים ירוקים | המשרד להגנת הסביבה | This database, published by the Ministry of Environmental Protection, contains information on green buildings in planning and construction, built according to the Green Building Standard SI 5281. The… | 1 | CSV |
 
-English titles come from [Israel-Open-Data-Catalogue-Translations](https://github.com/danielrosehill/Israel-Open-Data-Catalogue-Translations) (LLM-translated, snapshot 2026-05-06). The Hebrew title is authoritative; datasets published after that snapshot show no English until it is refreshed. `datasets.csv` records which model produced each one.
+English titles and descriptions are machine translations (`gpt-4.1-mini` / `google/gemini-2.0-flash-001`) — data.gov.il publishes no English metadata. The Hebrew is the authoritative text; `datasets.csv` records which model produced each row.
 
 Machine-readable: [`datasets.csv`](./datasets.csv) · [full index](../../README.md)

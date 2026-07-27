@@ -4,15 +4,15 @@
 
 Most active publishers: משרד המשפטים (3), רשות מקרקעי ישראל (1), משרד החוץ (1).
 
-| Added | Dataset (Hebrew) | English title (hint) | Publisher | Res. | Formats |
+| Added | Dataset | Publisher | What it contains | Res. | Formats |
 | --- | --- | --- | --- | ---: | --- |
-| 2018-02-28 | [מלאי תכנוני למגורים](https://data.gov.il/dataset/housingunits-planning-inventory) | Planning Inventory for Housing Units | רשות מקרקעי ישראל | 3 | DOCX;XLS;ZIP |
-| 2018-02-25 | [אמנות משרד החוץ](https://data.gov.il/dataset/mfaamanot) | Ministry of Foreign Affairs Treaties | משרד החוץ | 1 | XLSX |
-| 2018-02-22 | [מחקרי המדען הראשי](https://data.gov.il/dataset/researches) | Chief Scientist's Researches | המשרד להגנת הסביבה | 1 | CSV |
-| 2018-02-20 | [מאגר הכונס הרשמי](https://data.gov.il/dataset/pr2018) | Official Receiver Database | משרד המשפטים | 4 | CSV;PDF |
-| 2018-02-20 | [מאגר עזבונות לטובת המדינה](https://data.gov.il/dataset/ezvonot2018) | Database of Estates for the Benefit of the State | משרד המשפטים | 6 | CSV;PDF |
-| 2018-02-06 | [מאגר עמותות וחברות לתועלת הציבור](https://data.gov.il/dataset/moj-amutot) | Database of Associations and Public Benefit Companies | משרד המשפטים | 5 | CSV;PDF |
+| 2018-02-28 | **[Planning Inventory for Housing Units](https://data.gov.il/dataset/housingunits-planning-inventory)**<br>מלאי תכנוני למגורים | רשות מקרקעי ישראל | The database includes detailed plans according to the Planning and Building Law, on state land, from threshold conditions to approved plans that still have the potential for housing units for… | 3 | DOCX;XLS;ZIP |
+| 2018-02-25 | **[Ministry of Foreign Affairs Treaties](https://data.gov.il/dataset/mfaamanot)**<br>אמנות משרד החוץ | משרד החוץ | List of bilateral treaties and agreements to which Israel is a party, from 1948 onwards. The treaties and agreements themselves can be viewed on the Ministry of Foreign Affairs website - Treaties… | 1 | XLSX |
+| 2018-02-22 | **[Chief Scientist's Researches](https://data.gov.il/dataset/researches)**<br>מחקרי המדען הראשי | המשרד להגנת הסביבה | This database includes studies and surveys commissioned and carried out with funding from the Chief Scientist at the Ministry of Environmental Protection. The content of the research is the sole… | 1 | CSV |
+| 2018-02-20 | **[Official Receiver Database](https://data.gov.il/dataset/pr2018)**<br>מאגר הכונס הרשמי | משרד המשפטים | Presents the profile of debtors in bankruptcy proceedings, the profile of companies in liquidation, and claims filed in these proceedings. It is possible to link between case databases and debt claim… | 4 | CSV;PDF |
+| 2018-02-20 | **[Database of Estates for the Benefit of the State](https://data.gov.il/dataset/ezvonot2018)**<br>מאגר עזבונות לטובת המדינה | משרד המשפטים | Information regarding deposits to the Estates Fund and the Endowments Fund, including funds from class action lawsuits and funds received as refunds from government ministries. The database also… | 6 | CSV;PDF |
+| 2018-02-06 | **[Database of Associations and Public Benefit Companies](https://data.gov.il/dataset/moj-amutot)**<br>מאגר עמותות וחברות לתועלת הציבור | משרד המשפטים | This database contains information on associations and public benefit companies, based on the Registrar of Associations and Registrar of Endowments databases: general info, quarterly reports of… | 5 | CSV;PDF |
 
-English titles come from [Israel-Open-Data-Catalogue-Translations](https://github.com/danielrosehill/Israel-Open-Data-Catalogue-Translations) (LLM-translated, snapshot 2026-05-06). The Hebrew title is authoritative; datasets published after that snapshot show no English until it is refreshed. `datasets.csv` records which model produced each one.
+English titles and descriptions are machine translations (`gpt-4.1-mini` / `google/gemini-2.0-flash-001`) — data.gov.il publishes no English metadata. The Hebrew is the authoritative text; `datasets.csv` records which model produced each row.
 
 Machine-readable: [`datasets.csv`](./datasets.csv) · [full index](../../README.md)

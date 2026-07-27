@@ -4,11 +4,11 @@
 
 Most active publishers: רשות מקרקעי ישראל (1), משרד התיירות (1).
 
-| Added | Dataset (Hebrew) | English title (hint) | Publisher | Res. | Formats |
+| Added | Dataset | Publisher | What it contains | Res. | Formats |
 | --- | --- | --- | --- | ---: | --- |
-| 2022-02-21 | [מאגר מודדים](https://data.gov.il/dataset/surveyers) | Surveyors Database | רשות מקרקעי ישראל | 1 | XLSX |
-| 2022-02-14 | [טלפונים למצבי חירום](https://data.gov.il/dataset/emergency_phones) | Emergency Phone Numbers | משרד התיירות | 2 | XLSX |
+| 2022-02-21 | **[Surveyors Database](https://data.gov.il/dataset/surveyers)**<br>מאגר מודדים | רשות מקרקעי ישראל | The Israel Land Authority hires licensed surveyors, independent firms, to perform mapping and surveying work. For this purpose, it operates a database of licensed surveyors who meet the professional… | 1 | XLSX |
+| 2022-02-14 | **[Emergency Phone Numbers](https://data.gov.il/dataset/emergency_phones)**<br>טלפונים למצבי חירום | משרד התיירות | Useful emergency phone numbers for the tourism industry. | 2 | XLSX |
 
-English titles come from [Israel-Open-Data-Catalogue-Translations](https://github.com/danielrosehill/Israel-Open-Data-Catalogue-Translations) (LLM-translated, snapshot 2026-05-06). The Hebrew title is authoritative; datasets published after that snapshot show no English until it is refreshed. `datasets.csv` records which model produced each one.
+English titles and descriptions are machine translations (`gpt-4.1-mini` / `google/gemini-2.0-flash-001`) — data.gov.il publishes no English metadata. The Hebrew is the authoritative text; `datasets.csv` records which model produced each row.
 
 Machine-readable: [`datasets.csv`](./datasets.csv) · [full index](../../README.md)

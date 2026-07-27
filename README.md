@@ -2,13 +2,63 @@
 
 What appeared on [data.gov.il](https://data.gov.il), month by month, newest first.
 
-**1197 datasets** across **124 months** — 2015-12 to 2026-07. Generated 2026-07-27 from the CKAN API.
+**1197 datasets** across **124 months** — 2015-12 to 2026-07. Generated 2026-07-27.
 
-The portal publishes a catalogue but no changelog: there is no way to ask it *what is new since I last looked*. Every dataset does carry a reliable `metadata_created`, so that history can be reconstructed and then kept current. This repo is that reconstruction.
+> **Unofficial.** This is not published by, affiliated with or endorsed by data.gov.il or the Israeli government. It is a third-party view built from the portal's public CKAN API.
+
+The portal publishes a catalogue but no changelog: there is no way to ask it *what is new since I last looked*. Every dataset does carry a `metadata_created` timestamp, so that history can be reconstructed and then kept current. This repo is that reconstruction.
+
+## How it is built, and what that means
+
+Each dataset is placed in a month by its **`metadata_created`** value, taken straight from the API — nothing is scraped and no date is inferred. The catalogue is pulled with `package_search?sort=metadata_created desc`, English is added by machine translation, and the month tree is regenerated from scratch each run.
+
+**Treat the dates as indicative, not authoritative.** `metadata_created` is the record's creation timestamp in the portal's own database. It is the best signal the API offers and it behaves sensibly here — 124 distinct months, no nulls, timestamps minutes apart within a publishing session — but it is not a guaranteed statement of when a dataset became publicly available, and nobody at the portal warrants it as one. If a date matters, verify it against the dataset page. This is meant for people trying to keep on top of the catalogue, not for citation.
+
+English titles and descriptions are machine translations (`gpt-4.1-mini` / `google/gemini-2.0-flash-001`) — data.gov.il publishes no English metadata. The Hebrew is the authoritative text; `datasets.csv` records which model produced each row.
+
+Full method, API quirks and known blind spots: [`docs/method.md`](./docs/method.md).
 
 - One folder per month: `months/YYYY-MM/` with a `README.md` table and a `datasets.csv`.
 - Rebuild with [`./build.sh`](./build.sh) — idempotent, so only real changes show as a diff.
-- Method, API quirks and caveats: [`docs/method.md`](./docs/method.md).
+
+## What's new
+
+The last 3 months in full. Older months are indexed below.
+
+### July 2026
+
+4 datasets · [month page](./months/2026-07/)
+
+| Added | Dataset | Publisher | What it contains |
+| --- | --- | --- | --- |
+| 2026-07-15 | **[Traffic Courts by District](https://data.gov.il/dataset/traffic-court-list)**<br>בתי המשפט לענייני תעבורה בחלוקה למחוזות | הרשות השופטת | This dataset allows locating traffic courts where cases can be opened according to local jurisdiction rules by entering a locality name. |
+| 2026-07-15 | **[Small Claims Courts by District](https://data.gov.il/dataset/small_claim-court-list)**<br>בתי המשפט לתביעות קטנות בחלוקה למחוזות | הרשות השופטת | This dataset allows locating small claims courts where cases can be opened according to local jurisdiction rules by entering a locality name. |
+| 2026-07-15 | **[Family Courts by District](https://data.gov.il/dataset/family-court-list)**<br>בתי המשפט לענייני משפחה בחלוקה למחוזות | הרשות השופטת | This dataset allows locating family courts where cases can be opened according to local jurisdiction rules by entering a locality name. |
+| 2026-07-12 | **[Grants Report for Calls for Proposals, Local Government Division - Sustainable Energy Unit](https://data.gov.il/dataset/se-grants)**<br>דוח מענקים לקולות קוראים, אגף שלטון מקומי - חטיבת אנרגיה מקיימת | משרד האנרגיה | Grants to promote renewable energy in local government. |
+
+### June 2026
+
+4 datasets · [month page](./months/2026-06/)
+
+| Added | Dataset | Publisher | What it contains |
+| --- | --- | --- | --- |
+| 2026-06-23 | **[Data Dictionary Library - Business Data Terminology](https://data.gov.il/dataset/data-doctionary-business)**<br>ספריית מילוני נתונים - טרמינולוגיית נתוני עסק | מערך הדיגיטל הלאומי | This library provides unified terminology for business entity data. It includes the main data record structure and code lists with standardized values describing businesses, organizations, legal… |
+| 2026-06-21 | **[Data Dictionary Library - Asset Data Terminology](https://data.gov.il/dataset/data-dictionary-asset)**<br>ספריית מילוני נתונים - טרמינולוגיית נתוני נכס | מערך הדיגיטל הלאומי | This library provides unified terminology for asset entity data. It includes the main data record structure and code lists with standardized values describing real estate and infrastructure assets… |
+| 2026-06-01 | **[Tunnels](https://data.gov.il/dataset/tunnels)**<br>מנהרות | משרד התחבורה והבטיחות בדרכים | Road tunnels. |
+| 2026-06-01 | **[Metro Depots](https://data.gov.il/dataset/depo_metro)**<br>דיפו מטרו | משרד התחבורה והבטיחות בדרכים | Existing and planned metro maintenance and operation complexes. |
+
+### May 2026
+
+6 datasets · [month page](./months/2026-05/)
+
+| Added | Dataset | Publisher | What it contains |
+| --- | --- | --- | --- |
+| 2026-05-31 | **[Metro Lines in Jerusalem Metropolitan Area](https://data.gov.il/dataset/metro_line_jlm)**<br>מטרו - קווים במטרופולין ירושלים | משרד התחבורה והבטיחות בדרכים | Planned metro lines in the Jerusalem metropolitan area. |
+| 2026-05-31 | **[Tel Aviv Metropolitan Mass Transit Strategy 2040](https://data.gov.il/dataset/mataan_tlv_2040)**<br>אסטרטגית למתע"ן מטרופולין ת"א 2040 | משרד התחבורה והבטיחות בדרכים | Mass transit network (light rail, BRT, metro) in the Tel Aviv metropolitan area as planned in the 2040 strategic plan. |
+| 2026-05-27 | **[Heavy Rail Tunnels](https://data.gov.il/dataset/rail_tunnels)**<br>מנהרות רכבת כבדה | משרד התחבורה והבטיחות בדרכים | Heavy rail tunnels. |
+| 2026-05-27 | **[Light Rail Tunnels](https://data.gov.il/dataset/lrt_tunnels)**<br>מנהרות רכבת קלה | משרד התחבורה והבטיחות בדרכים | Light rail tunnels. |
+| 2026-05-18 | **[Data Dictionary Library - Person Data Terminology](https://data.gov.il/dataset/data-dictionary-person)**<br>ספריית מילוני נתונים - טרמינולוגיית נתוני אדם | מערך הדיגיטל הלאומי | --Beta Version-- This dictionary library provides unified terminology for person entity data values. It includes the main data record structure and a collection of dictionaries with relevant values… |
+| 2026-05-06 | **[Authorized entities for conducting operating regime (integration) tests](https://data.gov.il/dataset/authorized-official)**<br>גורמים מוסמכים לביצוע בדיקת משטר הפעלות (אינטגרציה) | כבאות והצלה לישראל | Details of the authorized entities for conducting operating regime tests for fire safety systems - integration, by the Israel Fire and Rescue Authority. |
 
 ## Timeline
 
@@ -31,7 +81,7 @@ Peak month is **2015-12** with 113 datasets — the portal's initial seed load r
 
 Whole-timeline aggregate: [`additions-by-month.csv`](./additions-by-month.csv).
 
-## Months
+## All months
 
 ### 2026
 
@@ -221,5 +271,5 @@ Whole-timeline aggregate: [`additions-by-month.csv`](./additions-by-month.csv).
 
 | Repo | What it holds |
 | --- | --- |
-| [Israel-Open-Data-Resources](https://github.com/danielrosehill/Israel-Open-Data-Resources) | Catalogue snapshots, the CKAN API documentation, bilingual PDF catalogue, index of Israeli open-data projects |
-| [Israel-Open-Data-Catalogue-Translations](https://github.com/danielrosehill/Israel-Open-Data-Catalogue-Translations) | Hebrew→English mapping keyed by dataset slug (source of the English hints here) |
+| [Israel-Open-Data-Resources](https://github.com/danielrosehill/Israel-Open-Data-Resources) | Catalogue snapshots, CKAN API documentation, bilingual PDF catalogue, index of Israeli open-data projects |
+| [Israel-Open-Data-Catalogue-Translations](https://github.com/danielrosehill/Israel-Open-Data-Catalogue-Translations) | Hebrew→English mapping keyed by dataset slug; seeded the translations here |

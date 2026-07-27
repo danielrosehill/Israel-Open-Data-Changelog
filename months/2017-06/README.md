@@ -4,22 +4,22 @@
 
 Most active publishers: המשרד להגנת הסביבה (10), משרד הפנים (1), המשרד לשירותי דת (1).
 
-| Added | Dataset (Hebrew) | English title (hint) | Publisher | Res. | Formats |
+| Added | Dataset | Publisher | What it contains | Res. | Formats |
 | --- | --- | --- | --- | ---: | --- |
-| 2017-06-26 | [חופים ותחנות הצלה](https://data.gov.il/dataset/beach) | Beaches and Rescue Stations | משרד הפנים | 1 | XLSX |
-| 2017-06-22 | [תמיכות](https://data.gov.il/dataset/support) | Subsidies | המשרד להגנת הסביבה | 2 | CSV;XLSX |
-| 2017-06-22 | [קול קורא - משרד להגנת הסביבה](https://data.gov.il/dataset/open-call) | Open Call - Ministry of Environmental Protection | המשרד להגנת הסביבה | 2 | CSV;XLSX |
-| 2017-06-22 | [גנים ירוקים](https://data.gov.il/dataset/greenkd) | Green Kindergartens | המשרד להגנת הסביבה | 2 | XLS;XLSX |
-| 2017-06-20 | [מכוני טיהור שפכים - מט"ש](https://data.gov.il/dataset/matash) | Wastewater Treatment Plants | המשרד להגנת הסביבה | 1 | XLSX |
-| 2017-06-15 | [מפעלים בעלי אישור רוחבי](https://data.gov.il/dataset/wide-approval) | Factories with Broad Approval | המשרד להגנת הסביבה | 1 | CSV |
-| 2017-06-13 | [מרשם מעבדות דיגום ואנליזה אסבסט](https://data.gov.il/dataset/asbestsamplinganalysis) | Register of Asbestos Sampling and Analysis Laboratories | המשרד להגנת הסביבה | 1 | XLSX |
-| 2017-06-13 | [אתרי פסולת אסבסט](https://data.gov.il/dataset/asbest-waste-sites) | Asbestos Waste Sites | המשרד להגנת הסביבה | 1 | CSV |
-| 2017-06-11 | [מדבירים מורשים](https://data.gov.il/dataset/madbirim) | Licensed Pest Control Operators | המשרד להגנת הסביבה | 1 | CSV |
-| 2017-06-08 | [לרשימת הנרשמים לנישואין](https://data.gov.il/dataset/https-shirathayam-m-datit-org-il-pirsumnisuin) | List of Marriage Registrants | המשרד לשירותי דת | 1 | — |
-| 2017-06-06 | [קובץ השכבה הארצית של האזורים הסטטיסטיים ממפקד 2008](https://data.gov.il/dataset/statistical-area-2008) | National Layer File of Statistical Areas from the 2008 Census | הלשכה המרכזית לסטטיסטיקה | 1 | ZIP |
-| 2017-06-06 | [מפעלים](https://data.gov.il/dataset/factory) | Factories | המשרד להגנת הסביבה | 1 | CSV |
-| 2017-06-06 | [היתרים לעבודות אסבסט](https://data.gov.il/dataset/asbest-permit-03-2016) | Asbestos Work Permits | המשרד להגנת הסביבה | 1 | CSV |
+| 2017-06-26 | **[Beaches and Rescue Stations](https://data.gov.il/dataset/beach)**<br>חופים ותחנות הצלה | משרד הפנים | Details of beaches and rescue stations by district, sea, and municipal body, including beach types and data - length, width and coordinates for each station. | 1 | XLSX |
+| 2017-06-22 | **[Subsidies](https://data.gov.il/dataset/support)**<br>תמיכות | המשרד להגנת הסביבה | The Ministry of Environmental Protection supports various bodies each year that carry out projects that promote environmental quality in Israel. This page publishes the Ministry of Environmental… | 2 | CSV;XLSX |
+| 2017-06-22 | **[Open Call - Ministry of Environmental Protection](https://data.gov.il/dataset/open-call)**<br>קול קורא - משרד להגנת הסביבה | המשרד להגנת הסביבה | An open call is an official publication on behalf of a body or person. The open call is intended to connect a dedicated budget to an operation. Therefore, the contents of the open call will usually… | 2 | CSV;XLSX |
+| 2017-06-22 | **[Green Kindergartens](https://data.gov.il/dataset/greenkd)**<br>גנים ירוקים | המשרד להגנת הסביבה | A green kindergarten promotes values of respect for others, nature, and the environment, connection to the place, and a desire to preserve, change, and influence the environment; improves the quality… | 2 | XLS;XLSX |
+| 2017-06-20 | **[Wastewater Treatment Plants](https://data.gov.il/dataset/matash)**<br>מכוני טיהור שפכים - מט"ש | המשרד להגנת הסביבה | A database containing information about all wastewater treatment plants in Israel, including plant details and annual reports. | 1 | XLSX |
+| 2017-06-15 | **[Factories with Broad Approval](https://data.gov.il/dataset/wide-approval)**<br>מפעלים בעלי אישור רוחבי | המשרד להגנת הסביבה | A database containing a list of factories that have received official approval from the Ministry of Environmental Protection to treat hazardous waste and are authorized to receive hazardous waste… | 1 | CSV |
+| 2017-06-13 | **[Register of Asbestos Sampling and Analysis Laboratories](https://data.gov.il/dataset/asbestsamplinganalysis)**<br>מרשם מעבדות דיגום ואנליזה אסבסט | המשרד להגנת הסביבה | Register of analysis laboratories and their details, sampling laboratories and their details, asbestos samplers, and recognition of external laboratories (according to Section 33 in the Law for the… | 1 | XLSX |
+| 2017-06-13 | **[Asbestos Waste Sites](https://data.gov.il/dataset/asbest-waste-sites)**<br>אתרי פסולת אסבסט | המשרד להגנת הסביבה | This dataset contains all waste sites licensed to work with asbestos, including site details, the type of asbestos handled, and license validity, according to Section 33 of the Asbestos Hazard… | 1 | CSV |
+| 2017-06-11 | **[Licensed Pest Control Operators](https://data.gov.il/dataset/madbirim)**<br>מדבירים מורשים | המשרד להגנת הסביבה | A database of all licensed pest control operators in Israel, certified and licensed by the Ministry of Environmental Protection. Details include license validity and type. The most up-to-date… | 1 | CSV |
+| 2017-06-08 | **[List of Marriage Registrants](https://data.gov.il/dataset/https-shirathayam-m-datit-org-il-pirsumnisuin)**<br>לרשימת הנרשמים לנישואין | המשרד לשירותי דת | — | 1 | — |
+| 2017-06-06 | **[National Layer File of Statistical Areas from the 2008 Census](https://data.gov.il/dataset/statistical-area-2008)**<br>קובץ השכבה הארצית של האזורים הסטטיסטיים ממפקד 2008 | הלשכה המרכזית לסטטיסטיקה | Use of files on statistical areas from the 2008 Census is subject to a license agreement at data.gov.il. The information from the layer does not constitute an endorsement for the reconstruction of… | 1 | ZIP |
+| 2017-06-06 | **[Factories](https://data.gov.il/dataset/factory)**<br>מפעלים | המשרד להגנת הסביבה | A database containing all factories and environmental sites in Israel and their details. The data fields in the database are: Name, Additional Name, ID Number, District, Locality, Site Type, and… | 1 | CSV |
+| 2017-06-06 | **[Asbestos Work Permits](https://data.gov.il/dataset/asbest-permit-03-2016)**<br>היתרים לעבודות אסבסט | המשרד להגנת הסביבה | The database contains applications for permits for asbestos work from the second quarter of 2015 to the first quarter of 2016 inclusive. The database contains the area where the work will be… | 1 | CSV |
 
-English titles come from [Israel-Open-Data-Catalogue-Translations](https://github.com/danielrosehill/Israel-Open-Data-Catalogue-Translations) (LLM-translated, snapshot 2026-05-06). The Hebrew title is authoritative; datasets published after that snapshot show no English until it is refreshed. `datasets.csv` records which model produced each one.
+English titles and descriptions are machine translations (`gpt-4.1-mini` / `google/gemini-2.0-flash-001`) — data.gov.il publishes no English metadata. The Hebrew is the authoritative text; `datasets.csv` records which model produced each row.
 
 Machine-readable: [`datasets.csv`](./datasets.csv) · [full index](../../README.md)

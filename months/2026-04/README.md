@@ -4,10 +4,10 @@
 
 Most active publisher: משרד הכלכלה והתעשייה (1).
 
-| Added | Dataset (Hebrew) | English title (hint) | Publisher | Res. | Formats |
+| Added | Dataset | Publisher | What it contains | Res. | Formats |
 | --- | --- | --- | --- | ---: | --- |
-| 2026-04-12 | [סניפי הסל של ישראל](https://data.gov.il/dataset/israel-sal) | Israel SAL Branches | משרד הכלכלה והתעשייה | 1 | CSV |
+| 2026-04-12 | **[Israel SAL Branches](https://data.gov.il/dataset/israel-sal)**<br>סניפי הסל של ישראל | משרד הכלכלה והתעשייה | Israel SAL Branches | 1 | CSV |
 
-English titles come from [Israel-Open-Data-Catalogue-Translations](https://github.com/danielrosehill/Israel-Open-Data-Catalogue-Translations) (LLM-translated, snapshot 2026-05-06). The Hebrew title is authoritative; datasets published after that snapshot show no English until it is refreshed. `datasets.csv` records which model produced each one.
+English titles and descriptions are machine translations (`gpt-4.1-mini` / `google/gemini-2.0-flash-001`) — data.gov.il publishes no English metadata. The Hebrew is the authoritative text; `datasets.csv` records which model produced each row.
 
 Machine-readable: [`datasets.csv`](./datasets.csv) · [full index](../../README.md)

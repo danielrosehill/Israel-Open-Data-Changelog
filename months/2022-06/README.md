@@ -4,19 +4,19 @@
 
 Most active publishers: משרד הבריאות (3), משרד התחבורה והבטיחות בדרכים (3), הרשות הממשלתית למים ולביוב (2).
 
-| Added | Dataset (Hebrew) | English title (hint) | Publisher | Res. | Formats |
+| Added | Dataset | Publisher | What it contains | Res. | Formats |
 | --- | --- | --- | --- | ---: | --- |
-| 2022-06-22 | [מורשה היתרים](https://data.gov.il/dataset/permit-license) | Permit License | משרד העבודה | 1 | CSV |
-| 2022-06-21 | [מעבדות רפואיות](https://data.gov.il/dataset/labs-list) | Medical Laboratories | משרד הבריאות | 1 | XLSX |
-| 2022-06-21 | [נתוני כלוריד בכנרת](https://data.gov.il/dataset/kinneret_cl) | Chloride Data in the Kinneret | הרשות הממשלתית למים ולביוב | 1 | CSV |
-| 2022-06-21 | [רשימת מעבדות מזון](https://data.gov.il/dataset/food-fabs-lists) | List of Food Laboratories | משרד הבריאות | 1 | XLSX |
-| 2022-06-19 | [זמני הגעה לתחנה VM ברמת שעה](https://data.gov.il/dataset/arrivaltostationhours) | Arrival Times to Station VM - Hourly | משרד התחבורה והבטיחות בדרכים | 4 | CSV |
-| 2022-06-19 | [מאגר זמני הגעה לתחנה VM ברמת יום ושעה](https://data.gov.il/dataset/arrivaltostationdayandhours) | Database of Arrival Times to VM Station at Day and Hour Level | משרד התחבורה והבטיחות בדרכים | 4 | CSV |
-| 2022-06-16 | [תחנות תחבורה ציבורית](https://data.gov.il/dataset/bus_stops) | Public Transportation Stops | משרד התחבורה והבטיחות בדרכים | 1 | CSV |
-| 2022-06-15 | [אשפוזיות לגמילה מסמים ומאלכוהול](https://data.gov.il/dataset/drugs-rehab) | Drug and Alcohol Rehabilitation Centers | משרד הבריאות | 1 | CSV |
-| 2022-06-12 | [מועצות דתיות וראשיהן](https://data.gov.il/dataset/councils) | Religious Councils and Their Heads | המשרד לשירותי דת | 1 | XLS |
-| 2022-06-06 | [מפלס מי תהום היסטורי](https://data.gov.il/dataset/aquifer_level_history) | Historical Groundwater Level | הרשות הממשלתית למים ולביוב | 1 | ZIP |
+| 2022-06-22 | **[Permit License](https://data.gov.il/dataset/permit-license)**<br>מורשה היתרים | משרד העבודה | Permit License | 1 | CSV |
+| 2022-06-21 | **[Medical Laboratories](https://data.gov.il/dataset/labs-list)**<br>מעבדות רפואיות | משרד הבריאות | List of medical laboratories in the Ministry of Health and whether they are recognized for specialization. | 1 | XLSX |
+| 2022-06-21 | **[Chloride Data in the Kinneret](https://data.gov.il/dataset/kinneret_cl)**<br>נתוני כלוריד בכנרת | הרשות הממשלתית למים ולביוב | Data from the weekly sampling carried out by the Kinneret Limnological Laboratory (KLL) at station A in the center of the Kinneret at a depth of 1 meter. The sampling results are transferred by… | 1 | CSV |
+| 2022-06-21 | **[List of Food Laboratories](https://data.gov.il/dataset/food-fabs-lists)**<br>רשימת מעבדות מזון | משרד הבריאות | List of food laboratories | 1 | XLSX |
+| 2022-06-19 | **[Arrival Times to Station VM - Hourly](https://data.gov.il/dataset/arrivaltostationhours)**<br>זמני הגעה לתחנה VM ברמת שעה | משרד התחבורה והבטיחות בדרכים | Average arrival times and standard deviation (in minutes) for each station, line, direction, and alternative, from the first station, according to the vehicle's planned departure time in the license… | 4 | CSV |
+| 2022-06-19 | **[Database of Arrival Times to VM Station at Day and Hour Level](https://data.gov.il/dataset/arrivaltostationdayandhours)**<br>מאגר זמני הגעה לתחנה VM ברמת יום ושעה | משרד התחבורה והבטיחות בדרכים | The database presents the average arrival times and standard deviation in minutes for each line direction and alternative, from the first station according to the planned vehicle departure day and… | 4 | CSV |
+| 2022-06-16 | **[Public Transportation Stops](https://data.gov.il/dataset/bus_stops)**<br>תחנות תחבורה ציבורית | משרד התחבורה והבטיחות בדרכים | A helper file for spatial allocation of bus, light rail, and Israel Railways stations, including metropolitan area, settlement/regional council area, neighborhood, and statistical area. The file also… | 1 | CSV |
+| 2022-06-15 | **[Drug and Alcohol Rehabilitation Centers](https://data.gov.il/dataset/drugs-rehab)**<br>אשפוזיות לגמילה מסמים ומאלכוהול | משרד הבריאות | These facilities provide rapid intake, detoxification, and referral for continued treatment, marking the beginning of a long treatment process. | 1 | CSV |
+| 2022-06-12 | **[Religious Councils and Their Heads](https://data.gov.il/dataset/councils)**<br>מועצות דתיות וראשיהן | המשרד לשירותי דת | Details of religious councils in Israel and their heads. | 1 | XLS |
+| 2022-06-06 | **[Historical Groundwater Level](https://data.gov.il/dataset/aquifer_level_history)**<br>מפלס מי תהום היסטורי | הרשות הממשלתית למים ולביוב | Layer of groundwater levels in the coastal aquifer measured in 1933. These levels represent the historical levels before the decline in levels due to water extraction. | 1 | ZIP |
 
-English titles come from [Israel-Open-Data-Catalogue-Translations](https://github.com/danielrosehill/Israel-Open-Data-Catalogue-Translations) (LLM-translated, snapshot 2026-05-06). The Hebrew title is authoritative; datasets published after that snapshot show no English until it is refreshed. `datasets.csv` records which model produced each one.
+English titles and descriptions are machine translations (`gpt-4.1-mini` / `google/gemini-2.0-flash-001`) — data.gov.il publishes no English metadata. The Hebrew is the authoritative text; `datasets.csv` records which model produced each row.
 
 Machine-readable: [`datasets.csv`](./datasets.csv) · [full index](../../README.md)

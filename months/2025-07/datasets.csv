@@ -1,2 +1,2 @@
-created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
-2025-07-02,water-fabs-lists,רשימת מעבדות מים,List of Water Labs,google/gemini-2.0-flash-001,ministry-health,משרד הבריאות,1,XLSX,Other (Open),https://data.gov.il/dataset/water-fabs-lists
+created,slug,title_he,title_en,title_en_source,description_he,description_en,org_slug,org_title_he,num_resources,formats,license,url
+2025-07-02,water-fabs-lists,רשימת מעבדות מים,List of Water Labs,google/gemini-2.0-flash-001,רשימת מעבדות מים,List of water labs.,ministry-health,משרד הבריאות,1,XLSX,Other (Open),https://data.gov.il/dataset/water-fabs-lists

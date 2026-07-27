@@ -4,11 +4,11 @@
 
 Most active publishers: הרשות לזכויות ניצולי השואה (1), בתי הדין הרבניים (1).
 
-| Added | Dataset (Hebrew) | English title (hint) | Publisher | Res. | Formats |
+| Added | Dataset | Publisher | What it contains | Res. | Formats |
 | --- | --- | --- | --- | ---: | --- |
-| 2025-03-06 | [מועדי מרכזי שירות של הרשות לזכויות ניצולי השואה לחודשים מרץ-ספטמבר 2025](https://data.gov.il/dataset/3-9-2025) | Service Center Dates for the Authority for Holocaust Survivors' Rights for the Months of March-September 2025 | הרשות לזכויות ניצולי השואה | 1 | CSV |
-| 2025-03-02 | [רשימת טוענים רבניים](https://data.gov.il/dataset/toanim) | List of Rabbinical Pleaders | בתי הדין הרבניים | 1 | XLSX |
+| 2025-03-06 | **[Service Center Dates for the Authority for Holocaust Survivors' Rights for the Months of March-September 2025](https://data.gov.il/dataset/3-9-2025)**<br>מועדי מרכזי שירות של הרשות לזכויות ניצולי השואה לחודשים מרץ-ספטמבר 2025 | הרשות לזכויות ניצולי השואה | This database will include the locations and dates of public reception for the Authority for Holocaust Survivors' Rights in various cities throughout the country from Tel Hai in the north to Eilat in… | 1 | CSV |
+| 2025-03-02 | **[List of Rabbinical Pleaders](https://data.gov.il/dataset/toanim)**<br>רשימת טוענים רבניים | בתי הדין הרבניים | List of Rabbinical Pleaders | 1 | XLSX |
 
-English titles come from [Israel-Open-Data-Catalogue-Translations](https://github.com/danielrosehill/Israel-Open-Data-Catalogue-Translations) (LLM-translated, snapshot 2026-05-06). The Hebrew title is authoritative; datasets published after that snapshot show no English until it is refreshed. `datasets.csv` records which model produced each one.
+English titles and descriptions are machine translations (`gpt-4.1-mini` / `google/gemini-2.0-flash-001`) — data.gov.il publishes no English metadata. The Hebrew is the authoritative text; `datasets.csv` records which model produced each row.
 
 Machine-readable: [`datasets.csv`](./datasets.csv) · [full index](../../README.md)

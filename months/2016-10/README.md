@@ -4,12 +4,12 @@
 
 Most active publisher: משרד החינוך (3).
 
-| Added | Dataset (Hebrew) | English title (hint) | Publisher | Res. | Formats |
+| Added | Dataset | Publisher | What it contains | Res. | Formats |
 | --- | --- | --- | --- | ---: | --- |
-| 2016-10-25 | [מאפייני מוסדות חינוך בפיקוח משרד החינוך](https://data.gov.il/dataset/mosdot) | Characteristics of Educational Institutions Supervised by the Ministry of Education | משרד החינוך | 1 | XLSX |
-| 2016-10-25 | [קובץ המכיל רשימת הכיתות במוסדות החינוך בפיקוח משרד החינוך](https://data.gov.il/dataset/kitot) | File Containing a List of Classrooms in Educational Institutions Supervised by the Ministry of Education | משרד החינוך | 1 | XLSX |
-| 2016-10-25 | [קואורדינטות מוסדות החינוך](https://data.gov.il/dataset/coordinates) | Educational Institutions Coordinates | משרד החינוך | 1 | CSV |
+| 2016-10-25 | **[Characteristics of Educational Institutions Supervised by the Ministry of Education](https://data.gov.il/dataset/mosdot)**<br>מאפייני מוסדות חינוך בפיקוח משרד החינוך | משרד החינוך | A file containing all educational institutions supervised by the Ministry of Education. | 1 | XLSX |
+| 2016-10-25 | **[File Containing a List of Classrooms in Educational Institutions Supervised by the Ministry of Education](https://data.gov.il/dataset/kitot)**<br>קובץ המכיל רשימת הכיתות במוסדות החינוך בפיקוח משרד החינוך | משרד החינוך | File containing a list of classrooms in educational institutions supervised by the Ministry of Education. | 1 | XLSX |
+| 2016-10-25 | **[Educational Institutions Coordinates](https://data.gov.il/dataset/coordinates)**<br>קואורדינטות מוסדות החינוך | משרד החינוך | The geographic location of educational institutions. The file contains coordinates of the main entrance to the institution, both in the New Israel Grid and in the global grid. In addition, the file… | 1 | CSV |
 
-English titles come from [Israel-Open-Data-Catalogue-Translations](https://github.com/danielrosehill/Israel-Open-Data-Catalogue-Translations) (LLM-translated, snapshot 2026-05-06). The Hebrew title is authoritative; datasets published after that snapshot show no English until it is refreshed. `datasets.csv` records which model produced each one.
+English titles and descriptions are machine translations (`gpt-4.1-mini` / `google/gemini-2.0-flash-001`) — data.gov.il publishes no English metadata. The Hebrew is the authoritative text; `datasets.csv` records which model produced each row.
 
 Machine-readable: [`datasets.csv`](./datasets.csv) · [full index](../../README.md)

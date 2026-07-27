@@ -1,0 +1,5 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2023-07-24,rama_meitzav,"ראמ""ה מיצ""ב",RAMA Meitzav,google/gemini-2.0-flash-001,ministry_of_education,משרד החינוך,8,CSV;PDF,Other (Open),https://data.gov.il/dataset/rama_meitzav
+2023-07-13,environmental-health-professionals-certified,רשימת בעלי הכשרות בבריאות הסביבה,List of Certified Environmental Health Professionals,google/gemini-2.0-flash-001,ministry-health,משרד הבריאות,1,XLSX,אחר (פתוח),https://data.gov.il/dataset/environmental-health-professionals-certified
+2023-07-11,disabilities-centers-ar,מרכזי אבחון לאנשים עם מוגבלות שכלית התפתחותית مراكز التشخيص للأشخاص ذوي الإعاقة العقلية والتطورية,Diagnostic Centers for People with Intellectual Developmental Disabilities,google/gemini-2.0-flash-001,ministry_of_social_affairs,משרד הרווחה והביטחון החברתי,1,XLSX,אחר (פתוח),https://data.gov.il/dataset/disabilities-centers-ar
+2023-07-04,manager-elections-2023,פרטי קשר עם מנהלי הבחירות,Contact Information for Election Managers,google/gemini-2.0-flash-001,interior_affairs,משרד הפנים,1,XLSX,Other (Open),https://data.gov.il/dataset/manager-elections-2023

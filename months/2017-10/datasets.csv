@@ -1,0 +1,8 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2017-10-31,radon-practitioners,בעלי היתר לשירותי בדיקת גז ראדון,Licensed Radon Testing Professionals,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,CSV,,https://data.gov.il/dataset/radon-practitioners
+2017-10-31,radon-lab-practitioners,מעבדות לבדיקת גז ראדון ותכולת חומרים רדיואקטיביים,Radon Gas and Radioactive Material Testing Laboratories,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,CSV,,https://data.gov.il/dataset/radon-lab-practitioners
+2017-10-31,planresearchers,חוקרים לשמיעת התנגדויות - מינהל התכנון,Planning Administration - Researchers for Hearing Objections,google/gemini-2.0-flash-001,iplan,מינהל התכנון,1,XLSX,,https://data.gov.il/dataset/planresearchers
+2017-10-31,freedom-of-info,מאגר חופש המידע,Freedom of Information Database,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,2,CSV;XLSX,,https://data.gov.il/dataset/freedom-of-info
+2017-10-26,serviceindex,נתוני מדד שירות – חברות ביטוח,Service Index Data - Insurance Companies,google/gemini-2.0-flash-001,cma,"רשות שוק ההון, ביטוח וחיסכון",4,DOCX;XLSX,,https://data.gov.il/dataset/serviceindex
+2017-10-03,assb62017,ביצוע תקציב על שינוייו יוני 2017 לא מבוקר,Budget Execution on Changes June 2017 Unaudited,google/gemini-2.0-flash-001,mof,משרד האוצר,1,XLS,,https://data.gov.il/dataset/assb62017
+2017-10-01,infrastructures2017,תשתית לצמיחה 2017 - התכנית הרב שנתית לפיתוח תשתיות,Infrastructure for Growth 2017 - Multi-Year Infrastructure Development Plan,google/gemini-2.0-flash-001,pmo,משרד ראש הממשלה,1,XLSX,,https://data.gov.il/dataset/infrastructures2017

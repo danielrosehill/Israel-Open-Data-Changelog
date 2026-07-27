@@ -1,0 +1,5 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2026-07-15,traffic-court-list,בתי המשפט לענייני תעבורה בחלוקה למחוזות,,,the_judicial_authority,הרשות השופטת,1,XLSX,אחר (פתוח),https://data.gov.il/dataset/traffic-court-list
+2026-07-15,small_claim-court-list,בתי המשפט לתביעות קטנות בחלוקה למחוזות,,,the_judicial_authority,הרשות השופטת,1,XLSX,אחר (פתוח),https://data.gov.il/dataset/small_claim-court-list
+2026-07-15,family-court-list,בתי המשפט לענייני משפחה בחלוקה למחוזות,,,the_judicial_authority,הרשות השופטת,1,XLSX,אחר (פתוח),https://data.gov.il/dataset/family-court-list
+2026-07-12,se-grants,"דוח מענקים לקולות קוראים, אגף שלטון מקומי - חטיבת אנרגיה מקיימת",,,energy_and_water,משרד האנרגיה,1,XLSX,אחר (פתוח),https://data.gov.il/dataset/se-grants

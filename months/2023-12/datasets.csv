@@ -1,0 +1,7 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2023-12-27,street-trees,מאגר אילנות רחוב,Street Tree Database,google/gemini-2.0-flash-001,ministry_of_agriculture,משרד החקלאות וביטחון המזון,1,CSV,אחר (פתוח),https://data.gov.il/dataset/street-trees
+2023-12-26,workshops-training-emergency,סדנאות והכשרות בחירום,Emergency Workshops and Training,google/gemini-2.0-flash-001,labor,משרד העבודה,1,XLSX,Other (Open),https://data.gov.il/dataset/workshops-training-emergency
+2023-12-25,shovim,רשימת שוחטים ובודקים,List of Shochtim and Bodkim,google/gemini-2.0-flash-001,rabanot,הרבנות הראשית לישראל,1,CSV,Other (Open),https://data.gov.il/dataset/shovim
+2023-12-20,takanot_hayerusha-batei_hadin_hasharaim,תקנות הירושה – בתי הדין השרעיים – בשפה הערבית,Inheritance Regulations – Sharia Courts – in Arabic,google/gemini-2.0-flash-001,ministry_of_justice,משרד המשפטים,1,CSV,אחר (פתוח),https://data.gov.il/dataset/takanot_hayerusha-batei_hadin_hasharaim
+2023-12-20,takanot_hayerusha-batei_hadin_hadruzim,תקנות הירושה – בתי הדין הדרוזים – בשפה הערבית,Inheritance Regulations - Druze Courts - Arabic,google/gemini-2.0-flash-001,ministry_of_justice,משרד המשפטים,1,CSV,אחר (פתוח),https://data.gov.il/dataset/takanot_hayerusha-batei_hadin_hadruzim
+2023-12-20,metrology,משקלות ומידות,Weights and Measures,google/gemini-2.0-flash-001,moital,משרד הכלכלה והתעשייה,1,CSV,אחר (פתוח),https://data.gov.il/dataset/metrology

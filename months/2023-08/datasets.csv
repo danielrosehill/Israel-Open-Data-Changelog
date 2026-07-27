@@ -1,0 +1,6 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2023-08-15,teunot2022,תאונות דרכים עם נפגעים - 2022 - PUF מקוצר,Road Accidents with Casualties - 2022 - Abbreviated PUF,google/gemini-2.0-flash-001,lamas,הלשכה המרכזית לסטטיסטיקה,6,CSV;XLSX,אחר (פתוח),https://data.gov.il/dataset/teunot2022
+2023-08-09,bph_infra_exist,שבילי אופניים - תשתית רכיבה קיימת,Bicycle Paths - Existing Riding Infrastructure,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,4,CSV;XLSX;ZIP,Other (Open),https://data.gov.il/dataset/bph_infra_exist
+2023-08-07,assistance-and-intervention,תיק התערבות,Intervention File,google/gemini-2.0-flash-001,ministry_of_social_affairs,משרד הרווחה והביטחון החברתי,6,CSV;PDF,אחר (פתוח),https://data.gov.il/dataset/assistance-and-intervention
+2023-08-06,mtl-families-centers,מרכזי יעוץ למשפחות של נפגעי נפש,Counseling Centers for Families of the Mentally Ill,google/gemini-2.0-flash-001,ministry-health,משרד הבריאות,1,CSV,אחר (פתוח),https://data.gov.il/dataset/mtl-families-centers
+2023-08-01,companies-training-emergency-medicine-medics,חברות להכשרת חובשי רפואת חירום,Emergency Medicine Medic Training Companies,google/gemini-2.0-flash-001,ministry-health,משרד הבריאות,1,CSV,Other (Open),https://data.gov.il/dataset/companies-training-emergency-medicine-medics

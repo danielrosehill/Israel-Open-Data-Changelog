@@ -1,0 +1,11 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2016-09-08,universities,אוניברסיטאות,Universities,google/gemini-2.0-flash-001,israel_mapping_center,המרכז למיפוי ישראל,1,CSV,,https://data.gov.il/dataset/universities
+2016-09-08,talmudiccollege,ישיבות,Talmudic Colleges,google/gemini-2.0-flash-001,israel_mapping_center,המרכז למיפוי ישראל,1,CSV,Other (Open),https://data.gov.il/dataset/talmudiccollege
+2016-09-08,school,בתי ספר,Schools,google/gemini-2.0-flash-001,israel_mapping_center,המרכז למיפוי ישראל,1,CSV,,https://data.gov.il/dataset/school
+2016-09-08,researchinstitute,מכוני מחקר,Research Institutes,google/gemini-2.0-flash-001,israel_mapping_center,המרכז למיפוי ישראל,1,CSV,,https://data.gov.il/dataset/researchinstitute
+2016-09-08,parkinglots,מגרשי חניה,Parking Lots,google/gemini-2.0-flash-001,israel_mapping_center,המרכז למיפוי ישראל,1,CSV,Other (Open),https://data.gov.il/dataset/parkinglots
+2016-09-08,kindergarten,גני ילדים,Kindergartens,google/gemini-2.0-flash-001,israel_mapping_center,המרכז למיפוי ישראל,1,CSV,,https://data.gov.il/dataset/kindergarten
+2016-09-08,highwayparkinglots,חניוני דרכים,Highway Parking Lots,google/gemini-2.0-flash-001,israel_mapping_center,המרכז למיפוי ישראל,1,CSV,,https://data.gov.il/dataset/highwayparkinglots
+2016-09-08,fieldschools,בתי-ספר שדה,Field Schools,google/gemini-2.0-flash-001,israel_mapping_center,המרכז למיפוי ישראל,1,CSV,,https://data.gov.il/dataset/fieldschools
+2016-09-08,academic,מוסדות אקדמאיים,Academic Institutions,google/gemini-2.0-flash-001,israel_mapping_center,המרכז למיפוי ישראל,1,CSV,Other (Open),https://data.gov.il/dataset/academic
+2016-09-01,professionallibrary,ספרייה מקצועית - Professional Library,Professional Library,google/gemini-2.0-flash-001,ministry_of_tourism,משרד התיירות,1,XLS,,https://data.gov.il/dataset/professionallibrary

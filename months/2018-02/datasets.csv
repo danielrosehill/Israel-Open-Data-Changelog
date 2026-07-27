@@ -1,0 +1,7 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2018-02-28,housingunits-planning-inventory,מלאי תכנוני למגורים,Planning Inventory for Housing Units,google/gemini-2.0-flash-001,the_israel_lands_administration,רשות מקרקעי ישראל,3,DOCX;XLS;ZIP,,https://data.gov.il/dataset/housingunits-planning-inventory
+2018-02-25,mfaamanot,אמנות משרד החוץ,Ministry of Foreign Affairs Treaties,google/gemini-2.0-flash-001,ministry_of_exterior,משרד החוץ,1,XLSX,אחר (פתוח),https://data.gov.il/dataset/mfaamanot
+2018-02-22,researches,מחקרי המדען הראשי,Chief Scientist's Researches,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,CSV,,https://data.gov.il/dataset/researches
+2018-02-20,pr2018,מאגר הכונס הרשמי,Official Receiver Database,google/gemini-2.0-flash-001,ministry_of_justice,משרד המשפטים,4,CSV;PDF,,https://data.gov.il/dataset/pr2018
+2018-02-20,ezvonot2018,מאגר עזבונות לטובת המדינה,Database of Estates for the Benefit of the State,google/gemini-2.0-flash-001,ministry_of_justice,משרד המשפטים,6,CSV;PDF,,https://data.gov.il/dataset/ezvonot2018
+2018-02-06,moj-amutot,מאגר עמותות וחברות לתועלת הציבור,Database of Associations and Public Benefit Companies,google/gemini-2.0-flash-001,ministry_of_justice,משרד המשפטים,5,CSV;PDF,Other (Open),https://data.gov.il/dataset/moj-amutot

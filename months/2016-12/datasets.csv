@@ -1,0 +1,3 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2016-12-21,archives-yco,ארכיון פרשת ילדי תימן ואחרים,Archive of the Yemenite Children Affair and Others,google/gemini-2.0-flash-001,archives,ארכיון המדינה,4,DOCX;XLSX;ZIP,,https://data.gov.il/dataset/archives-yco
+2016-12-19,israel-streets-synom,רשימת רחובות בישראל - קובץ עם סינונימיים,List of Streets in Israel - File with Synonyms,google/gemini-2.0-flash-001,population_authority,רשות האוכלוסין וההגירה,22,CSV;XML,,https://data.gov.il/dataset/israel-streets-synom

@@ -1,0 +1,11 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2022-06-22,permit-license,מורשה היתרים,Permit License,google/gemini-2.0-flash-001,labor,משרד העבודה,1,CSV,Other (Open),https://data.gov.il/dataset/permit-license
+2022-06-21,labs-list,מעבדות רפואיות,Medical Laboratories,google/gemini-2.0-flash-001,ministry-health,משרד הבריאות,1,XLSX,אחר (פתוח),https://data.gov.il/dataset/labs-list
+2022-06-21,kinneret_cl,נתוני כלוריד בכנרת,Chloride Data in the Kinneret,google/gemini-2.0-flash-001,water_authority,הרשות הממשלתית למים ולביוב,1,CSV,אחר (פתוח),https://data.gov.il/dataset/kinneret_cl
+2022-06-21,food-fabs-lists,רשימת מעבדות מזון,List of Food Laboratories,google/gemini-2.0-flash-001,ministry-health,משרד הבריאות,1,XLSX,אחר (פתוח),https://data.gov.il/dataset/food-fabs-lists
+2022-06-19,arrivaltostationhours,זמני הגעה לתחנה VM ברמת שעה,Arrival Times to Station VM - Hourly,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,4,CSV,Other (Open),https://data.gov.il/dataset/arrivaltostationhours
+2022-06-19,arrivaltostationdayandhours,מאגר זמני הגעה לתחנה VM ברמת יום ושעה,Database of Arrival Times to VM Station at Day and Hour Level,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,4,CSV,Other (Open),https://data.gov.il/dataset/arrivaltostationdayandhours
+2022-06-16,bus_stops,תחנות תחבורה ציבורית,Public Transportation Stops,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,1,CSV,אחר (פתוח),https://data.gov.il/dataset/bus_stops
+2022-06-15,drugs-rehab,אשפוזיות לגמילה מסמים ומאלכוהול,Drug and Alcohol Rehabilitation Centers,google/gemini-2.0-flash-001,ministry-health,משרד הבריאות,1,CSV,אחר (פתוח),https://data.gov.il/dataset/drugs-rehab
+2022-06-12,councils,מועצות דתיות וראשיהן,Religious Councils and Their Heads,google/gemini-2.0-flash-001,religion-office,המשרד לשירותי דת,1,XLS,Other (Open),https://data.gov.il/dataset/councils
+2022-06-06,aquifer_level_history,מפלס מי תהום היסטורי,Historical Groundwater Level,google/gemini-2.0-flash-001,water_authority,הרשות הממשלתית למים ולביוב,1,ZIP,Other (Open),https://data.gov.il/dataset/aquifer_level_history

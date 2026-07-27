@@ -1,0 +1,6 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2023-09-28,pollingvote2023,קלפיות נגישות להצבעת בוחרים המוגבלים בניידות,Accessible Polling Stations for Voters with Limited Mobility,google/gemini-2.0-flash-001,interior_affairs,משרד הפנים,1,CSV,Other (Open),https://data.gov.il/dataset/pollingvote2023
+2023-09-28,new-olim-by-years,עולים חדשים לפי שנים,New Immigrants by Year,google/gemini-2.0-flash-001,ministry_of_immigrant_absorption,משרד העלייה והקליטה,11,CSV,אחר (פתוח),https://data.gov.il/dataset/new-olim-by-years
+2023-09-20,30-6-2023,אומדן ביצוע ליום 30-6-2023 לא מבוקר,Performance Estimate for 30-6-2023 (Unaudited),google/gemini-2.0-flash-001,mof,משרד האוצר,1,XLSX,Other (Open),https://data.gov.il/dataset/30-6-2023
+2023-09-14,customsbookexport,ספר סיווג טובין ביצוא - Israel Customs Book for export,Israel Customs Book for Export,google/gemini-2.0-flash-001,taxes-authority,רשות המסים בישראל,2,CSV,אחר (פתוח),https://data.gov.il/dataset/customsbookexport
+2023-09-12,holocaust-survivors-right-bureaus,מרכזי מידע לקבלת קהל - הרשות לזכויות ניצולי השואה,Information Centers for Public Reception - The Authority for Holocaust Survivors' Rights,google/gemini-2.0-flash-001,holocaust_survivors_rights,הרשות לזכויות ניצולי השואה,1,CSV,Other (Open),https://data.gov.il/dataset/holocaust-survivors-right-bureaus

@@ -1,0 +1,8 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2017-05-23,waste-information-system,מערכת מידע פסולת - נספחים,Waste Information System - Appendices,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,12,CSV;XLSX,,https://data.gov.il/dataset/waste-information-system
+2017-05-21,kriahaziva,אתרי כרייה וחציבה בישראל,Quarrying and Excavation Sites in Israel,google/gemini-2.0-flash-001,energy_and_water,משרד האנרגיה,1,XLSX,,https://data.gov.il/dataset/kriahaziva
+2017-05-21,fuelstationbynumber,מאגר תחנות הדלק,Fuel Stations Database,google/gemini-2.0-flash-001,energy_and_water,משרד האנרגיה,1,XLSX,,https://data.gov.il/dataset/fuelstationbynumber
+2017-05-16,iplan-itur-tochnit,מידע תכנוני של מינהל התכנון (אתר הצפייה),Planning Information from the Planning Administration (Viewing Site),google/gemini-2.0-flash-001,iplan,מינהל התכנון,1,,,https://data.gov.il/dataset/iplan-itur-tochnit
+2017-05-15,tables,טבלאות של רשות האכיפה והגביה,Israel Collection Authority Tables,google/gemini-2.0-flash-001,eca,רשות האכיפה והגבייה,17,CSV,,https://data.gov.il/dataset/tables
+2017-05-01,subgushallshape,גושים shape,Blocks Shape,google/gemini-2.0-flash-001,israel_mapping_center,המרכז למיפוי ישראל,1,ZIP,,https://data.gov.il/dataset/subgushallshape
+2017-05-01,shape,חלקות shape,Parcels Shape,google/gemini-2.0-flash-001,israel_mapping_center,המרכז למיפוי ישראל,4,ZIP,אחר (פתוח),https://data.gov.il/dataset/shape

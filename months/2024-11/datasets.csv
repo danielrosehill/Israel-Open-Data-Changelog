@@ -1,0 +1,4 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2024-11-24,mataan_jlm,הסעת המונים מטרופולין ירושלים - 2050,Jerusalem Metropolitan Mass Transit - 2050,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,4,CSV;XLSX;ZIP,Creative Commons Attribution,https://data.gov.il/dataset/mataan_jlm
+2024-11-24,mataan_brshva,הסעת המונים מטרופולין באר שבע - 2050,Mass Transit Beersheba Metro Area - 2050,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,4,CSV;XLSX;ZIP,Creative Commons Attribution,https://data.gov.il/dataset/mataan_brshva
+2024-11-19,candidates-lists,רשימות המועמדים לכנסת - ועדת הבחירות המרכזית לכנסת,Knesset Candidate Lists - Central Elections Committee,google/gemini-2.0-flash-001,central-election-committee,ועדת הבחירות המרכזית לכנסת,6,XLSX,Other (Open),https://data.gov.il/dataset/candidates-lists

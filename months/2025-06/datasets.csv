@@ -1,0 +1,6 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2025-06-30,supervised-schools,בתי ספר מפוקחים - שמאות רכוש,Supervised Schools - Property Assessment,google/gemini-2.0-flash-001,labor,משרד העבודה,1,XLSX,אחר (פתוח),https://data.gov.il/dataset/supervised-schools
+2025-06-30,hamidrach_products_lca_environmental_impact_reports,המדרך דיווחי השפעות סביבתיות מדודות ממוצרים,Hamidrach - Measured Environmental Impact Reports from Products,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,2,CSV;PDF,אחר (פתוח),https://data.gov.il/dataset/hamidrach_products_lca_environmental_impact_reports
+2025-06-09,roadnumbers,מספרי דרכים ארציות,National Road Numbers,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,4,CSV;XLSX;ZIP,Creative Commons Attribution,https://data.gov.il/dataset/roadnumbers
+2025-06-03,training-centers,מרכזי הכשרה,Training Centers,google/gemini-2.0-flash-001,labor,משרד העבודה,1,CSV,אחר (פתוח),https://data.gov.il/dataset/training-centers
+2025-06-03,daycare-centers,מאגר מעונות יום,Daycare Centers Database,google/gemini-2.0-flash-001,labor,משרד העבודה,1,CSV,אחר (פתוח),https://data.gov.il/dataset/daycare-centers

@@ -1,0 +1,7 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2022-11-30,30-9-2022,אומדן תקציב וביצוע ליום 30-9-2022 לא מבוקר,Budget Estimate and Execution for 30-9-2022 Unaudited,google/gemini-2.0-flash-001,mof,משרד האוצר,2,XLSX,Other (Open),https://data.gov.il/dataset/30-9-2022
+2022-11-10,borehole_quality_history,הסטוריית נתוני איכות מים בקידוחים,Historical Water Quality Data in Boreholes,google/gemini-2.0-flash-001,water_authority,הרשות הממשלתית למים ולביוב,9,CSV,אחר (פתוח),https://data.gov.il/dataset/borehole_quality_history
+2022-11-06,gis_urban_renewal,שכבות מידע גיאוגרפי (GIS) - התחדשות ערונית,Geographic Information System (GIS) Layers - Urban Renewal,google/gemini-2.0-flash-001,ministry_of_housing,משרד הבינוי והשיכון,2,ZIP,אחר (פתוח),https://data.gov.il/dataset/gis_urban_renewal
+2022-11-03,tahaz_clusters,"אשכולות תח""צ",Public Transport Clusters,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,4,CSV;XLSX;ZIP,Creative Commons Attribution,https://data.gov.il/dataset/tahaz_clusters
+2022-11-02,startups-br7,סטארט-אפים מהדרום 2017,Southern Startups 2017,google/gemini-2.0-flash-001,beer-sheva,עיריית באר שבע,4,CSV;JSON;XLSX;XML,אחר (פתוח),https://data.gov.il/dataset/startups-br7
+2022-11-02,beer-sheva-municipality-budget-7,תקציב עיריית באר-שבע,Beer Sheva Municipality Budget,google/gemini-2.0-flash-001,beer-sheva,עיריית באר שבע,20,CSV;JSON;XLSX;XML,אחר (פתוח),https://data.gov.il/dataset/beer-sheva-municipality-budget-7

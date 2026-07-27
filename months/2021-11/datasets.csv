@@ -1,0 +1,8 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2021-11-16,outerhomes-homeless-ar,דרי רחוב - מרכזי שירות مراكز الخدمة للمشردين,Homeless - Service Centers,google/gemini-2.0-flash-001,ministry_of_social_affairs,משרד הרווחה והביטחון החברתי,1,CSV,אחר (פתוח),https://data.gov.il/dataset/outerhomes-homeless-ar
+2021-11-16,avian-influenza-events,אירועי שפעת העופות,Avian Influenza Events,google/gemini-2.0-flash-001,ministry_of_agriculture,משרד החקלאות וביטחון המזון,1,CSV,אחר (פתוח),https://data.gov.il/dataset/avian-influenza-events
+2021-11-08,society-and-welfare-journal,כתב העת חברה ורווחה - Society and Welfare journal,Society and Welfare Journal,google/gemini-2.0-flash-001,ministry_of_social_affairs,משרד הרווחה והביטחון החברתי,2,CSV;PDF,אחר (פתוח),https://data.gov.il/dataset/society-and-welfare-journal
+2021-11-08,list_of_rabbis_for_kidushin,רשימת רבנים מוסמכים לעריכת חופות וקידושין,List of Rabbis Authorized to Perform Marriage Ceremonies,google/gemini-2.0-flash-001,rabanot,הרבנות הראשית לישראל,1,CSV,אחר (פתוח),https://data.gov.il/dataset/list_of_rabbis_for_kidushin
+2021-11-04,contaminatedterrains,קרקעות מזוהמות,Contaminated Land,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,XLSX,אחר (פתוח),https://data.gov.il/dataset/contaminatedterrains
+2021-11-03,metadata,מערך נתונים הומוגניים,Homogeneous Data Array,google/gemini-2.0-flash-001,meteorological_service,השירות המטאורולוגי,4,CSV;PDF,Other (Open),https://data.gov.il/dataset/metadata
+2021-11-01,licences_per_missions_facilities,רישיונות עסק והיתרים מסוגים שונים למפעלים,,,ministry_of_the_environment,המשרד להגנת הסביבה,1,CSV,Other (Open),https://data.gov.il/dataset/licences_per_missions_facilities

@@ -1,0 +1,14 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2017-06-26,beach,חופים ותחנות הצלה,Beaches and Rescue Stations,google/gemini-2.0-flash-001,interior_affairs,משרד הפנים,1,XLSX,Other (Open),https://data.gov.il/dataset/beach
+2017-06-22,support,תמיכות,Subsidies,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,2,CSV;XLSX,,https://data.gov.il/dataset/support
+2017-06-22,open-call,קול קורא - משרד להגנת הסביבה,Open Call - Ministry of Environmental Protection,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,2,CSV;XLSX,,https://data.gov.il/dataset/open-call
+2017-06-22,greenkd,גנים ירוקים,Green Kindergartens,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,2,XLS;XLSX,,https://data.gov.il/dataset/greenkd
+2017-06-20,matash,"מכוני טיהור שפכים - מט""ש",Wastewater Treatment Plants,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,XLSX,,https://data.gov.il/dataset/matash
+2017-06-15,wide-approval,מפעלים בעלי אישור רוחבי,Factories with Broad Approval,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,CSV,,https://data.gov.il/dataset/wide-approval
+2017-06-13,asbestsamplinganalysis,מרשם מעבדות דיגום ואנליזה אסבסט,Register of Asbestos Sampling and Analysis Laboratories,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,XLSX,,https://data.gov.il/dataset/asbestsamplinganalysis
+2017-06-13,asbest-waste-sites,אתרי פסולת אסבסט,Asbestos Waste Sites,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,CSV,,https://data.gov.il/dataset/asbest-waste-sites
+2017-06-11,madbirim,מדבירים מורשים,Licensed Pest Control Operators,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,CSV,,https://data.gov.il/dataset/madbirim
+2017-06-08,https-shirathayam-m-datit-org-il-pirsumnisuin,לרשימת הנרשמים לנישואין,List of Marriage Registrants,google/gemini-2.0-flash-001,religion-office,המשרד לשירותי דת,1,,Other (Open),https://data.gov.il/dataset/https-shirathayam-m-datit-org-il-pirsumnisuin
+2017-06-06,statistical-area-2008,קובץ השכבה הארצית של האזורים הסטטיסטיים ממפקד 2008,National Layer File of Statistical Areas from the 2008 Census,google/gemini-2.0-flash-001,lamas,הלשכה המרכזית לסטטיסטיקה,1,ZIP,,https://data.gov.il/dataset/statistical-area-2008
+2017-06-06,factory,מפעלים,Factories,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,CSV,,https://data.gov.il/dataset/factory
+2017-06-06,asbest-permit-03-2016,היתרים לעבודות אסבסט,Asbestos Work Permits,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,CSV,,https://data.gov.il/dataset/asbest-permit-03-2016

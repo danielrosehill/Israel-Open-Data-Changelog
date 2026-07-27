@@ -1,0 +1,5 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2019-05-29,teunot_2017,תאונות דרכים עם נפגעים - 2017 - PUF מקוצר,Road Accidents with Casualties - 2017 - Abbreviated PUF,google/gemini-2.0-flash-001,lamas,הלשכה המרכזית לסטטיסטיקה,1,ZIP,Creative Commons Attribution,https://data.gov.il/dataset/teunot_2017
+2019-05-23,ap,חשיפה לרעש משדות תעופה,Exposure to Noise from Airports,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,ZIP,Creative Commons Attribution,https://data.gov.il/dataset/ap
+2019-05-14,assb32019,ביצוע תקציב על שינוייו מרץ 2019 לא מבוקר,Budget Execution with Changes March 2019 Unaudited,google/gemini-2.0-flash-001,mof,משרד האוצר,1,XLSX,Creative Commons Attribution,https://data.gov.il/dataset/assb32019
+2019-05-01,2019infrastructure,תשתית לצמיחה 2019 - התכנית הרב שנתית לפיתוח תשתיות,Infrastructure for Growth 2019 - Multi-Year Infrastructure Development Plan,google/gemini-2.0-flash-001,pmo,משרד ראש הממשלה,1,XLSX,Creative Commons Attribution,https://data.gov.il/dataset/2019infrastructure

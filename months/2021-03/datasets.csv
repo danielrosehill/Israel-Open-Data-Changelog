@@ -1,0 +1,27 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2021-03-22,votes-knesset,תוצאות בחירות - ועדת הבחירות המרכזית לכנסת,Knesset Election Results,google/gemini-2.0-flash-001,central-election-committee,ועדת הבחירות המרכזית לכנסת,17,CSV;XLS,Other (Open),https://data.gov.il/dataset/votes-knesset
+2021-03-21,undergroundcarparksmaaleadumim,חניונים תת קרקעיים,Underground Parking Lots,google/gemini-2.0-flash-001,maaleedumim,עיריית מעלה אדומים,1,CSV,Other (Open),https://data.gov.il/dataset/undergroundcarparksmaaleadumim
+2021-03-21,tipathlav,טיפת חלב,Well-Baby Clinics,google/gemini-2.0-flash-001,maaleedumim,עיריית מעלה אדומים,1,CSV,Other (Open),https://data.gov.il/dataset/tipathlav
+2021-03-21,street-namesmaaleadumim,שמות רחובות,Street Names,google/gemini-2.0-flash-001,maaleedumim,עיריית מעלה אדומים,1,CSV,Other (Open),https://data.gov.il/dataset/street-namesmaaleadumim
+2021-03-21,special-education-kindergartensmaaleadumim,רשימת גני ילדים חינוך מיוחד,List of Special Education Kindergartens,google/gemini-2.0-flash-001,maaleedumim,עיריית מעלה אדומים,1,CSV,Other (Open),https://data.gov.il/dataset/special-education-kindergartensmaaleadumim
+2021-03-21,sheltersmaaleadumim,מקלטים,Shelters,google/gemini-2.0-flash-001,maaleedumim,עיריית מעלה אדומים,1,CSV,Other (Open),https://data.gov.il/dataset/sheltersmaaleadumim
+2021-03-21,schoolsmaaleadumim,בתי ספר,Schools in Ma'ale Adumim,google/gemini-2.0-flash-001,maaleedumim,עיריית מעלה אדומים,1,CSV,Other (Open),https://data.gov.il/dataset/schoolsmaaleadumim
+2021-03-21,recyclingfacilitiesmaaleadumim,מתקני מיחזור,Recycling Facilities,google/gemini-2.0-flash-001,maaleedumim,עיריית מעלה אדומים,1,CSV,Other (Open),https://data.gov.il/dataset/recyclingfacilitiesmaaleadumim
+2021-03-21,publicbuildings,מגרשים מבני ציבור,Public Buildings Plots,google/gemini-2.0-flash-001,maaleedumim,עיריית מעלה אדומים,1,CSV,Other (Open),https://data.gov.il/dataset/publicbuildings
+2021-03-21,nature-reservesmaaleadumim,שמורות טבע,Nature Reserves,google/gemini-2.0-flash-001,maaleedumim,עיריית מעלה אדומים,1,CSV,Other (Open),https://data.gov.il/dataset/nature-reservesmaaleadumim
+2021-03-21,moadoniot,מועדוניות,After-School Programs,google/gemini-2.0-flash-001,maaleedumim,עיריית מעלה אדומים,1,CSV,Other (Open),https://data.gov.il/dataset/moadoniot
+2021-03-21,meonotyommaaleadumim,מעונות יום,Daycare Centers,google/gemini-2.0-flash-001,maaleedumim,עיריית מעלה אדומים,1,CSV,Other (Open),https://data.gov.il/dataset/meonotyommaaleadumim
+2021-03-21,mactzavot,מחצבות,Quarries,google/gemini-2.0-flash-001,maaleedumim,עיריית מעלה אדומים,1,CSV,Other (Open),https://data.gov.il/dataset/mactzavot
+2021-03-21,maaleadumimpublicbuildings,מיבני ציבור,Public Buildings,google/gemini-2.0-flash-001,maaleedumim,עיריית מעלה אדומים,1,CSV,Other (Open),https://data.gov.il/dataset/maaleadumimpublicbuildings
+2021-03-21,klitamaaleadumim,מרכזי קליטה,Absorption Centers,google/gemini-2.0-flash-001,maaleedumim,עיריית מעלה אדומים,1,CSV,Other (Open),https://data.gov.il/dataset/klitamaaleadumim
+2021-03-21,kindergartensmaaleadumim,גני ילדים,Kindergartens,google/gemini-2.0-flash-001,maaleedumim,עיריית מעלה אדומים,1,CSV,Other (Open),https://data.gov.il/dataset/kindergartensmaaleadumim
+2021-03-21,hmomaaleadumim,קופות חולים,Health Funds,google/gemini-2.0-flash-001,maaleedumim,עיריית מעלה אדומים,1,CSV,Other (Open),https://data.gov.il/dataset/hmomaaleadumim
+2021-03-21,garbagecontainers,מכולות אשפה,Garbage Containers,google/gemini-2.0-flash-001,maaleedumim,עיריית מעלה אדומים,1,CSV,Other (Open),https://data.gov.il/dataset/garbagecontainers
+2021-03-21,emergencywatertanks,מיכלי מים בשעת חירום,Emergency Water Tanks,google/gemini-2.0-flash-001,maaleedumim,עיריית מעלה אדומים,1,CSV,Other (Open),https://data.gov.il/dataset/emergencywatertanks
+2021-03-21,azakamaaleadumim,צופרי אזעקה,Alarm Sirens,google/gemini-2.0-flash-001,maaleedumim,עיריית מעלה אדומים,1,CSV,Other (Open),https://data.gov.il/dataset/azakamaaleadumim
+2021-03-18,molsa-homeless-units,דרי רחוב - יחידות,Homeless - Units,google/gemini-2.0-flash-001,ministry_of_social_affairs,משרד הרווחה והביטחון החברתי,2,CSV;PDF,אחר (פתוח),https://data.gov.il/dataset/molsa-homeless-units
+2021-03-14,molsa-volunteering-coordinators,רכזי ההתנדבות ברשויות המקומיות,Volunteering Coordinators in Local Authorities,google/gemini-2.0-flash-001,ministry_of_social_affairs,משרד הרווחה והביטחון החברתי,2,CSV;PDF,אחר (פתוח),https://data.gov.il/dataset/molsa-volunteering-coordinators
+2021-03-14,1minrain,גשם דקתי,Minute Rainfall,google/gemini-2.0-flash-001,meteorological_service,השירות המטאורולוגי,85,CSV;PDF,Other (Open),https://data.gov.il/dataset/1minrain
+2021-03-07,metronit,מטרונית,Metronit,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,4,CSV;XLSX;ZIP,Other (Open),https://data.gov.il/dataset/metronit
+2021-03-07,mataan_ashkelon,"אסטרטגית למתע""ן בנפת אשקלון 2040",Mass Transit Strategy in the Ashkelon District 2040,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,4,CSV;XLSX;ZIP,Other (Open),https://data.gov.il/dataset/mataan_ashkelon
+2021-03-01,firs-name,שמות פרטיים בישראל,First Names in Israel,google/gemini-2.0-flash-001,population_authority,רשות האוכלוסין וההגירה,1,CSV,Other (Open),https://data.gov.il/dataset/firs-name

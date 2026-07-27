@@ -1,0 +1,4 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2016-10-25,mosdot,מאפייני מוסדות חינוך בפיקוח משרד החינוך,Characteristics of Educational Institutions Supervised by the Ministry of Education,google/gemini-2.0-flash-001,ministry_of_education,משרד החינוך,1,XLSX,אחר (פתוח),https://data.gov.il/dataset/mosdot
+2016-10-25,kitot,קובץ המכיל רשימת הכיתות במוסדות החינוך בפיקוח משרד החינוך,File Containing a List of Classrooms in Educational Institutions Supervised by the Ministry of Education,google/gemini-2.0-flash-001,ministry_of_education,משרד החינוך,1,XLSX,,https://data.gov.il/dataset/kitot
+2016-10-25,coordinates,קואורדינטות מוסדות החינוך,Educational Institutions Coordinates,google/gemini-2.0-flash-001,ministry_of_education,משרד החינוך,1,CSV,Other (Open),https://data.gov.il/dataset/coordinates

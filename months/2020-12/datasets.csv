@@ -1,0 +1,12 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2020-12-29,e-new-data-gov-il,שכבת חלקות שומה,Valuation Parcels Layer,google/gemini-2.0-flash-001,israel_mapping_center,המרכז למיפוי ישראל,1,ZIP,אחר (פתוח),https://data.gov.il/dataset/e-new-data-gov-il
+2020-12-29,e-data-gov-il,שכבת גושי שומה,Valuation Blocks Layer,google/gemini-2.0-flash-001,israel_mapping_center,המרכז למיפוי ישראל,1,ZIP,אחר (פתוח),https://data.gov.il/dataset/e-data-gov-il
+2020-12-28,court_specialists,רשימת מומחים לבתי משפט,List of Experts for Courts,google/gemini-2.0-flash-001,ministry_of_social_affairs,משרד הרווחה והביטחון החברתי,2,CSV;PDF,אחר (פתוח),https://data.gov.il/dataset/court_specialists
+2020-12-23,license_import_chemicals,מאגר פריטים המחייבים רישיון יבוא כימיקלים,Database of Items Requiring a License to Import Chemicals,google/gemini-2.0-flash-001,moital,משרד הכלכלה והתעשייה,1,CSV,Other (Open),https://data.gov.il/dataset/license_import_chemicals
+2020-12-23,aidtools,כלי סיוע של משרד הכלכלה והתעשייה,Ministry of Economy and Industry Aid Tools,google/gemini-2.0-flash-001,moital,משרד הכלכלה והתעשייה,1,CSV,Other (Open),https://data.gov.il/dataset/aidtools
+2020-12-21,isreal_fire_rescue_gis,כבאות והצלה - גבולות מחוזות ותחנות אזוריות,Fire and Rescue - District Boundaries and Regional Stations,google/gemini-2.0-flash-001,firefightingcommission,כבאות והצלה לישראל,5,PDF;ZIP,אחר (פתוח),https://data.gov.il/dataset/isreal_fire_rescue_gis
+2020-12-07,municipal_indices,מדדים מוניצפלים,Municipal Indices,google/gemini-2.0-flash-001,pmo,משרד ראש הממשלה,1,CSV,Other (Open),https://data.gov.il/dataset/municipal_indices
+2020-12-06,tenders,דוח מכרזים,Tenders Report,google/gemini-2.0-flash-001,governmentprocurementadministration,מינהל הרכש הממשלתי,1,CSV,Other (Open),https://data.gov.il/dataset/tenders
+2020-12-06,runoff_recharge_prioritization_areas,אזורי עדיפות להחדרה,Runoff Recharge Prioritization Areas,google/gemini-2.0-flash-001,water_authority,הרשות הממשלתית למים ולביוב,2,PDF;ZIP,Other (Open),https://data.gov.il/dataset/runoff_recharge_prioritization_areas
+2020-12-06,exemptions,דוח התקשרויות בפטור והליכים תחרותיים,Report on Exemptions and Competitive Procedures,google/gemini-2.0-flash-001,governmentprocurementadministration,מינהל הרכש הממשלתי,1,CSV,Other (Open),https://data.gov.il/dataset/exemptions
+2020-12-02,travelwarnings,אזהרות מסע,Travel Warnings,google/gemini-2.0-flash-001,gov-il,GOV,1,XLSX,אחר (פתוח),https://data.gov.il/dataset/travelwarnings

@@ -1,0 +1,9 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2023-05-22,presentation-of-sea-level-rise-scenarios,Presentation of sea level rise scenarios,,,israel_mapping_center,המרכז למיפוי ישראל,2,ZIP,Other (Open),https://data.gov.il/dataset/presentation-of-sea-level-rise-scenarios
+2023-05-18,employers-financial-sanctions,עיצומים כספיים למעסיקים - הפרת חוקי עבודה,Financial Sanctions for Employers - Violation of Labor Laws,google/gemini-2.0-flash-001,labor,משרד העבודה,1,XLSX,אחר (פתוח),https://data.gov.il/dataset/employers-financial-sanctions
+2023-05-11,rechavim_hashmalim,כמות כלי רכב חשמליים לפי נפה,Number of Electric Vehicles by Sub-District,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,1,CSV,אחר (פתוח),https://data.gov.il/dataset/rechavim_hashmalim
+2023-05-09,roadnumber_tma,"מספור דרכים בתמ""א",Road Numbering in TMA,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,4,CSV;XLSX;ZIP,אחר (פתוח),https://data.gov.il/dataset/roadnumber_tma
+2023-05-09,goverment-domesticdebt,נתוני החוב הממשלתי המקומי,Government Domestic Debt Data,google/gemini-2.0-flash-001,mof,משרד האוצר,8,CSV,אחר (פתוח),https://data.gov.il/dataset/goverment-domesticdebt
+2023-05-09,area_authority,רשות תמרור מתחמים,Area Authority,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,4,CSV;XLSX;ZIP,Creative Commons Attribution,https://data.gov.il/dataset/area_authority
+2023-05-04,diamonds,מינהל יהלומים,Diamonds Administration,google/gemini-2.0-flash-001,moital,משרד הכלכלה והתעשייה,1,CSV,אחר (פתוח),https://data.gov.il/dataset/diamonds
+2023-05-01,birth-data,מאגר לידות חי,Live Births Database,google/gemini-2.0-flash-001,ministry-health,משרד הבריאות,3,CSV;PDF,אחר (פתוח),https://data.gov.il/dataset/birth-data

@@ -1,0 +1,7 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2024-10-13,publictakalot,דיווח על תקלה לידיעת הציבור,Public Malfunction Report,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,CSV,אחר (פתוח),https://data.gov.il/dataset/publictakalot
+2024-10-13,ethiopianrav,רבני העדה האתיופית,Ethiopian Community Rabbis,google/gemini-2.0-flash-001,religion-office,המשרד לשירותי דת,1,XLSX,Other (Open),https://data.gov.il/dataset/ethiopianrav
+2024-10-07,ransom,החלטות ועדת כופר,Ransom Committee Decisions,google/gemini-2.0-flash-001,moital,משרד הכלכלה והתעשייה,1,CSV,אחר (פתוח),https://data.gov.il/dataset/ransom
+2024-10-07,database-of-doctors-licenses-moh,מאגר רישיונות רופאים משרד הבריאות,Ministry of Health Database of Doctors' Licenses,google/gemini-2.0-flash-001,ministry-health,משרד הבריאות,1,CSV,אחר (פתוח),https://data.gov.il/dataset/database-of-doctors-licenses-moh
+2024-10-06,road_strat_2050,אסטרטגית לדרכים 2050,Road Strategy 2050,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,4,CSV;XLSX;ZIP,Creative Commons Attribution,https://data.gov.il/dataset/road_strat_2050
+2024-10-06,road_strat_2030,אסטרטגית לדרכים 2030,Road Strategy 2030,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,4,CSV;XLSX;ZIP,Other (Open),https://data.gov.il/dataset/road_strat_2030

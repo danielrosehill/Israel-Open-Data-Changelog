@@ -1,0 +1,4 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2025-12-31,my-dataset,אפוטרופוס הכללי-נכסים עזובים-רשימת נעדרים,Official Receiver - Abandoned Properties - List of Missing Persons,google/gemini-2.0-flash-001,ministry_of_justice,משרד המשפטים,1,CSV,אחר (פתוח),https://data.gov.il/dataset/my-dataset
+2025-12-29,functional_areas,אזורי תפקוד מינהל התכנון,Planning Administration Functional Areas,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,4,CSV;XLSX;ZIP,Creative Commons Attribution,https://data.gov.il/dataset/functional_areas
+2025-12-07,rare-diseases-list,אוגדן מחלות נדירות,Rare Diseases Compendium,google/gemini-2.0-flash-001,ministry-health,משרד הבריאות,1,XLSX,אחר (פתוח),https://data.gov.il/dataset/rare-diseases-list

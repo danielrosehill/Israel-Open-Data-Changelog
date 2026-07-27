@@ -1,0 +1,7 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2026-05-31,metro_line_jlm,מטרו - קווים במטרופולין ירושלים,,,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,4,CSV;XLSX;ZIP,Creative Commons Attribution,https://data.gov.il/dataset/metro_line_jlm
+2026-05-31,mataan_tlv_2040,"אסטרטגית למתע""ן מטרופולין ת""א 2040",,,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,4,CSV;XLSX;ZIP,Creative Commons Attribution,https://data.gov.il/dataset/mataan_tlv_2040
+2026-05-27,rail_tunnels,מנהרות רכבת כבדה,,,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,4,CSV;XLSX;ZIP,אחר (פתוח),https://data.gov.il/dataset/rail_tunnels
+2026-05-27,lrt_tunnels,מנהרות רכבת קלה,,,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,4,CSV;XLSX;ZIP,Creative Commons Attribution,https://data.gov.il/dataset/lrt_tunnels
+2026-05-18,data-dictionary-person,ספריית מילוני נתונים - טרמינולוגיית נתוני אדם,,,cio,מערך הדיגיטל הלאומי,33,CSV,אחר (פתוח),https://data.gov.il/dataset/data-dictionary-person
+2026-05-06,authorized-official,גורמים מוסמכים לביצוע בדיקת משטר הפעלות (אינטגרציה),Authorized entities for conducting operating regime (integration) tests,google/gemini-2.0-flash-001,firefightingcommission,כבאות והצלה לישראל,1,CSV,אחר (פתוח),https://data.gov.il/dataset/authorized-official

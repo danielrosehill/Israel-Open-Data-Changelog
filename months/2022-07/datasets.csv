@@ -1,0 +1,25 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2022-07-27,unified_businesses-br7,מאגר עסקים קולטי קהל,Database of Businesses Open to the Public,google/gemini-2.0-flash-001,beer-sheva,עיריית באר שבע,4,CSV;JSON;XLSX;XML,אחר (פתוח),https://data.gov.il/dataset/unified_businesses-br7
+2022-07-27,trees-br7,עצים,Trees,google/gemini-2.0-flash-001,beer-sheva,עיריית באר שבע,15,CSV;GEOJSON;JSON;KML;XLSX;XML;ZIP,אחר (פתוח),https://data.gov.il/dataset/trees-br7
+2022-07-27,tavsagol-br7,התו הסגול,The Purple Badge,google/gemini-2.0-flash-001,beer-sheva,עיריית באר שבע,15,CSV;GEOJSON;JSON;KML;XLSX;XML;ZIP,אחר (פתוח),https://data.gov.il/dataset/tavsagol-br7
+2022-07-27,streets-of-the-city-br7,שמות הרחובות בעיר,Street Names in the City,google/gemini-2.0-flash-001,beer-sheva,עיריית באר שבע,4,CSV;JSON;XLSX;XML,אחר (פתוח),https://data.gov.il/dataset/streets-of-the-city-br7
+2022-07-27,stat_n-hoods_table-br7,טבלת המרה שכונות - אזורים סטטיסטיים,Neighborhoods - Statistical Areas Conversion Table,google/gemini-2.0-flash-001,beer-sheva,עיריית באר שבע,1,XLSX,אחר (פתוח),https://data.gov.il/dataset/stat_n-hoods_table-br7
+2022-07-27,pharmacy-duty-br7,תורנות בתי מרקחת,Pharmacies on Duty,google/gemini-2.0-flash-001,beer-sheva,עיריית באר שבע,4,CSV;JSON;XLSX;XML,אחר (פתוח),https://data.gov.il/dataset/pharmacy-duty-br7
+2022-07-27,light-traffics-br7,רמזורים,Traffic Lights,google/gemini-2.0-flash-001,beer-sheva,עיריית באר שבע,15,CSV;GEOJSON;JSON;KML;XLSX;XML;ZIP,אחר (פתוח),https://data.gov.il/dataset/light-traffics-br7
+2022-07-27,health-br7,מרכזי בריאות,Health Centers,google/gemini-2.0-flash-001,beer-sheva,עיריית באר שבע,19,CSV;GEOJSON;JSON;KML;XLSX;XML;ZIP,Other (Open),https://data.gov.il/dataset/health-br7
+2022-07-27,fire_hydrants-br7,ברזי כיבוי אש (הידרנטים),Fire Hydrants,google/gemini-2.0-flash-001,beer-sheva,עיריית באר שבע,15,CSV;GEOJSON;JSON;KML;XLSX;XML;ZIP,Other (Open),https://data.gov.il/dataset/fire_hydrants-br7
+2022-07-27,dog-gardens-br7,גינות כלבים,Dog Parks,google/gemini-2.0-flash-001,beer-sheva,עיריית באר שבע,15,CSV;GEOJSON;JSON;KML;XLSX;XML;ZIP,אחר (פתוח),https://data.gov.il/dataset/dog-gardens-br7
+2022-07-27,demographics-br7,מרשם אוכלוסין,Population Registry,google/gemini-2.0-flash-001,beer-sheva,עיריית באר שבע,12,CSV;JSON;XLSX;XML,אחר (פתוח),https://data.gov.il/dataset/demographics-br7
+2022-07-27,demand_survey_2019-br7,סקר ביקושים לעסקים 2019,Business Demand Survey 2019,google/gemini-2.0-flash-001,beer-sheva,עיריית באר שבע,4,CSV;JSON;XLSX;XML,אחר (פתוח),https://data.gov.il/dataset/demand_survey_2019-br7
+2022-07-27,daycares-br7,מעונות יום,Daycares,google/gemini-2.0-flash-001,beer-sheva,עיריית באר שבע,15,CSV;GEOJSON;JSON;KML;XLSX;XML;ZIP,אחר (פתוח),https://data.gov.il/dataset/daycares-br7
+2022-07-27,businesscenters-br7,מתחמי מרכזים מסחריים,Commercial Center Complexes,google/gemini-2.0-flash-001,beer-sheva,עיריית באר שבע,15,CSV;GEOJSON;JSON;KML;XLSX;XML;ZIP,אחר (פתוח),https://data.gov.il/dataset/businesscenters-br7
+2022-07-26,street-light-br7,עמודי תאורה,Street Lights,google/gemini-2.0-flash-001,beer-sheva,עיריית באר שבע,16,CSV;GEOJSON;JSON;KML;XLSX;XML;ZIP,אחר (פתוח),https://data.gov.il/dataset/street-light-br7
+2022-07-26,roads-br7,דרכים,Roads,google/gemini-2.0-flash-001,beer-sheva,עיריית באר שבע,15,CSV;GEOJSON;JSON;KML;XLSX;XML;ZIP,אחר (פתוח),https://data.gov.il/dataset/roads-br7
+2022-07-26,education-br7,מבני חינוך,Educational Buildings,google/gemini-2.0-flash-001,beer-sheva,עיריית באר שבע,15,CSV;GEOJSON;JSON;KML;XLSX;XML;ZIP,אחר (פתוח),https://data.gov.il/dataset/education-br7
+2022-07-26,city-plans-br7,"תכניות בניין עיר (תב""עות)",City Building Plans (TBA),google/gemini-2.0-flash-001,beer-sheva,עיריית באר שבע,15,CSV;GEOJSON;JSON;KML;XLSX;XML;ZIP,אחר (פתוח),https://data.gov.il/dataset/city-plans-br7
+2022-07-26,business-licensing-br7,רישוי עסקים,Business Licensing,google/gemini-2.0-flash-001,beer-sheva,עיריית באר שבע,4,CSV;JSON;XLSX;XML,אחר (פתוח),https://data.gov.il/dataset/business-licensing-br7
+2022-07-26,buildings-br7,מבנים,Buildings,google/gemini-2.0-flash-001,beer-sheva,עיריית באר שבע,15,CSV;GEOJSON;JSON;KML;XLSX;XML;ZIP,אחר (פתוח),https://data.gov.il/dataset/buildings-br7
+2022-07-26,addresses-br7,מספרי בתים ושמות הרחובות,House Numbers and Street Names,google/gemini-2.0-flash-001,beer-sheva,עיריית באר שבע,16,CSV;GEOJSON;JSON;KML;XLSX;XML;ZIP,אחר (פתוח),https://data.gov.il/dataset/addresses-br7
+2022-07-25,noise-duration,מפלסי רעש מותרים בחוק,Legally Permitted Noise Levels,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,XLSX,אחר (פתוח),https://data.gov.il/dataset/noise-duration
+2022-07-18,tender-br7,מכרזים בעיר באר שבע,Tenders in Be'er Sheva,google/gemini-2.0-flash-001,beer-sheva,עיריית באר שבע,4,CSV;JSON;XLSX;XML,אחר (פתוח),https://data.gov.il/dataset/tender-br7
+2022-07-13,molsa-social-sorkers-abroainstitutes,"מוסדות ותכניות לימודי עבודה סוציאלית בחו""ל",Social Work Study Institutions and Programs Abroad,google/gemini-2.0-flash-001,ministry_of_social_affairs,משרד הרווחה והביטחון החברתי,7,XLSX,אחר (פתוח),https://data.gov.il/dataset/molsa-social-sorkers-abroainstitutes

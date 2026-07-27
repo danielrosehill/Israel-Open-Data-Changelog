@@ -1,0 +1,6 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2021-10-28,molsa-homeless-units-ar,דרי רחוב - יחידות مراكز الخدمة للمشردين,Homeless - Units مراكز الخدمة للمشردين,google/gemini-2.0-flash-001,ministry_of_social_affairs,משרד הרווחה והביטחון החברתי,1,XLSX,אחר (פתוח),https://data.gov.il/dataset/molsa-homeless-units-ar
+2021-10-28,levelseparation,הפרדות מפלסיות רכבת ישראל,Israel Railways Grade Separations,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,4,CSV;XLSX;ZIP,Other (Open),https://data.gov.il/dataset/levelseparation
+2021-10-25,itzumim,עיצומים כספיים על ליקויי בטיחות,Financial Sanctions for Safety Defects,google/gemini-2.0-flash-001,labor,משרד העבודה,1,CSV,אחר (פתוח),https://data.gov.il/dataset/itzumim
+2021-10-12,crime_records_data,נתוני פשיעה,Crime Data,google/gemini-2.0-flash-001,israel-police,משטרת ישראל,6,CSV;XLSX,אחר (פתוח),https://data.gov.il/dataset/crime_records_data
+2021-10-05,tripscelular_1819,מידע על תנועות ארציות של נוסעים לפי נתוני טלפונים סלולריים 2018-19,Information on National Passenger Movements Based on Cellular Phone Data 2018-19,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,2,PDF;ZIP,Other (Open),https://data.gov.il/dataset/tripscelular_1819

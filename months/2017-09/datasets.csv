@@ -1,0 +1,8 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2017-09-13,miflas2016,"מפל""ס 2016",MIFLAS 2016,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,3,CSV;XLSX;XML,,https://data.gov.il/dataset/miflas2016
+2017-09-13,miflas2015,"מפל""ס 2015",Miflas 2015,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,3,CSV;XLSX;XML,,https://data.gov.il/dataset/miflas2015
+2017-09-12,budget-changes-2016,שינויים תקציביים מאושרים לשנת 2016,Approved Budget Changes for 2016,google/gemini-2.0-flash-001,mof,משרד האוצר,2,CSV;ZIP,,https://data.gov.il/dataset/budget-changes-2016
+2017-09-12,budget-changes-2015,שינויים תקציביים מאושרים לשנת 2015,Approved Budget Changes for 2015,google/gemini-2.0-flash-001,mof,משרד האוצר,2,CSV;ZIP,,https://data.gov.il/dataset/budget-changes-2015
+2017-09-12,budget-changes-2014,שינויים תקציביים מאושרים לשנת 2014,Approved Budget Changes for 2014,google/gemini-2.0-flash-001,mof,משרד האוצר,2,CSV;ZIP,,https://data.gov.il/dataset/budget-changes-2014
+2017-09-11,mokdey_teunot-drachim_2018,מוקדי תאונות דרכים עם נפגעים 2018,Road Accident Hotspots with Casualties 2018,google/gemini-2.0-flash-001,lamas,הלשכה המרכזית לסטטיסטיקה,1,XLS,,https://data.gov.il/dataset/mokdey_teunot-drachim_2018
+2017-09-07,setl-mid-point,שכבת מרכזי ישובים,Settlement Centers Layer,google/gemini-2.0-flash-001,israel_mapping_center,המרכז למיפוי ישראל,1,CSV,,https://data.gov.il/dataset/setl-mid-point

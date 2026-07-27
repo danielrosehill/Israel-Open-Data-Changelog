@@ -1,0 +1,10 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2020-08-31,train_trip,רכבת תכנון מול ביצוע,Train Trip Planning vs. Execution,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,2,CSV;PDF,אחר (פתוח),https://data.gov.il/dataset/train_trip
+2020-08-31,train_station,"רכבת לו""ז",Train Timetable,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,1,CSV,אחר (פתוח),https://data.gov.il/dataset/train_station
+2020-08-31,train_safety,בטיחות ברכבת,Train Safety,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,2,CSV;PDF,אחר (פתוח),https://data.gov.il/dataset/train_safety
+2020-08-31,bus_fleet,ציי רכב אוטובוסים,Bus Fleet Vehicles,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,1,CSV,אחר (פתוח),https://data.gov.il/dataset/bus_fleet
+2020-08-12,tlzgizanut,מאגר תלונות הציבור ליחידה הממשלתית לתיאום המאבק בגזענות,Public Complaints Database to the Governmental Unit for Coordinating the Fight Against Racism,google/gemini-2.0-flash-001,ministry_of_justice,משרד המשפטים,1,XLSX,Other (Open),https://data.gov.il/dataset/tlzgizanut
+2020-08-11,environmental_impact_index,מאגר מדד השפעה הסביבתית,Environmental Impact Index Database,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,CSV,Other (Open),https://data.gov.il/dataset/environmental_impact_index
+2020-08-11,2020,תשתית לצמיחה 2020 - התכנית הרב שנתית לפיתוח תשתיות,Infrastructure for Growth 2020 - Multi-Year Infrastructure Development Plan,google/gemini-2.0-flash-001,pmo,משרד ראש הממשלה,1,XLSX,Other (Open),https://data.gov.il/dataset/2020
+2020-08-10,fireant,ניטור נמלת האש הקטנה במשתלות,Monitoring of the Little Fire Ant in Nurseries,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,XLSX,אחר (פתוח),https://data.gov.il/dataset/fireant
+2020-08-03,mazon,רשימת מוצרי מזון וחומרי גלם מיובאים,List of Imported Food Products and Raw Materials,google/gemini-2.0-flash-001,rabanot,הרבנות הראשית לישראל,1,CSV,אחר (פתוח),https://data.gov.il/dataset/mazon

@@ -1,0 +1,5 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2025-04-23,ica-deletion,מאגר החברות המיועדות למחיקה,Companies Intended for Deletion Database,google/gemini-2.0-flash-001,ministry_of_justice,משרד המשפטים,1,CSV,אחר (פתוח),https://data.gov.il/dataset/ica-deletion
+2025-04-21,speed_survey_2022,סקר ארצי של מהירויות נסיעה בישראל 2022,National Survey of Travel Speeds in Israel 2022,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,7,CSV;PDF;XLSX;ZIP,Creative Commons Attribution,https://data.gov.il/dataset/speed_survey_2022
+2025-04-08,localities-in-israel,יישובים בישראל - קובצי יישובים,Localities in Israel - Locality Files,google/gemini-2.0-flash-001,lamas,הלשכה המרכזית לסטטיסטיקה,8,XLS;XLSX,Other (Open),https://data.gov.il/dataset/localities-in-israel
+2025-04-03,hisoricalmaxdischarge,תחנות- ספיקות שיא היסטוריות,Stations - Historical Peak Discharges,google/gemini-2.0-flash-001,water_authority,הרשות הממשלתית למים ולביוב,1,CSV,אחר (פתוח),https://data.gov.il/dataset/hisoricalmaxdischarge

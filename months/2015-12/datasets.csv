@@ -1,0 +1,114 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2015-12-28,534,תקציב וביצוע 2012,Budget and Execution 2012,google/gemini-2.0-flash-001,mof,משרד האוצר,1,XLSX,,https://data.gov.il/dataset/534
+2015-12-28,531,שינויי תקציב 2012,2012 Budget Changes,google/gemini-2.0-flash-001,mof,משרד האוצר,1,XLSX,,https://data.gov.il/dataset/531
+2015-12-28,486,מגמות בבטיחות בדרכים 2005-2011,Trends in Road Safety 2005-2011,google/gemini-2.0-flash-001,betihut-drahim,הרשות הלאומית לבטיחות בדרכים,9,XLS;XLSX,,https://data.gov.il/dataset/486
+2015-12-28,425,רשימת מאגרי משרד החינוך,List of Ministry of Education Databases,google/gemini-2.0-flash-001,ministry_of_education,משרד החינוך,1,DOC,,https://data.gov.il/dataset/425
+2015-12-28,280,סטטיסטיקה מעברי גבול,Border Crossing Statistics,google/gemini-2.0-flash-001,airport_authority,רשות שדות התעופה,1,CSV,,https://data.gov.il/dataset/280
+2015-12-28,278,כתובות של שדות תעופה ומעברי גבול,Addresses of Airports and Border Crossings,google/gemini-2.0-flash-001,airport_authority,רשות שדות התעופה,1,CSV,,https://data.gov.il/dataset/278
+2015-12-28,276,"חנויות ומסעדות בנתב""ג",Stores and Restaurants at Ben Gurion Airport,google/gemini-2.0-flash-001,airport_authority,רשות שדות התעופה,1,CSV,,https://data.gov.il/dataset/276
+2015-12-28,2011,שינויי תקציב 2011,2011 Budget Changes,google/gemini-2.0-flash-001,mof,משרד האוצר,2,CSV,,https://data.gov.il/dataset/2011
+2015-12-28,2010,שינויי תקציב 2010,2010 Budget Changes,google/gemini-2.0-flash-001,mof,משרד האוצר,2,XLSX;ZIP,,https://data.gov.il/dataset/2010
+2015-12-28,2009-2011,תקציב וביצוע 2009-2011,Budget and Performance 2009-2011,google/gemini-2.0-flash-001,mof,משרד האוצר,1,XLSX,,https://data.gov.il/dataset/2009-2011
+2015-12-28,2009,שינויי תקציב 2009,2009 Budget Changes,google/gemini-2.0-flash-001,mof,משרד האוצר,2,XLSX;ZIP,Other (Open),https://data.gov.il/dataset/2009
+2015-12-28,2008,שינויי תקציב 2008,Budget Changes 2008,google/gemini-2.0-flash-001,mof,משרד האוצר,2,XLSX;ZIP,,https://data.gov.il/dataset/2008
+2015-12-28,2007,שינויי תקציב 2007,2007 Budget Changes,google/gemini-2.0-flash-001,mof,משרד האוצר,2,XLSX;ZIP,,https://data.gov.il/dataset/2007
+2015-12-28,2006,שינויי תקציב 2006,Budget Changes 2006,google/gemini-2.0-flash-001,mof,משרד האוצר,2,XLSX;ZIP,,https://data.gov.il/dataset/2006
+2015-12-28,2005-2011,שינויי תקציב 2005-2011,2005-2011 Budget Changes,google/gemini-2.0-flash-001,mof,משרד האוצר,1,XLSX,,https://data.gov.il/dataset/2005-2011
+2015-12-28,2005-2008,תקציב וביצוע 2005-2008,Budget and Execution 2005-2008,google/gemini-2.0-flash-001,mof,משרד האוצר,1,XLSX,,https://data.gov.il/dataset/2005-2008
+2015-12-28,2005,שינויי תקציב 2005,2005 Budget Changes,google/gemini-2.0-flash-001,mof,משרד האוצר,2,XLSX;ZIP,,https://data.gov.il/dataset/2005
+2015-12-21,moreh-dereh-eng,מורי דרך - Tour Guides,Tour Guides,google/gemini-2.0-flash-001,ministry_of_tourism,משרד התיירות,2,XLS,,https://data.gov.il/dataset/moreh-dereh-eng
+2015-12-21,lishkot-tayarut-eng,לשכות מידע - Tourist Information,Tourist Information Offices,google/gemini-2.0-flash-001,ministry_of_tourism,משרד התיירות,2,XLSX,,https://data.gov.il/dataset/lishkot-tayarut-eng
+2015-12-21,lishkot-tayarut,"לשכות תיירות חו""ל - Tourism Offices Abroad",Tourism Offices Abroad,google/gemini-2.0-flash-001,ministry_of_tourism,משרד התיירות,2,XLSX,,https://data.gov.il/dataset/lishkot-tayarut
+2015-12-15,808,תקציב וביצוע 2013,Budget and Execution 2013,google/gemini-2.0-flash-001,mof,משרד האוצר,1,XLSX,,https://data.gov.il/dataset/808
+2015-12-15,358,שערים ממוצעים לכל המטבעות היציגים - 2010,Average rates for all representative currencies - 2010,google/gemini-2.0-flash-001,bank_israel,בנק ישראל,1,XLS,,https://data.gov.il/dataset/358
+2015-12-15,355new,"שערי חליפין יציגים ל- 24 מטבעות, כולל סל המטבעות (נתונים יומיים) 2007 - 2012","Representative Exchange Rates for 24 Currencies, Including Currency Basket (Daily Data) 2007 - 2012",google/gemini-2.0-flash-001,bank_israel,בנק ישראל,1,ZIP,,https://data.gov.il/dataset/355new
+2015-12-15,354new,"שערי חליפין יציגים ל- 24 מטבעות, כולל סל המטבעות (נתונים יומיים) 2001 - 2006","Representative exchange rates for 24 currencies, including the currency basket (daily data) 2001 - 2006",google/gemini-2.0-flash-001,bank_israel,בנק ישראל,1,ZIP,,https://data.gov.il/dataset/354new
+2015-12-15,353,"שערי חליפין יציגים ל- 24 מטבעות, כולל סל המטבעות (נתונים יומיים) 1997 - 2000","Representative exchange rates for 24 currencies, including the currency basket (daily data) 1997 - 2000",google/gemini-2.0-flash-001,bank_israel,בנק ישראל,1,ZIP,,https://data.gov.il/dataset/353
+2015-12-15,352,"שערי חליפין יציגים ל- 24 מטבעות, כולל סל המטבעות (נתונים יומיים) 1992 - 1996","Representative Exchange Rates for 24 Currencies, Including Currency Basket (Daily Data) 1992 - 1996",google/gemini-2.0-flash-001,bank_israel,בנק ישראל,1,ZIP,,https://data.gov.il/dataset/352
+2015-12-15,351,"שערי חליפין יציגים ל- 24 מטבעות, כולל סל המטבעות (נתונים יומיים) 1987 - 1991","Representative Exchange Rates for 24 Currencies, Including Currency Basket (Daily Data) 1987 - 1991",google/gemini-2.0-flash-001,bank_israel,בנק ישראל,1,ZIP,,https://data.gov.il/dataset/351
+2015-12-15,350,"שערי חליפין יציגים ל- 24 מטבעות, כולל סל המטבעות (נתונים יומיים) 1982 - 1986","Representative Exchange Rates for 24 Currencies, Including the Currency Basket (Daily Data) 1982 - 1986",google/gemini-2.0-flash-001,bank_israel,בנק ישראל,1,ZIP,,https://data.gov.il/dataset/350
+2015-12-15,348,"שערי חליפין יציגים ל- 24 מטבעות, כולל סל המטבעות (נתונים יומיים) 1977 - 1981","Representative Exchange Rates for 24 Currencies, Including the Currency Basket (Daily Data) 1977 - 1981",google/gemini-2.0-flash-001,bank_israel,בנק ישראל,1,XLS,,https://data.gov.il/dataset/348
+2015-12-13,https-www-haifa-muni-il-informationcity-pages-databasespublic-aspx,בתי מלון בחיפה,Hotels in Haifa,google/gemini-2.0-flash-001,haifa,עיריית חיפה,1,XLS,,https://data.gov.il/dataset/https-www-haifa-muni-il-informationcity-pages-databasespublic-aspx
+2015-12-13,https-www-haifa-muni-il-informationcity-documents-20-20-20-20-20-20-xls,רשימת מדחנים בחיפה לפי רחובות עם חניה יומית/שעתית,List of Parking Meters in Haifa by Street with Daily/Hourly Parking,google/gemini-2.0-flash-001,haifa,עיריית חיפה,1,XLS,,https://data.gov.il/dataset/https-www-haifa-muni-il-informationcity-documents-20-20-20-20-20-20-xls
+2015-12-13,947,בתי מרקחת בחיפה,Pharmacies in Haifa,google/gemini-2.0-flash-001,haifa,עיריית חיפה,1,XLS,,https://data.gov.il/dataset/947
+2015-12-13,946,גני ילדים עירוניים בחיפה,Municipal Kindergartens in Haifa,google/gemini-2.0-flash-001,haifa,עיריית חיפה,1,XLS,,https://data.gov.il/dataset/946
+2015-12-13,945,מרכזים קהילתיים בחיפה,Community Centers in Haifa,google/gemini-2.0-flash-001,haifa,עיריית חיפה,1,XLS,,https://data.gov.il/dataset/945
+2015-12-13,944,רחובות בחיפה לפי תתי רובע ואזורים סטטיסטיים,Haifa Streets by Sub-Quarter and Statistical Area,google/gemini-2.0-flash-001,haifa,עיריית חיפה,1,XLS,,https://data.gov.il/dataset/944
+2015-12-13,933,שכבת נחלים,Streams Layer,google/gemini-2.0-flash-001,israel_mapping_center,המרכז למיפוי ישראל,1,XML,,https://data.gov.il/dataset/933
+2015-12-13,932,שכבת מסילות ברזל,Railroad Layer,google/gemini-2.0-flash-001,israel_mapping_center,המרכז למיפוי ישראל,1,XML,,https://data.gov.il/dataset/932
+2015-12-13,931,שכבת דרכים,Roads Layer,google/gemini-2.0-flash-001,israel_mapping_center,המרכז למיפוי ישראל,1,XML,,https://data.gov.il/dataset/931
+2015-12-13,930,שכבת נמלים ימיים,Marine Ports Layer,google/gemini-2.0-flash-001,israel_mapping_center,המרכז למיפוי ישראל,2,XML,,https://data.gov.il/dataset/930
+2015-12-13,928,שכבת נמלי פריקה והטענה,Unloading and Loading Ports Layer,google/gemini-2.0-flash-001,israel_mapping_center,המרכז למיפוי ישראל,1,XML,,https://data.gov.il/dataset/928
+2015-12-13,926,שדות תעופה אזרחיים,Civilian Airfields,google/gemini-2.0-flash-001,israel_mapping_center,המרכז למיפוי ישראל,1,XML,,https://data.gov.il/dataset/926
+2015-12-13,865,סוגי תיקים שנפתחו לפי שנים,Types of Cases Opened by Year,google/gemini-2.0-flash-001,rabinical_court,בתי הדין הרבניים,1,CSV,,https://data.gov.il/dataset/865
+2015-12-13,864,אזורי שיפוט (בית דין ליישוב),Jurisdiction Areas (Labor Court),google/gemini-2.0-flash-001,rabinical_court,בתי הדין הרבניים,1,CSV,,https://data.gov.il/dataset/864
+2015-12-13,863,מספר זוגות שהתגרשו לפי מקום מגורים של הזוג,Number of Divorced Couples by Place of Residence,google/gemini-2.0-flash-001,rabinical_court,בתי הדין הרבניים,1,CSV,,https://data.gov.il/dataset/863
+2015-12-13,862,פסק דין לגירושין לפי שנים,Divorce Judgments by Year,google/gemini-2.0-flash-001,rabinical_court,בתי הדין הרבניים,1,CSV,,https://data.gov.il/dataset/862
+2015-12-13,861,רשימת בתי דין,List of Rabbinical Courts,google/gemini-2.0-flash-001,rabinical_court,בתי הדין הרבניים,1,CSV,,https://data.gov.il/dataset/861
+2015-12-13,833,"מפתח מפות 100,000","1:100,000 Map Index",google/gemini-2.0-flash-001,israel_mapping_center,המרכז למיפוי ישראל,2,GEOJSON;XML,,https://data.gov.il/dataset/833
+2015-12-13,832,"מפתח מפות 50,000","1:50,000 Map Index",google/gemini-2.0-flash-001,israel_mapping_center,המרכז למיפוי ישראל,2,XML,,https://data.gov.il/dataset/832
+2015-12-13,831,"מפתח מפות 25,000","Map Index 1:25,000",google/gemini-2.0-flash-001,israel_mapping_center,המרכז למיפוי ישראל,2,XML,Other (Open),https://data.gov.il/dataset/831
+2015-12-13,830,תחנות GPS,GPS Stations,google/gemini-2.0-flash-001,israel_mapping_center,המרכז למיפוי ישראל,1,XML,,https://data.gov.il/dataset/830
+2015-12-13,827,"לוח מרחקי הדרך הרשמי עפ""י תכם",Official Road Distance Table According to Takam,google/gemini-2.0-flash-001,israel_mapping_center,המרכז למיפוי ישראל,1,XLS,,https://data.gov.il/dataset/827
+2015-12-13,826,מטה דאטה על שכבות,Layer Metadata,google/gemini-2.0-flash-001,israel_mapping_center,המרכז למיפוי ישראל,1,XLS,,https://data.gov.il/dataset/826
+2015-12-13,814,תשובות לבקשות חופש מידע,Freedom of Information Requests and Responses,google/gemini-2.0-flash-001,ministry_of_justice,משרד המשפטים,1,XML,,https://data.gov.il/dataset/814
+2015-12-13,813,"רשימת הממונים ברשויות הציבוריות מכח חוק חופש המידע, התשנ""ח-1998 פרטי המאגר",List of Freedom of Information Officers,google/gemini-2.0-flash-001,ministry_of_justice,משרד המשפטים,1,XLSX,,https://data.gov.il/dataset/813
+2015-12-13,379,נתונים חודשיים ושיעורי שינוי במדד המשולב,Monthly Data and Rates of Change in the Composite Index,google/gemini-2.0-flash-001,bank_israel,בנק ישראל,2,PDF;XLS,,https://data.gov.il/dataset/379
+2015-12-13,377,קובץ חשבונות מוגבלים של תאגידים,File of Restricted Corporate Accounts,google/gemini-2.0-flash-001,bank_israel,בנק ישראל,2,PDF;ZIP,Other (Open),https://data.gov.il/dataset/377
+2015-12-13,374,הריבית הקבועה הממוצעת על משכנתאות במיגזר השיקלי הלא-צמוד,Average Fixed Interest Rate on Mortgages in the Unlinked Shekel Sector,google/gemini-2.0-flash-001,bank_israel,בנק ישראל,1,XLS,,https://data.gov.il/dataset/374
+2015-12-13,371,הריבית הממוצעת על משכנתאות צמודות למדד ומחשבון לחישוב עמלת פירעון מוקדם,Average Interest Rate on Index-Linked Mortgages and Calculator for Calculating Early Repayment Fee,google/gemini-2.0-flash-001,bank_israel,בנק ישראל,1,XLS,,https://data.gov.il/dataset/371
+2015-12-13,367,שערים ממוצעים לכל המטבעות היציגים - 2001,Average Exchange Rates for Major Currencies - 2001,google/gemini-2.0-flash-001,bank_israel,בנק ישראל,1,XLS,,https://data.gov.il/dataset/367
+2015-12-13,363,שערים ממוצעים לכל המטבעות היציגים - 2005,Average Rates for All Representative Currencies - 2005,google/gemini-2.0-flash-001,bank_israel,בנק ישראל,1,XLS,,https://data.gov.il/dataset/363
+2015-12-13,362,שערים ממוצעים לכל המטבעות היציגים - 2006,Average Rates for All Representative Currencies - 2006,google/gemini-2.0-flash-001,bank_israel,בנק ישראל,1,XLS,Other (Open),https://data.gov.il/dataset/362
+2015-12-13,361,שערים ממוצעים לכל המטבעות היציגים - 2007,Average Rates for All Representative Currencies - 2007,google/gemini-2.0-flash-001,bank_israel,בנק ישראל,1,XLS,,https://data.gov.il/dataset/361
+2015-12-13,360,שערים ממוצעים לכל המטבעות היציגים - 2008,Average Exchange Rates for Major Currencies - 2008,google/gemini-2.0-flash-001,bank_israel,בנק ישראל,1,XLS,,https://data.gov.il/dataset/360
+2015-12-10,https-www-haifa-muni-il-informationcity-documents-20-20-20-20-excel-xls,אזורי שומה בארנונה חיפה,Arnona Assessment Areas in Haifa,google/gemini-2.0-flash-001,haifa,עיריית חיפה,1,XLS,,https://data.gov.il/dataset/https-www-haifa-muni-il-informationcity-documents-20-20-20-20-excel-xls
+2015-12-10,https-goo-gl-u7v4qv,מיפוי מתקני ספורט בחיפה,Mapping of Sports Facilities in Haifa,google/gemini-2.0-flash-001,haifa,עיריית חיפה,1,XLS,,https://data.gov.il/dataset/https-goo-gl-u7v4qv
+2015-12-10,961,תקציב וביצוע 2014,Budget and Execution 2014,google/gemini-2.0-flash-001,mof,משרד האוצר,1,XLSX,,https://data.gov.il/dataset/961
+2015-12-10,958,נתוני אוכלוסיה בישובים בהם מעל 2000 תושבים,Population Data in Settlements with Over 2000 Residents,google/gemini-2.0-flash-001,social_security,המוסד לביטוח לאומי,1,XML,,https://data.gov.il/dataset/958
+2015-12-10,953,תקציב מאושר 2014,Approved Budget 2014,google/gemini-2.0-flash-001,mof,משרד האוצר,1,XLSX,,https://data.gov.il/dataset/953
+2015-12-10,943,בתי כנסת בחיפה,Synagogues in Haifa,google/gemini-2.0-flash-001,haifa,עיריית חיפה,1,XLS,,https://data.gov.il/dataset/943
+2015-12-10,860,תעריפי אגרות של בתי הדין הרבניים,Rabbinical Courts Fee Schedule,google/gemini-2.0-flash-001,rabinical_court,בתי הדין הרבניים,1,CSV,,https://data.gov.il/dataset/860
+2015-12-10,375,רשימת תאגידים בנקאיים בישראל - כתובות וקישורים,List of Banking Corporations in Israel - Addresses and Links,google/gemini-2.0-flash-001,bank_israel,בנק ישראל,2,CSV,אחר (פתוח),https://data.gov.il/dataset/375
+2015-12-10,258,מאגר דוחות חקירה בטיחותיים,Database of Safety Investigation Reports,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,1,RSS,Creative Commons Attribution,https://data.gov.il/dataset/258
+2015-12-10,257,פרסום מידע תעופתי פנים ארצי,Domestic Aviation Information Publication,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,1,RSS,,https://data.gov.il/dataset/257
+2015-12-10,206,מדד חוף נקי,Clean Coast Index,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,XLSX,,https://data.gov.il/dataset/206
+2015-12-09,481,ארכיון נתונים מטאורולוגיים,Meteorological Data Archive,google/gemini-2.0-flash-001,meteorological_service,השירות המטאורולוגי,14,CSV;PDF,אחר (פתוח),https://data.gov.il/dataset/481
+2015-12-09,408,מתקני ספורט בישראל,Sports Facilities in Israel,google/gemini-2.0-flash-001,culture_and_sports,משרד התרבות והספורט,2,CSV;XLSX,Other (Open),https://data.gov.il/dataset/408
+2015-12-09,381,"תשואות לפדיון על מק""מ",Yields to Redemption on Makam,google/gemini-2.0-flash-001,bank_israel,בנק ישראל,1,,,https://data.gov.il/dataset/381
+2015-12-09,366,שערים ממוצעים לכל המטבעות היציגים - 2002,Average Rates for All Representative Currencies - 2002,google/gemini-2.0-flash-001,bank_israel,בנק ישראל,1,XLS,,https://data.gov.il/dataset/366
+2015-12-09,365,שערים ממוצעים לכל המטבעות היציגים - 2003,Average Exchange Rates for All Representative Currencies - 2003,google/gemini-2.0-flash-001,bank_israel,בנק ישראל,1,XLS,,https://data.gov.il/dataset/365
+2015-12-09,364,שערים ממוצעים לכל המטבעות היציגים - 2004,Average Exchange Rates for Major Currencies - 2004,google/gemini-2.0-flash-001,bank_israel,בנק ישראל,1,XLS,,https://data.gov.il/dataset/364
+2015-12-09,294,הכנסה מזערית ומרבית לחישוב דמי ביטוח ותקרת הכנסה לשיעור מופחת - לא עובד ולא עצמאי,Minimum and Maximum Income for Calculating Insurance Contributions and Income Ceiling for Reduced Rate - Non-Employee and Non-Self-Employed,google/gemini-2.0-flash-001,social_security,המוסד לביטוח לאומי,1,XLS,,https://data.gov.il/dataset/294
+2015-12-09,293,הכנסה מזערית ומרבית לחישוב דמי ביטוח ותקרת הכנסה לשיעור מופחת - עובד עצמאי,Minimum and Maximum Income for Calculating Insurance Fees and Income Ceiling for Reduced Rate - Self-Employed,google/gemini-2.0-flash-001,social_security,המוסד לביטוח לאומי,1,XLS,,https://data.gov.il/dataset/293
+2015-12-09,292,הכנסה מזערית ומרבית לחישוב דמי ביטוח ותקרת הכנסה לשיעור מופחת - עובד שכיר ומעסיק,Minimum and Maximum Income for Calculating Insurance Fees and Income Ceiling for Reduced Rate - Employee and Employer,google/gemini-2.0-flash-001,social_security,המוסד לביטוח לאומי,1,XLS,Other (Open),https://data.gov.il/dataset/292
+2015-12-09,291,שיעור דמי הביטוח כאחוז מההכנסה - לא עובד שכיר ולא עובד עצמאי בגיל הביטוח,Insurance Rate as Percentage of Income - Neither Employee nor Self-Employed at Insurable Age,google/gemini-2.0-flash-001,social_security,המוסד לביטוח לאומי,1,XLS,,https://data.gov.il/dataset/291
+2015-12-09,290,שיעור דמי הביטוח כאחוז מההכנסה - עצמאי בגיל הביטוח,Insurance Rate as Percentage of Income - Self-Employed at Insurance Age,google/gemini-2.0-flash-001,social_security,המוסד לביטוח לאומי,1,XLS,,https://data.gov.il/dataset/290
+2015-12-09,289,שיעור דמי הביטוח כאחוז מההכנסה - שכיר בגיל הביטוח,Insurance Fee Rate as Percentage of Income - Employee of Insured Age,google/gemini-2.0-flash-001,social_security,המוסד לביטוח לאומי,1,XLS,,https://data.gov.il/dataset/289
+2015-12-09,288,שכר מינימום,Minimum Wage,google/gemini-2.0-flash-001,social_security,המוסד לביטוח לאומי,1,XLSX,,https://data.gov.il/dataset/288
+2015-12-09,287,הסכום הבסיסי לחישוב קיצבאות,The Basic Amount for Calculating Allowances,google/gemini-2.0-flash-001,social_security,המוסד לביטוח לאומי,1,XLS,,https://data.gov.il/dataset/287
+2015-12-09,285,רשימת סניפי ביטוח לאומי,List of National Insurance Institute Branches,google/gemini-2.0-flash-001,social_security,המוסד לביטוח לאומי,1,XLS,,https://data.gov.il/dataset/285
+2015-12-08,vote,הצבעות חברי הכנסת במליאה,Knesset Members' Plenary Votes,google/gemini-2.0-flash-001,knesset,הכנסת,0,,,https://data.gov.il/dataset/vote
+2015-12-08,673,מאגר חומרי הדברה,Pesticide Database,google/gemini-2.0-flash-001,ministry_of_agriculture,משרד החקלאות וביטחון המזון,2,CSV,,https://data.gov.il/dataset/673
+2015-12-08,671,מאגר מחלות בעלי חיים,Animal Diseases Database,google/gemini-2.0-flash-001,ministry_of_agriculture,משרד החקלאות וביטחון המזון,1,CSV,,https://data.gov.il/dataset/671
+2015-12-08,653,שערים ממוצעים לכל המטבעות היציגים - 2013,Average Exchange Rates for All Representative Currencies - 2013,google/gemini-2.0-flash-001,bank_israel,בנק ישראל,1,XLS,,https://data.gov.il/dataset/653
+2015-12-08,652,"שערי חליפין יציגים ל- 24 מטבעות, כולל סל המטבעות (נתונים יומיים) 2013 ואילך","Representative Exchange Rates for 24 Currencies, Including the Currency Basket (Daily Data) 2013 and Onward",google/gemini-2.0-flash-001,bank_israel,בנק ישראל,1,XLS,,https://data.gov.il/dataset/652
+2015-12-08,651,שערי חליפין בקובץ XML,Exchange Rates in XML File,google/gemini-2.0-flash-001,bank_israel,בנק ישראל,1,XML,,https://data.gov.il/dataset/651
+2015-12-08,557,בעלי היתר לביצוע מדידות קרינה בלתי מייננת,Holders of Permits to Perform Non-Ionizing Radiation Measurements,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,XLSX,Other (Open),https://data.gov.il/dataset/557
+2015-12-08,549,"חברי כנסת, ממשלות וסיעות","Knesset Members, Governments and Factions",google/gemini-2.0-flash-001,knesset,הכנסת,0,,,https://data.gov.il/dataset/549
+2015-12-08,548,החוקים כפי שנחקקו,The Laws as Enacted,google/gemini-2.0-flash-001,knesset,הכנסת,0,,,https://data.gov.il/dataset/548
+2015-12-08,547,הצעות חוק בכנסת העשרים,Bills in the 20th Knesset,google/gemini-2.0-flash-001,knesset,הכנסת,0,,Other (Open),https://data.gov.il/dataset/547
+2015-12-08,357,שערים ממוצעים לכל המטבעות היציגים - 2011 פרטי המאגר,Average rates for all representative currencies - 2011 Database details,google/gemini-2.0-flash-001,bank_israel,בנק ישראל,1,XLS,,https://data.gov.il/dataset/357
+2015-12-08,356,שערים ממוצעים לכל המטבעות היציגים - 2012,Average Exchange Rates for Major Currencies - 2012,google/gemini-2.0-flash-001,bank_israel,בנק ישראל,1,XLS,,https://data.gov.il/dataset/356
+2015-12-08,345,רופאים וטרינרים בישראל,Veterinarians in Israel,google/gemini-2.0-flash-001,ministry_of_agriculture,משרד החקלאות וביטחון המזון,1,CSV,,https://data.gov.il/dataset/345
+2015-12-08,343,רשימת מוסדות ציבור וארגונים מקבלי סיוע מעזבונות לטובת המדינה,List of Public Institutions and Organizations Receiving Aid from Estates for the Benefit of the State,google/gemini-2.0-flash-001,ministry_of_immigrant_absorption,משרד העלייה והקליטה,3,XLS,,https://data.gov.il/dataset/343
+2015-12-08,209,עמותות וארגונים למען בעלי חיים,Associations and Organizations for Animals,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,XLS,,https://data.gov.il/dataset/209
+2015-12-07,countries,"רשימת ארצות מוכרות ע""י מדינת ישראל",List of Countries Recognized by the State of Israel,google/gemini-2.0-flash-001,population_authority,רשות האוכלוסין וההגירה,22,CSV;XML,,https://data.gov.il/dataset/countries
+2015-12-07,citiesandsettelments,רשימת ישובים בישראל,List of localities in Israel,google/gemini-2.0-flash-001,population_authority,רשות האוכלוסין וההגירה,23,CSV;XML,אחר (פתוח),https://data.gov.il/dataset/citiesandsettelments
+2015-12-07,991,תקציב מקורי 2016 ברמת תקנה,Original Budget 2016 at the Regulation Level,google/gemini-2.0-flash-001,mof,משרד האוצר,1,XLS,,https://data.gov.il/dataset/991
+2015-12-07,983,סנקציות על פי חוק כפיית ציות,Sanctions under the Coercion of Obedience Law,google/gemini-2.0-flash-001,rabinical_court,בתי הדין הרבניים,1,CSV,,https://data.gov.il/dataset/983
+2015-12-07,982,"קבצי תקציב וביצוע מעודכנים לשנים 2005-2014, כולל מיון כלכלי","Updated Budget and Execution Files for 2005-2014, Including Economic Classification",google/gemini-2.0-flash-001,mof,משרד האוצר,10,XLSX,Other (Open),https://data.gov.il/dataset/982
+2015-12-07,969,תקציב וביצוע 2015,Budget and Performance 2015,google/gemini-2.0-flash-001,mof,משרד האוצר,1,XLSX,,https://data.gov.il/dataset/969
+2015-12-07,711,שינויי תקציב 2013,2013 Budget Changes,google/gemini-2.0-flash-001,mof,משרד האוצר,2,XLS;ZIP,,https://data.gov.il/dataset/711
+2015-12-07,564,תקציב מקורי 2013-2014,Original Budget 2013-2014,google/gemini-2.0-flash-001,mof,משרד האוצר,1,XLS,,https://data.gov.il/dataset/564
+2015-12-07,321,רשימת רחובות ישראל,List of Streets in Israel,google/gemini-2.0-flash-001,population_authority,רשות האוכלוסין וההגירה,23,CSV;XLSX;XML,,https://data.gov.il/dataset/321

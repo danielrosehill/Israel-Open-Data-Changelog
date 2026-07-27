@@ -1,0 +1,9 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2021-12-27,mataan_hdr_ntn,"אסטרטגית למתע""ן חדרה נתניה 2050",Mass Transit Strategy Hadera Netanya 2050,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,4,CSV;XLSX;ZIP,Other (Open),https://data.gov.il/dataset/mataan_hdr_ntn
+2021-12-27,bus_speed,אוטובוסים - מהירות נסיעה,Buses - Travel Speed,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,5,CSV;KMZ;PDF;SHP;XLSX,Other (Open),https://data.gov.il/dataset/bus_speed
+2021-12-21,shinui_mivne,היסטוריית כלי רכב פרטיים,Private Vehicle History,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,2,CSV,אחר (פתוח),https://data.gov.il/dataset/shinui_mivne
+2021-12-21,defi,איפה דפי - מיפוי דפיברילטורים חברתי,Defi Where - Social Defibrillator Mapping,google/gemini-2.0-flash-001,beer-sheva,עיריית באר שבע,2,CSV;GEOJSON,אחר (פתוח),https://data.gov.il/dataset/defi
+2021-12-19,shikumshchunot,שיקום שכונות,Neighborhood Rehabilitation,google/gemini-2.0-flash-001,ministry_of_housing,משרד הבינוי והשיכון,3,CSV,אחר (פתוח),https://data.gov.il/dataset/shikumshchunot
+2021-12-16,dargat_ziuhum_cley_tzama,"דרגת זיהום אוויר של כלי צמ""ה",Air Pollution Level of Construction Equipment,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,XLSX,אחר (פתוח),https://data.gov.il/dataset/dargat_ziuhum_cley_tzama
+2021-12-07,30-9-2021,אומדן ביצוע ליום 30 בספטמבר 2021 - לא מבוקר,"Execution Estimate for September 30, 2021 - Unaudited",google/gemini-2.0-flash-001,mof,משרד האוצר,1,XLSX,Other (Open),https://data.gov.il/dataset/30-9-2021
+2021-12-05,cong_tax_rings,טבעות סל גודש,Congestion Tax Rings,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,4,CSV;PDF;ZIP,Creative Commons Attribution,https://data.gov.il/dataset/cong_tax_rings

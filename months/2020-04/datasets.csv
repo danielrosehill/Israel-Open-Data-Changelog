@@ -1,0 +1,7 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2020-04-07,cybermarketplace,מרקטפלייס - פתרונות הגנת סייבר,Marketplace - Cyber ​​Protection Solutions,google/gemini-2.0-flash-001,israel_national_cyber_directorate,מערך הסייבר הלאומי,1,CSV,Other (Open),https://data.gov.il/dataset/cybermarketplace
+2020-04-07,covid-19,מאגר COVID-19,COVID-19 Database,google/gemini-2.0-flash-001,ministry-health,משרד הבריאות,48,CSV;PDF;XLSX,Other (Open),https://data.gov.il/dataset/covid-19
+2020-04-05,honoraryconsuls,קונסולי כבוד של מדינת ישראל,Honorary Consuls of the State of Israel,google/gemini-2.0-flash-001,ministry_of_exterior,משרד החוץ,4,CSV,אחר (פתוח),https://data.gov.il/dataset/honoraryconsuls
+2020-04-02,aircraft_data_il,נתוני כלי טיס ישראליים,Israeli Aircraft Data,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,1,CSV,אחר (פתוח),https://data.gov.il/dataset/aircraft_data_il
+2020-04-01,treated_waste_cons,צרכני קולחין,Treated Wastewater Consumers,google/gemini-2.0-flash-001,water_authority,הרשות הממשלתית למים ולביוב,1,CSV,אחר (פתוח),https://data.gov.il/dataset/treated_waste_cons
+2020-04-01,sewage_donor,תורמי ביוב,Sewage Donors,google/gemini-2.0-flash-001,water_authority,הרשות הממשלתית למים ולביוב,1,CSV,אחר (פתוח),https://data.gov.il/dataset/sewage_donor

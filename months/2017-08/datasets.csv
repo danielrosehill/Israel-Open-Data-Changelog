@@ -1,0 +1,4 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2017-08-31,legislation,חוקים ותקנות,Laws and Regulations,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,2,CSV;XLS,,https://data.gov.il/dataset/legislation
+2017-08-15,vatmal,הוועדה הארצית לתכנון ולבניה של מתחמים מועדפים לדיור (ותמל) - מתחמים מוכרזים,National Committee for Planning and Construction of Preferred Housing Complexes (VATMAL) - Declared Complexes,google/gemini-2.0-flash-001,iplan,מינהל התכנון,1,WEB-SERVICE,,https://data.gov.il/dataset/vatmal
+2017-08-06,flydata,מאגר טיסות,Flights Database,google/gemini-2.0-flash-001,airport_authority,רשות שדות התעופה,1,CSV,אחר (פתוח),https://data.gov.il/dataset/flydata

@@ -1,0 +1,6 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2023-06-29,regulationdatabase,מאגר האסדרה- Regulation Database,Regulation Database,google/gemini-2.0-flash-001,regulatory-authority,רשות האסדרה,1,XLSX,Other (Open),https://data.gov.il/dataset/regulationdatabase
+2023-06-28,plmn-codes-in-israel,PLMN codes in Israel,PLMN Codes in Israel,google/gemini-2.0-flash-001,tikshoret,משרד התקשורת,2,CSV;XLSX,אחר (פתוח),https://data.gov.il/dataset/plmn-codes-in-israel
+2023-06-26,tqar_a3,بنك الأسئلة والأجوبة الرسمي للاختبار النظري المخصص لراكبي الدراجات الكهربائية (A3),Official Q&A for Electric Bicycle Rider Theory Test (A3) - Arabic,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,1,XLSX,Other (Open),https://data.gov.il/dataset/tqar_a3
+2023-06-14,kli_rechev_ciburiim,מספרי רישוי של כלי הרכב הציבוריים הפעילים,License Plate Numbers of Active Public Vehicles,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,1,CSV,אחר (פתוח),https://data.gov.il/dataset/kli_rechev_ciburiim
+2023-06-11,31-3-2023,אומדן ביצוע ליום 31-3-2023 לא מבוקר,Uncontrolled Performance Estimate for 31-3-2023,google/gemini-2.0-flash-001,mof,משרד האוצר,1,XLSX,Other (Open),https://data.gov.il/dataset/31-3-2023

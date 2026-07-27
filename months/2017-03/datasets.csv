@@ -1,0 +1,7 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2017-03-21,statisticsjobsperformance,ביצועי שירות התעסוקה - משרות,Employment Service Performance - Jobs,google/gemini-2.0-flash-001,ies,שירות התעסוקה,1,XLSX,,https://data.gov.il/dataset/statisticsjobsperformance
+2017-03-21,statisticsassigningperformance,ביצועי שירות התעסוקה - השמות,Employment Service Performance - Placements,google/gemini-2.0-flash-001,ies,שירות התעסוקה,1,XLSX,,https://data.gov.il/dataset/statisticsassigningperformance
+2017-03-21,lishkahebrew,רשימת לשכות בשירות התעסוקה,List of Employment Service Bureaus,google/gemini-2.0-flash-001,ies,שירות התעסוקה,2,XLSX,,https://data.gov.il/dataset/lishkahebrew
+2017-03-15,populations,נתוני קשת האוכלוסיות,Population Diversity Data,google/gemini-2.0-flash-001,ies,שירות התעסוקה,1,XLSX,,https://data.gov.il/dataset/populations
+2017-03-15,jobseekersdata,נתוני דורשי עבודה,Job Seekers Data,google/gemini-2.0-flash-001,ies,שירות התעסוקה,1,XLSX,,https://data.gov.il/dataset/jobseekersdata
+2017-03-15,jobmarketpulse,נתוני דופק שוק העבודה,Job Market Pulse Data,google/gemini-2.0-flash-001,ies,שירות התעסוקה,1,XLSX,,https://data.gov.il/dataset/jobmarketpulse

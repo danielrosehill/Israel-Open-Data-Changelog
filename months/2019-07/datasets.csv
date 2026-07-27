@@ -1,0 +1,4 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2019-07-23,52,ההיסטוריה של משרד המדע והטכנולוגיה,History of the Ministry of Science and Technology,google/gemini-2.0-flash-001,science-and-technology,"משרד החדשנות, המדע והטכנולוגיה",1,XLSX,Creative Commons Attribution,https://data.gov.il/dataset/52
+2019-07-18,transfer_bank,פרטי קופות לצורך העברת כספים בין גופים מוסדיים,Fund Details for Transfers Between Institutional Entities,google/gemini-2.0-flash-001,cma,"רשות שוק ההון, ביטוח וחיסכון",1,CSV,אחר (פתוח),https://data.gov.il/dataset/transfer_bank
+2019-07-16,private-and-commercial-vehicles,מספרי רישוי של כלי רכב פרטיים ומסחריים,License Plate Numbers of Private and Commercial Vehicles,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,2,CSV,Other (Open),https://data.gov.il/dataset/private-and-commercial-vehicles

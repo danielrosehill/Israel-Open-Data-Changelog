@@ -1,0 +1,4 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2022-01-23,employment,מוקדי תעסוקה - נוהל שותפים לדרך,Employment Centers - Partners for the Road Procedure,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,4,CSV;XLSX;ZIP,Creative Commons Attribution,https://data.gov.il/dataset/employment
+2022-01-18,traffic_authority,רשימת רשויות תמרור מקומיות,List of Local Traffic Authorities,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,1,CSV,Creative Commons Attribution,https://data.gov.il/dataset/traffic_authority
+2022-01-12,kadaster,הודעת עדכון קדסטר לרשויות,Cadastre Update Notice to Authorities,google/gemini-2.0-flash-001,israel_mapping_center,המרכז למיפוי ישראל,1,CSV,אחר (פתוח),https://data.gov.il/dataset/kadaster

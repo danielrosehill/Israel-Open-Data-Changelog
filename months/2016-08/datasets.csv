@@ -1,0 +1,8 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2016-08-30,olim-1989-2015-town-county,עולים מ 1989 עד 2015 לפי ישובים ומועצות,Immigrants from 1989 to 2015 by Localities and Councils,google/gemini-2.0-flash-001,ministry_of_immigrant_absorption,משרד העלייה והקליטה,1,XLS,,https://data.gov.il/dataset/olim-1989-2015-town-county
+2016-08-30,mechir-lamishtaken,נתונים תקופתיים - תכנית דירה בהנחה,Periodic Data - Discounted Apartment Program,google/gemini-2.0-flash-001,ministry_of_housing,משרד הבינוי והשיכון,2,CSV,,https://data.gov.il/dataset/mechir-lamishtaken
+2016-08-24,returning-residents-2006-2015,תושבים חוזרים מ 2006 עד 2015,Returning Residents from 2006 to 2015,google/gemini-2.0-flash-001,ministry_of_immigrant_absorption,משרד העלייה והקליטה,5,XLS,,https://data.gov.il/dataset/returning-residents-2006-2015
+2016-08-22,bureaus-of-health,לשכות הבריאות - משרד הבריאות,Health Bureaus - Ministry of Health,google/gemini-2.0-flash-001,ministry-health,משרד הבריאות,1,XLSX,,https://data.gov.il/dataset/bureaus-of-health
+2016-08-15,ivf,רישוי יחידות להפריה חוץ גופית IVF - משרד הבריאות,Licensing of In Vitro Fertilization (IVF) Units - Ministry of Health,google/gemini-2.0-flash-001,ministry-health,משרד הבריאות,1,XLSX,,https://data.gov.il/dataset/ivf
+2016-08-15,holidaysinisrael,חגים בישראל - Holidays in Israel,Holidays in Israel,google/gemini-2.0-flash-001,ministry_of_tourism,משרד התיירות,3,DOCX;XLSX,,https://data.gov.il/dataset/holidaysinisrael
+2016-08-08,hiv,מרפאות ומעבדות מוכרות לאבחון נשאות HIV,HIV Testing Clinics and Laboratories,google/gemini-2.0-flash-001,ministry-health,משרד הבריאות,2,XLSX,,https://data.gov.il/dataset/hiv

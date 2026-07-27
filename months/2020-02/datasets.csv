@@ -1,0 +1,5 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2020-02-24,borehole_level,מפלסי קידוחים,Borehole Levels,google/gemini-2.0-flash-001,water_authority,הרשות הממשלתית למים ולביוב,2,CSV,Creative Commons Attribution,https://data.gov.il/dataset/borehole_level
+2020-02-23,chiyuvim,הכנסות וגבייה משרד המשפטים,Ministry of Justice Income and Collection,google/gemini-2.0-flash-001,ministry_of_justice,משרד המשפטים,9,CSV;PDF,Creative Commons Attribution,https://data.gov.il/dataset/chiyuvim
+2020-02-20,heavy-truck,כלי רכב מעל 3 וחצי טון וכלי רכב חסרי קוד דגם,Vehicles Over 3.5 Tons and Vehicles Without a Model Code,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,1,CSV,אחר (פתוח),https://data.gov.il/dataset/heavy-truck
+2020-02-03,tabu_asset,סוג בעלות בנכסים הרשומים בפנקסי המקרקעין,Type of Ownership of Properties Registered in Land Registries,google/gemini-2.0-flash-001,ministry_of_justice,משרד המשפטים,2,CSV;PDF,אחר (פתוח),https://data.gov.il/dataset/tabu_asset

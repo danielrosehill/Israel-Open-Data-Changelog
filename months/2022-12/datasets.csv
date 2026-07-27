@@ -1,0 +1,4 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2022-12-27,corpus,קורפוס השפה העברית - תיוג מורפולוגי,Hebrew Language Corpus - Morphological Tagging,google/gemini-2.0-flash-001,cio,מערך הדיגיטל הלאומי,2,CSV,אחר (פתוח),https://data.gov.il/dataset/corpus
+2022-12-14,spring_yearly_volume,מעיינות - נפחים שנתיים,Springs - Annual Volumes,google/gemini-2.0-flash-001,water_authority,הרשות הממשלתית למים ולביוב,1,CSV,אחר (פתוח),https://data.gov.il/dataset/spring_yearly_volume
+2022-12-11,urban_renewal,התחדשות עירונית,Urban Renewal,google/gemini-2.0-flash-001,ministry_of_housing,משרד הבינוי והשיכון,1,CSV,אחר (פתוח),https://data.gov.il/dataset/urban_renewal

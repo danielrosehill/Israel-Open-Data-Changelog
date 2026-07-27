@@ -1,0 +1,5 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2019-04-07,maflasmultiannual,"מפל""ס - נתונים רב שנתיים",PRTR - Multi-Year Data,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,CSV,Creative Commons Attribution,https://data.gov.il/dataset/maflasmultiannual
+2019-04-03,israel-numbering-plan,Israel Numbering Plan,,,tikshoret,משרד התקשורת,2,CSV;XLSX,Creative Commons Attribution,https://data.gov.il/dataset/israel-numbering-plan
+2019-04-02,ica-changes,פרטי שינויים בחברות ושותפויות,Details of Changes in Companies and Partnerships,google/gemini-2.0-flash-001,ministry_of_justice,משרד המשפטים,3,CSV;PDF,Creative Commons Attribution,https://data.gov.il/dataset/ica-changes
+2019-04-01,public-inquiry-officials-in-communications-companies,רשימת האחראים לפניות הציבור בחברות,List of Public Inquiry Officials in Companies,google/gemini-2.0-flash-001,tikshoret,משרד התקשורת,5,CSV;XLSX,Creative Commons Attribution,https://data.gov.il/dataset/public-inquiry-officials-in-communications-companies

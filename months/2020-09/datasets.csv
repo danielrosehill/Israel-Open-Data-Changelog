@@ -1,0 +1,5 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2020-09-30,citiedistricts,ישובים ומחוזות,Settlements and Districts,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,CSV,Other (Open),https://data.gov.il/dataset/citiedistricts
+2020-09-21,xplan2,תוכניות מקוונות,Online Plans,google/gemini-2.0-flash-001,iplan,מינהל התכנון,2,ZIP,Other (Open),https://data.gov.il/dataset/xplan2
+2020-09-21,reg-green-countries-he,רשימת יעדים מסוכנים ואזהרות מסע (קורונה) לתקופת הקורונה,List of High-Risk Destinations and Travel Warnings (Coronavirus),google/gemini-2.0-flash-001,ministry-health,משרד הבריאות,4,XLSX,Other (Open),https://data.gov.il/dataset/reg-green-countries-he
+2020-09-03,digumi_arubut,מאגר זיהום אוויר מארובות,Air Pollution from Chimneys Database,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,CSV,Other (Open),https://data.gov.il/dataset/digumi_arubut

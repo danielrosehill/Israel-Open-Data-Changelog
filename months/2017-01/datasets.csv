@@ -1,0 +1,8 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2017-01-19,water-efficient-plants,מאגר צמחים חסכניים במים לאנשי המקצוע ולגינה הביתית,Water-Efficient Plants Database for Professionals and Home Gardens,google/gemini-2.0-flash-001,ministry_of_agriculture,משרד החקלאות וביטחון המזון,1,CSV,,https://data.gov.il/dataset/water-efficient-plants
+2017-01-02,mishtatef,רשימות נכסים - גופים מוסדיים,Asset Lists - Institutional Entities,google/gemini-2.0-flash-001,cma,"רשות שוק ההון, ביטוח וחיסכון",6,RAR;ZIP,,https://data.gov.il/dataset/mishtatef
+2017-01-02,a2016,תקציב מקורי ומאושר 2016,Original and Approved Budget 2016,google/gemini-2.0-flash-001,mof,משרד האוצר,1,XLSX,,https://data.gov.il/dataset/a2016
+2017-01-02,2018-2017,תקציב מקורי 2018-2017,Original Budget 2017-2018,google/gemini-2.0-flash-001,mof,משרד האוצר,1,XLSX,,https://data.gov.il/dataset/2018-2017
+2017-01-02,2015-2013,תקציב וביצוע 2015-2013 כולל יתרת התחיבויות,"Budget and Performance 2013-2015, Including Outstanding Liabilities",google/gemini-2.0-flash-001,mof,משרד האוצר,1,XLSX,,https://data.gov.il/dataset/2015-2013
+2017-01-02,2012-2005,תקציב וביצוע 2012-2005 כולל יתרת התחיבויות,"Budget and Performance 2005-2012, Including Outstanding Liabilities",google/gemini-2.0-flash-001,mof,משרד האוצר,1,XLSX,,https://data.gov.il/dataset/2012-2005
+2017-01-02,2004-1997,תקציב וביצוע 2004-1997 כולל יתרת התחיבויות,Budget and Execution 2004-1997 Including Outstanding Commitments,google/gemini-2.0-flash-001,mof,משרד האוצר,1,XLSX,,https://data.gov.il/dataset/2004-1997

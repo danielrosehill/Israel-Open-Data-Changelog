@@ -1,0 +1,8 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2020-06-30,assb122019,"תקציב מול ביצוע ברוטו, כולל מפעלים עסקיים לשנת 2019","Budget vs. Gross Execution, including Business Enterprises for 2019",google/gemini-2.0-flash-001,mof,משרד האוצר,1,XLSX,Other (Open),https://data.gov.il/dataset/assb122019
+2020-06-25,reshev_bitul_sofi,כלי רכב שירדו מהכביש ובסטטוס ביטול סופי,Vehicles Removed from the Road with Final Cancellation Status,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,3,CSV,אחר (פתוח),https://data.gov.il/dataset/reshev_bitul_sofi
+2020-06-17,industrial-zones-info,רשימת איזורי תעשייה,List of Industrial Zones,google/gemini-2.0-flash-001,moital,משרד הכלכלה והתעשייה,1,CSV,אחר (פתוח),https://data.gov.il/dataset/industrial-zones-info
+2020-06-09,teunot2019,תאונות דרכים עם נפגעים - 2019 - PUF מקוצר,Road Accidents with Casualties - 2019 - Abbreviated PUF,google/gemini-2.0-flash-001,lamas,הלשכה המרכזית לסטטיסטיקה,6,CSV;XLSX,Other (Open),https://data.gov.il/dataset/teunot2019
+2020-06-07,hofesh_hameida,מאגר תלונות חופש המידע,Freedom of Information Complaints Database,google/gemini-2.0-flash-001,ministry_of_justice,משרד המשפטים,3,CSV;PDF;XLSX,אחר (פתוח),https://data.gov.il/dataset/hofesh_hameida
+2020-06-04,my_dataset,"זמני הדלקת נרות שבת וחג לשנים התש""ף-התשפ""ו",Shabbat and Holiday Candle Lighting Times for 2020-2026,google/gemini-2.0-flash-001,religion-office,המשרד לשירותי דת,1,XLSX,אחר (פתוח),https://data.gov.il/dataset/my_dataset
+2020-06-01,beneficiary_recipients,מקבלי הטבה לפי ספק,Benefit Recipients by Supplier,google/gemini-2.0-flash-001,water_authority,הרשות הממשלתית למים ולביוב,3,XLSX,Other (Open),https://data.gov.il/dataset/beneficiary_recipients

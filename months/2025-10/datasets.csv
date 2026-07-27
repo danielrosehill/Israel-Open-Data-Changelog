@@ -1,0 +1,6 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2025-10-30,asbestoslandfills,מטמנות אסבסט,Asbestos Landfills,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,XLSX,אחר (פתוח),https://data.gov.il/dataset/asbestoslandfills
+2025-10-29,trauma-centers,מרכזי טראומה,Trauma Centers,google/gemini-2.0-flash-001,ministry-health,משרד הבריאות,1,CSV,אחר (פתוח),https://data.gov.il/dataset/trauma-centers
+2025-10-29,resilience-centers,מרכזי חוסן,Resilience Centers,google/gemini-2.0-flash-001,ministry-health,משרד הבריאות,1,CSV,אחר (פתוח),https://data.gov.il/dataset/resilience-centers
+2025-10-29,prescription-drug-addiction-treatment-clinics,מרפאות לטיפול בהתמכרות לתרופות מרשם,Prescription Drug Addiction Treatment Clinics,google/gemini-2.0-flash-001,ministry-health,משרד הבריאות,1,CSV,אחר (פתוח),https://data.gov.il/dataset/prescription-drug-addiction-treatment-clinics
+2025-10-15,light-mobility-parking-calculator,מחשבון חניות תחבורה קלה במוקדי תחבורה ציבורית,Light Transport Parking Calculator at Public Transport Hubs,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,1,ZIP,אחר (פתוח),https://data.gov.il/dataset/light-mobility-parking-calculator

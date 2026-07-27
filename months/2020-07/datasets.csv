@@ -1,0 +1,6 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2020-07-23,nataz_completion,השלמת נתיבי העדפה,Priority Lane Completion,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,4,CSV;KMZ;PDF;SHP,Other (Open),https://data.gov.il/dataset/nataz_completion
+2020-07-23,metrofan,מטרופן,Metrofan,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,4,CSV;PDF;ZIP,Other (Open),https://data.gov.il/dataset/metrofan
+2020-07-23,accidents_municipal,תאונות דרכים לפי רשות מוניציפלית,Traffic Accidents by Municipal Authority,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,4,CSV;XLSX;ZIP,אחר (פתוח),https://data.gov.il/dataset/accidents_municipal
+2020-07-23,accid_taz,תאונות דרכים לפי אזורי תנועה,Road Accidents by Traffic Area,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,4,CSV;XLSX;ZIP,אחר (פתוח),https://data.gov.il/dataset/accid_taz
+2020-07-16,vehicles_filters_reduce_emissions,כלי רכב שמותקנים בהם מסננים לצמצום פליטת מזהמים,Vehicles with Installed Filters to Reduce Emissions,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,1,CSV,אחר (פתוח),https://data.gov.il/dataset/vehicles_filters_reduce_emissions

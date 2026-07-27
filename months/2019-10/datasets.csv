@@ -1,0 +1,4 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2019-10-31,hofesh,רשימת הרשויות הציבוריות מתוקף חוק חופש המידע,List of Public Authorities Under the Freedom of Information Law,google/gemini-2.0-flash-001,ministry_of_justice,משרד המשפטים,1,XLSX,Creative Commons Attribution,https://data.gov.il/dataset/hofesh
+2019-10-24,dat-gov-il,"זמני הדלקת נרות שבת וחג לשנת התש""ף",Shabbat and Holiday Candle Lighting Times for 5780,google/gemini-2.0-flash-001,religion-office,המשרד לשירותי דת,1,XLS,Other (Open),https://data.gov.il/dataset/dat-gov-il
+2019-10-23,mashkonot,רשם המשכונות,Pledge Registry,google/gemini-2.0-flash-001,ministry_of_justice,משרד המשפטים,2,CSV;PDF,Creative Commons Attribution,https://data.gov.il/dataset/mashkonot

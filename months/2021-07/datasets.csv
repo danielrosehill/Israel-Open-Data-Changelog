@@ -1,0 +1,7 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2021-07-27,mohalim-list,רשימת מוהלים ארצית,National List of Mohels,google/gemini-2.0-flash-001,rabanot,הרבנות הראשית לישראל,1,CSV,אחר (פתוח),https://data.gov.il/dataset/mohalim-list
+2021-07-25,noshmim-lervacha,נושמים לרווחה,Breathing Easily,google/gemini-2.0-flash-001,ministry_of_social_affairs,משרד הרווחה והביטחון החברתי,8,CSV;PDF,אחר (פתוח),https://data.gov.il/dataset/noshmim-lervacha
+2021-07-08,level_discharge,נפחים יומיים וספיקה יומית ממוצעת בתחנות,Daily Volumes and Average Daily Discharge at Stations,google/gemini-2.0-flash-001,water_authority,הרשות הממשלתית למים ולביוב,8,CSV,אחר (פתוח),https://data.gov.il/dataset/level_discharge
+2021-07-08,greenschools,בתי ספר ירוקים,Green Schools,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,CSV,Other (Open),https://data.gov.il/dataset/greenschools
+2021-07-05,vaccine-yard-birds,מאגר מחסני עופות חצר ופינות חי,Vaccinated Backyard Poultry and Petting Zoos Database,google/gemini-2.0-flash-001,ministry_of_agriculture,משרד החקלאות וביטחון המזון,1,CSV,אחר (פתוח),https://data.gov.il/dataset/vaccine-yard-birds
+2021-07-01,tikufim-2021,תיקופי מסלקה בתחבורה ציבורית,Settlement Validations in Public Transportation,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,9,CSV;PDF,אחר (פתוח),https://data.gov.il/dataset/tikufim-2021

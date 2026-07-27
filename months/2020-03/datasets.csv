@@ -1,0 +1,4 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2020-03-31,sewage_owners,"רשימת מט""שים",List of Wastewater Treatment Plants,google/gemini-2.0-flash-001,water_authority,הרשות הממשלתית למים ולביוב,1,CSV,אחר (פתוח),https://data.gov.il/dataset/sewage_owners
+2020-03-25,registered_veterinary_vaccines,מאגר תרכיבים וטרינריים רשומים,Registered Veterinary Vaccines Database,google/gemini-2.0-flash-001,ministry_of_agriculture,משרד החקלאות וביטחון המזון,1,CSV,אחר (פתוח),https://data.gov.il/dataset/registered_veterinary_vaccines
+2020-03-22,svivaniturmifal,פליטות ממפעלים,Emissions from Factories,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,CSV,Other (Open),https://data.gov.il/dataset/svivaniturmifal

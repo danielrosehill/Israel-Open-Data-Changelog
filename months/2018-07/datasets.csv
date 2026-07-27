@@ -1,0 +1,5 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2018-07-30,recruitment,נתוני גיוס עובדים לשירות המדינה,Civil Service Employee Recruitment Data,google/gemini-2.0-flash-001,netzivot,נציבות שירות המדינה,1,XLSX,Other (Open),https://data.gov.il/dataset/recruitment
+2018-07-08,ntz-short,רשימת נציגויות ישראל בעולם,List of Israeli Representations Worldwide,google/gemini-2.0-flash-001,ministry_of_exterior,משרד החוץ,2,CSV,,https://data.gov.il/dataset/ntz-short
+2018-07-08,ntz-mail,נציגויות בעולם - דרכי התקשרות,Missions Abroad - Contact Information,google/gemini-2.0-flash-001,ministry_of_exterior,משרד החוץ,1,XLSX,,https://data.gov.il/dataset/ntz-mail
+2018-07-03,mops-gov-il,מחקרי המדען הראשי,Chief Scientist Research,google/gemini-2.0-flash-001,ministry_of_internal_security,המשרד לביטחון הפנים,1,XLSX,Other (Open),https://data.gov.il/dataset/mops-gov-il

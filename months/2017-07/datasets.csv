@@ -1,0 +1,10 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2017-07-27,pollute-diesel-vehicles,רכבי דיזל מזהמים,Polluting Diesel Vehicles,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,2,CSV;XLSX,,https://data.gov.il/dataset/pollute-diesel-vehicles
+2017-07-27,installed-filters,מסנני חלקיקים מותקנים בכלי רכב,Particle Filters Installed in Vehicles,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,2,CSV;XLSX,,https://data.gov.il/dataset/installed-filters
+2017-07-27,govdecisions2016,דוח מסכם 2016 - דיווחי ביצוע על החלטות ממשלה,2016 Summary Report - Implementation Reports on Government Decisions,google/gemini-2.0-flash-001,pmo,משרד ראש הממשלה,1,XLSX,,https://data.gov.il/dataset/govdecisions2016
+2017-07-27,datasetlist,מיפוי מאגרי מידע במשרדי הממשלה,Mapping of Databases in Government Ministries,google/gemini-2.0-flash-001,cio,מערך הדיגיטל הלאומי,2,CSV;PDF,אחר (פתוח),https://data.gov.il/dataset/datasetlist
+2017-07-25,tochniyot,מאגר תוכניות חינוכיות,Educational Programs Database,google/gemini-2.0-flash-001,ministry_of_education,משרד החינוך,1,XLSX,,https://data.gov.il/dataset/tochniyot
+2017-07-24,500,מאגר תעודות זהות פירות וירקות,Fruit and Vegetable ID Database,google/gemini-2.0-flash-001,ministry_of_agriculture,משרד החקלאות וביטחון המזון,1,CSV,אחר (פתוח),https://data.gov.il/dataset/500
+2017-07-17,shkifut-2015,shkifut_2015,Transparency 2015,google/gemini-2.0-flash-001,ministry_of_education,משרד החינוך,2,XLSX,,https://data.gov.il/dataset/shkifut-2015
+2017-07-12,http-dat-gov-il-forms-data-shabat-5778-xls,"זמני הדלקת נרות שבת וחג לשנת התשע""ח",Shabbat and Holiday Candle Lighting Times for 5778,google/gemini-2.0-flash-001,religion-office,המשרד לשירותי דת,1,XLS,Other (Open),https://data.gov.il/dataset/http-dat-gov-il-forms-data-shabat-5778-xls
+2017-07-12,http-dat-gov-il-forms-data-shabat-5777-xls,"זמני הדלקת נרות שבת וחג לשנת התשע""ז",Shabbat and Holiday Candle Lighting Times for 5777,google/gemini-2.0-flash-001,religion-office,המשרד לשירותי דת,1,XLS,Other (Open),https://data.gov.il/dataset/http-dat-gov-il-forms-data-shabat-5777-xls

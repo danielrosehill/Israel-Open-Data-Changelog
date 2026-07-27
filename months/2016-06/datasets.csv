@@ -1,0 +1,7 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2016-06-21,picture-gallery-eng,גלריית תמונות - Picture Gallery,Picture Gallery,google/gemini-2.0-flash-001,ministry_of_tourism,משרד התיירות,12,DOCX;XLS;XLSX,,https://data.gov.il/dataset/picture-gallery-eng
+2016-06-20,local-council-1,דוחות כספיים מבוקרים - מועצות מקומיות,Audited Financial Reports - Local Councils,google/gemini-2.0-flash-001,interior_affairs,משרד הפנים,13,CSV;XLSX,Other (Open),https://data.gov.il/dataset/local-council-1
+2016-06-09,local_council,דוחות כספיים מבוקרים - מועצות אזוריות,Audited Financial Reports - Regional Councils,google/gemini-2.0-flash-001,interior_affairs,משרד הפנים,10,CSV;XLSX,,https://data.gov.il/dataset/local_council
+2016-06-08,audit-cities,דוחות כספיים מבוקרים עיריות,Audited Financial Reports - Municipalities,google/gemini-2.0-flash-001,interior_affairs,משרד הפנים,9,CSV;XLSX,Other (Open),https://data.gov.il/dataset/audit-cities
+2016-06-05,vod,VOD,,,ministry_of_tourism,משרד התיירות,12,DOCX;XLS;XLSX,,https://data.gov.il/dataset/vod
+2016-06-05,antennaactive,אנטנות סלולריות פעילות,Active Cellular Antennas,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,CSV,,https://data.gov.il/dataset/antennaactive

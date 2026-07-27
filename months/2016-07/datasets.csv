@@ -1,0 +1,11 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2016-07-14,pensia-net,פנסיה-נט,Pensia-Net,google/gemini-2.0-flash-001,cma,"רשות שוק ההון, ביטוח וחיסכון",4,CSV;XLSX,אחר (פתוח),https://data.gov.il/dataset/pensia-net
+2016-07-14,insurance,ביטוח-נט,Bituah-Net,google/gemini-2.0-flash-001,cma,"רשות שוק ההון, ביטוח וחיסכון",4,CSV;XLSX,,https://data.gov.il/dataset/insurance
+2016-07-13,gemelnet,גמל-נט,Gemel-Net,google/gemini-2.0-flash-001,cma,"רשות שוק ההון, ביטוח וחיסכון",4,CSV;XLSX,אחר (פתוח),https://data.gov.il/dataset/gemelnet
+2016-07-07,olim-1989-2015-year-month,עולים מ 1989 עד 2015 - לפי חודש ושנה,Immigrants from 1989 to 2015 - by Month and Year,google/gemini-2.0-flash-001,ministry_of_immigrant_absorption,משרד העלייה והקליטה,1,XLS,,https://data.gov.il/dataset/olim-1989-2015-year-month
+2016-07-07,olim-1989-2015-profession,עולים מ 1989 עד 2015 - לפי מקצועות,Immigrants from 1989 to 2015 - by Profession,google/gemini-2.0-flash-001,ministry_of_immigrant_absorption,משרד העלייה והקליטה,1,XLS,,https://data.gov.il/dataset/olim-1989-2015-profession
+2016-07-07,olim-1989-2015-main,עולים מ 1989 עד 2015 - ארצות עיקריות,Immigrants from 1989 to 2015 - Main Countries,google/gemini-2.0-flash-001,ministry_of_immigrant_absorption,משרד העלייה והקליטה,1,XLS,,https://data.gov.il/dataset/olim-1989-2015-main
+2016-07-07,olim-1989-2015-gender,עולים מ 1989 עד 2015 - מגדר,Immigrants from 1989 to 2015 - Gender,google/gemini-2.0-flash-001,ministry_of_immigrant_absorption,משרד העלייה והקליטה,1,XLS,,https://data.gov.il/dataset/olim-1989-2015-gender
+2016-07-07,olim-1989-2015-district,עולים מ 1989 עד 2015 - לפי מחוז,Immigrants from 1989 to 2015 - by District,google/gemini-2.0-flash-001,ministry_of_immigrant_absorption,משרד העלייה והקליטה,1,XLS,,https://data.gov.il/dataset/olim-1989-2015-district
+2016-07-07,olim-1989-2015-continent,עולים מ 1989 עד 2015 - לפי יבשת,Immigrants from 1989 to 2015 - By Continent,google/gemini-2.0-flash-001,ministry_of_immigrant_absorption,משרד העלייה והקליטה,1,XLS,,https://data.gov.il/dataset/olim-1989-2015-continent
+2016-07-07,olim-1989-2015-age,עולים משנת 1989 עד 2015 - לפי גיל,Immigrants from 1989 to 2015 - By Age,google/gemini-2.0-flash-001,ministry_of_immigrant_absorption,משרד העלייה והקליטה,1,XLS,,https://data.gov.il/dataset/olim-1989-2015-age

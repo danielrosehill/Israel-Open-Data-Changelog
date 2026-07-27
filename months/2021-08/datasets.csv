@@ -1,0 +1,7 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2021-08-26,serologiclabs,serologiclabs,,,ministry-health,משרד הבריאות,4,XLSX,Other (Open),https://data.gov.il/dataset/serologiclabs
+2021-08-18,corpo-list,חברי הנהלת תאגיד (דירקטוריון) עובדים נציגי ציבור שאושרו על ידי הוועדה,Corporation Board Members (Directors) Employee Public Representatives Approved by the Committee,google/gemini-2.0-flash-001,interior_affairs,משרד הפנים,1,XLSX,Other (Open),https://data.gov.il/dataset/corpo-list
+2021-08-16,30-2021,אומדן ביצוע ליום 30 ביוני2021 - לא מבוקר,"Performance Estimate for June 30, 2021 - Unaudited",google/gemini-2.0-flash-001,mof,משרד האוצר,1,XLSX,Other (Open),https://data.gov.il/dataset/30-2021
+2021-08-09,employeetravel,מאגר נסיעות עובדים,Employee Travel Database,google/gemini-2.0-flash-001,ministry_of_justice,משרד המשפטים,7,XLSX,Other (Open),https://data.gov.il/dataset/employeetravel
+2021-08-08,import_quotas,נקודות מכירה ומחירים מרביים של מוצרי מזון מיובאים,Sales Locations and Maximum Prices of Imported Food Products,google/gemini-2.0-flash-001,moital,משרד הכלכלה והתעשייה,1,CSV,אחר (פתוח),https://data.gov.il/dataset/import_quotas
+2021-08-05,merhavironi,מרחבים עירוניים,Urban Areas,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,4,CSV;KMZ;PDF;SHP,Other (Open),https://data.gov.il/dataset/merhavironi

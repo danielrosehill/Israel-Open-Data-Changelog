@@ -1,0 +1,5 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2025-08-25,accountantgeneralinterest,ריביות החשב הכללי,Accountant General Interest Rates,google/gemini-2.0-flash-001,mof,משרד האוצר,1,CSV,אחר (פתוח),https://data.gov.il/dataset/accountantgeneralinterest
+2025-08-13,plan2024-1,דוח ביצוע תוכניות העבודה הממשלתיות לשנת 2024,2024 Government Work Plans Performance Report,google/gemini-2.0-flash-001,pmo,משרד ראש הממשלה,3,PDF;XLSX,אחר (פתוח),https://data.gov.il/dataset/plan2024-1
+2025-08-07,court-lost,מאגר בתי משפט ובתי דין לעבודה,Database of Courts and Labor Courts,google/gemini-2.0-flash-001,the_judicial_authority,הרשות השופטת,1,XLSX,אחר (פתוח),https://data.gov.il/dataset/court-lost
+2025-08-05,multilingual-signage-db,מונחון רב-לשוני לשמות יחידות בריאות,Multilingual Signage for Health Units,google/gemini-2.0-flash-001,ministry-health,משרד הבריאות,1,XLSX,אחר (פתוח),https://data.gov.il/dataset/multilingual-signage-db

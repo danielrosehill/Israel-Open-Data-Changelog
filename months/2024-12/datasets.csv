@@ -1,0 +1,6 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2024-12-29,30-9-2024,אומדן ביצוע ליום 30-9-2024 לא מבוקר,Unaudited Performance Estimate for 30-09-2024,google/gemini-2.0-flash-001,mof,משרד האוצר,1,XLSX,Other (Open),https://data.gov.il/dataset/30-9-2024
+2024-12-26,health-organizations,אוגדן ארגונים ועמותות מתחום הבריאות בישראל,Compendium of Health Organizations and Associations in Israel,google/gemini-2.0-flash-001,ministry-health,משרד הבריאות,1,XLSX,אחר (פתוח),https://data.gov.il/dataset/health-organizations
+2024-12-24,children-investigation,חקירות ילדים,Children Investigations,google/gemini-2.0-flash-001,ministry_of_social_affairs,משרד הרווחה והביטחון החברתי,3,CSV;PDF,אחר (פתוח),https://data.gov.il/dataset/children-investigation
+2024-12-23,yated2022,תוכנית יתד במשרד הרווחה,Yated Program in the Ministry of Welfare,google/gemini-2.0-flash-001,ministry_of_social_affairs,משרד הרווחה והביטחון החברתי,5,CSV;PDF,אחר (פתוח),https://data.gov.il/dataset/yated2022
+2024-12-09,releasespeed,"דו""ח מהירות השחרור",Release Speed Report,google/gemini-2.0-flash-001,taxes-authority,רשות המסים בישראל,1,CSV,אחר (פתוח),https://data.gov.il/dataset/releasespeed

@@ -1,0 +1,8 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2022-03-30,fcs-importers,יבואני מזון בעלי תעודות רישום יבואן בתוקף,Food Importers with Valid Registration Certificates,google/gemini-2.0-flash-001,ministry-health,משרד הבריאות,1,CSV,אחר (פתוח),https://data.gov.il/dataset/fcs-importers
+2022-03-29,financial-sanctions,עיצומים כספיים,Financial Sanctions,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,2,CSV,אחר (פתוח),https://data.gov.il/dataset/financial-sanctions
+2022-03-28,hayalim,איתור קורסים מאושרים למוסדות - חיילים משוחררים,Locating Approved Courses for Institutions - Discharged Soldiers,google/gemini-2.0-flash-001,labor,משרד העבודה,1,CSV,אחר (פתוח),https://data.gov.il/dataset/hayalim
+2022-03-22,disabilities-centers,מרכזי אבחון לאנשים עם מוגבלות שכלית התפתחותית,Diagnostic Centers for People with Intellectual Developmental Disabilities,google/gemini-2.0-flash-001,ministry_of_social_affairs,משרד הרווחה והביטחון החברתי,2,CSV;PDF,אחר (פתוח),https://data.gov.il/dataset/disabilities-centers
+2022-03-16,roundabout,מעגלי תנועה,Roundabouts,google/gemini-2.0-flash-001,ministry_of_transport,משרד התחבורה והבטיחות בדרכים,4,CSV;XLSX;ZIP,Creative Commons Attribution,https://data.gov.il/dataset/roundabout
+2022-03-10,molsa-addictions-treatment-frames,מסגרות לטיפול בהתמכרויות,Addiction Treatment Frameworks,google/gemini-2.0-flash-001,ministry_of_social_affairs,משרד הרווחה והביטחון החברתי,2,CSV;PDF,אחר (פתוח),https://data.gov.il/dataset/molsa-addictions-treatment-frames
+2022-03-07,jobs-br7,דרושים,Job Postings,google/gemini-2.0-flash-001,beer-sheva,עיריית באר שבע,4,CSV;JSON;XLSX;XML,אחר (פתוח),https://data.gov.il/dataset/jobs-br7

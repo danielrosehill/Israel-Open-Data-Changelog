@@ -1,0 +1,6 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2021-02-18,cannabis_licensed_workers,בעלי רישיון עיסוק בקנביס,Cannabis Licensed Workers,google/gemini-2.0-flash-001,ministry-health,משרד הבריאות,1,XLSX,אחר (פתוח),https://data.gov.il/dataset/cannabis_licensed_workers
+2021-02-17,cannabis_certified_physicians,רופאים המוסמכים להנפיק רישיון לקנביס רפואי,Physicians Certified to Issue a License for Medical Cannabis,google/gemini-2.0-flash-001,ministry-health,משרד הבריאות,1,XLSX,אחר (פתוח),https://data.gov.il/dataset/cannabis_certified_physicians
+2021-02-16,pharmacy,בתי מרקחת,Pharmacies,google/gemini-2.0-flash-001,maaleedumim,עיריית מעלה אדומים,1,CSV,אחר (פתוח),https://data.gov.il/dataset/pharmacy
+2021-02-10,cannabis_pharmacies,בתי מרקחת המורשים למכור קנביס רפואי,Pharmacies Authorized to Sell Medical Cannabis,google/gemini-2.0-flash-001,ministry-health,משרד הבריאות,1,XLSX,אחר (פתוח),https://data.gov.il/dataset/cannabis_pharmacies
+2021-02-03,companiespersonscleansing20200,רשימת החברות בהן בוצע תיקון מחשובי לבעלי התפקידים בהם,List of Companies Where a Computerized Correction Was Made to the Office Holders,google/gemini-2.0-flash-001,ministry_of_justice,משרד המשפטים,1,CSV,Other (Open),https://data.gov.il/dataset/companiespersonscleansing20200

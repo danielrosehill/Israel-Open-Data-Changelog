@@ -1,0 +1,6 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2024-01-28,mchp-boarding-schools,פנימיות חינוכיות במינהל לחינוך התיישבותי,Educational Boarding Schools in the Administration for Residential Education,google/gemini-2.0-flash-001,rural-education,המינהל לחינוך התיישבותי,4,CSV,Other (Open),https://data.gov.il/dataset/mchp-boarding-schools
+2024-01-10,orl,מחירים תיאורטיים של מוצרי דלק שאינם בפיקוח,Theoretical Prices of Unregulated Fuel Products,google/gemini-2.0-flash-001,energy_and_water,משרד האנרגיה,1,XLSX,אחר (פתוח),https://data.gov.il/dataset/orl
+2024-01-10,excise,מיסי הדלק (בלו),Fuel Taxes (Excise),google/gemini-2.0-flash-001,energy_and_water,משרד האנרגיה,1,XLSX,אחר (פתוח),https://data.gov.il/dataset/excise
+2024-01-07,orla,רשימת חקלאים ללא חשש פרי ערלה,List of Farmers Without Orla Fruit Concerns,google/gemini-2.0-flash-001,rabanot,הרבנות הראשית לישראל,1,CSV,אחר (פתוח),https://data.gov.il/dataset/orla
+2024-01-01,30-9-2023,אומדן ביצוע ליום 30-9-2023 לא מבוקר,Performance Estimate for 30-9-2023 (Unaudited),google/gemini-2.0-flash-001,mof,משרד האוצר,1,XLSX,Other (Open),https://data.gov.il/dataset/30-9-2023

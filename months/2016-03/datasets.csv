@@ -1,0 +1,19 @@
+created,slug,title_he,title_en_hint,translation_source,org_slug,org_title_he,num_resources,formats,license,url
+2016-03-28,radon,סקר ראדון,Radon Survey,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,XML,,https://data.gov.il/dataset/radon
+2016-03-28,pm2-5,חומר חלקקי PM2.5,PM2.5 Particulate Matter,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,XML,,https://data.gov.il/dataset/pm2-5
+2016-03-28,pm-10,חומר חלקקי PM10,PM10 Particulate Matter,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,XML,,https://data.gov.il/dataset/pm-10
+2016-03-28,nmvoc,תרכובות אורגניות נדיפות,Non-Methane Volatile Organic Compounds,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,XML,,https://data.gov.il/dataset/nmvoc
+2016-03-28,nitur-yamit,תוכניות ניטור ימיות,Marine Monitoring Programs,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,2,XLSX;XML,,https://data.gov.il/dataset/nitur-yamit
+2016-03-28,nitrogen_oxides,תחמוצות חנקן,Nitrogen Oxides,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,XML,,https://data.gov.il/dataset/nitrogen_oxides
+2016-03-28,carbon-monoxide,פחמן חד חמצני,Carbon Monoxide,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,XML,,https://data.gov.il/dataset/carbon-monoxide
+2016-03-28,branches,סניפי בנקים פיזיים,Bank Branches,google/gemini-2.0-flash-001,bank_israel,בנק ישראל,2,CSV,אחר (פתוח),https://data.gov.il/dataset/branches
+2016-03-28,automated-devices,מכשירים אוטומטיים – ATMs,Automated Devices – ATMs,google/gemini-2.0-flash-001,bank_israel,בנק ישראל,1,CSV,אחר (פתוח),https://data.gov.il/dataset/automated-devices
+2016-03-27,yehidot,יחידות סביבתיות ואיגודי ערים לאיכות הסביבה,Environmental Units and Associations of Cities for Environmental Quality,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,XLSX,,https://data.gov.il/dataset/yehidot
+2016-03-27,hof-naki,מדד הניקיון בחופי ישראל,Clean Coast Index,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,XML,,https://data.gov.il/dataset/hof-naki
+2016-03-27,hafradat-psolet,הפרדת פסולת ברשויות המקומיות,Waste Separation in Local Authorities,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,XML,,https://data.gov.il/dataset/hafradat-psolet
+2016-03-27,atarim-leumim,אתרים לאומיים,National Sites,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,XML,,https://data.gov.il/dataset/atarim-leumim
+2016-03-27,aquifer-sensitivity,אזורי סכנה למקורות מים מזיהום דלק,Danger zones for water sources from fuel contamination,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,XML,,https://data.gov.il/dataset/aquifer-sensitivity
+2016-03-27,antenna_hakama,אנטנות סלולריות בהקמה,Cellular Antennas Under Construction,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,XLSX,אחר (פתוח),https://data.gov.il/dataset/antenna_hakama
+2016-03-09,open-area-sens,רגישות שטחים פתוחים,Open Area Sensitivity,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,XML,,https://data.gov.il/dataset/open-area-sens
+2016-03-09,hativot-nof,חטיבות נוף,Landscape Units,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,ZIP,,https://data.gov.il/dataset/hativot-nof
+2016-03-09,greenbuildings,מבנים ירוקים,Green Buildings,google/gemini-2.0-flash-001,ministry_of_the_environment,המשרד להגנת הסביבה,1,CSV,,https://data.gov.il/dataset/greenbuildings
